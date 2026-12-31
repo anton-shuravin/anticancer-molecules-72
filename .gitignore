@@ -1,0 +1,6 @@
+distribution.zip
+distribution.pending
+__pycache__
+*.pyc
+*.pyo
+*.pending

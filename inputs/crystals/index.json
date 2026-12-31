@@ -1,0 +1,2237 @@
+{
+ "1M17": {
+  "aliases": {},
+  "doi": "10.1074/jbc.M207135200",
+  "download_sha256": "84.9b.d2.54.8d.ff.b7.dd.cb.72.29.a0.52.02.c1.e2.e4.10.19.a1.fd.69.ec.39.48.36.54.cf.98.4f.c4.d0",
+  "export_sha256": "dd.d5.03.77.97.c2.74.86.81.9d.bf.7e.fa.d0.18.a1.65.32.02.05.52.4d.ec.66.64.01.52.a3.57.3a.90.42",
+  "hetero": [
+   [
+    "A",
+    "AQ4",
+    999,
+    29
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.6,
+  "rows": 2560,
+  "url": "https://files.rcsb.org/download/1M17.cif"
+ },
+ "1T09": {
+  "aliases": {},
+  "doi": "10.1074/jbc.M404298200",
+  "download_sha256": "77.c6.46.6b.4f.84.69.14.00.c3.b3.ed.8b.18.5a.28.b2.91.b0.59.91.01.a0.51.e1.8e.ab.98.c6.e1.e6.77",
+  "export_sha256": "f3.f7.21.b6.24.46.30.7c.92.19.e0.a0.84.74.57.4c.f3.cb.9a.79.de.ee.d5.8e.81.77.97.77.19.ae.6c.81",
+  "hetero": [
+   [
+    "A",
+    "NAP",
+    415,
+    48
+   ],
+   [
+    "B",
+    "NAP",
+    1003,
+    48
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.7,
+  "rows": 6807,
+  "url": "https://files.rcsb.org/download/1T09.cif"
+ },
+ "1UOL": {
+  "aliases": {},
+  "doi": "10.1074/JBC.M309732200",
+  "download_sha256": "58.61.c8.6f.b0.fa.a2.38.24.42.0c.5b.2e.90.8d.b9.24.7c.9d.3e.4e.43.7b.a7.3e.3a.a8.0a.c5.0c.35.45",
+  "export_sha256": "89.40.c1.e5.32.9e.23.8e.2b.f8.e5.94.c5.f7.89.dc.0f.24.4e.89.69.f0.34.f5.2b.ef.c1.79.88.e8.a9.63",
+  "hetero": [],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.9,
+  "rows": 3465,
+  "url": "https://files.rcsb.org/download/1UOL.cif"
+ },
+ "2ITY": {
+  "aliases": {},
+  "doi": "10.1016/J.CCR.2006.12.017",
+  "download_sha256": "6e.0d.bc.7d.08.de.14.41.85.0b.ee.e3.3f.03.e8.b9.27.8b.91.5a.c1.7c.68.a1.1b.d4.b3.2e.f7.82.a2.5d",
+  "export_sha256": "e7.df.5f.66.ef.aa.8a.dd.83.72.09.3f.fb.2d.74.43.79.26.a7.2e.7d.26.c4.43.87.02.69.ee.dc.df.82.bb",
+  "hetero": [
+   [
+    "A",
+    "IRE",
+    2020,
+    31
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 3.42,
+  "rows": 2446,
+  "url": "https://files.rcsb.org/download/2ITY.cif"
+ },
+ "2ITZ": {
+  "aliases": {},
+  "doi": "10.1016/J.CCR.2006.12.017",
+  "download_sha256": "8c.f0.8a.9c.62.c8.fc.fc.9f.72.d3.91.fa.d7.21.9a.8f.b9.b0.b4.76.4c.d4.d1.58.f4.36.c0.5b.9d.b1.2f",
+  "export_sha256": "7d.48.6a.70.68.ea.8d.b1.56.ec.02.00.0b.78.c4.ba.b6.f7.b8.d0.d7.a4.68.45.fa.c2.d9.17.0a.68.0f.51",
+  "hetero": [
+   [
+    "A",
+    "IRE",
+    2021,
+    31
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.8,
+  "rows": 2512,
+  "url": "https://files.rcsb.org/download/2ITZ.cif"
+ },
+ "2PL0": {
+  "aliases": {},
+  "doi": "10.1002/prot.21633",
+  "download_sha256": "4e.b8.20.1c.22.ec.05.bf.fd.c7.09.bd.5c.b0.a5.aa.3f.e9.e3.fd.44.78.34.a3.77.39.d8.a0.e8.cb.5e.fa",
+  "export_sha256": "1a.a0.09.6b.da.de.fa.26.a1.df.05.ea.c0.72.15.55.5e.52.32.ab.90.fa.70.46.81.8f.d2.eb.ca.86.a9.b8",
+  "hetero": [
+   [
+    "A",
+    "STI",
+    200,
+    37
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.8,
+  "rows": 2312,
+  "url": "https://files.rcsb.org/download/2PL0.cif"
+ },
+ "2RD6": {
+  "aliases": {},
+  "doi": "",
+  "download_sha256": "04.3a.4d.e3.e8.2b.06.55.0e.4a.87.e9.c4.15.69.62.dd.dc.93.88.53.ec.31.fb.fd.22.cc.71.62.82.87.7f",
+  "export_sha256": "f7.a1.ad.b1.da.6f.37.d5.05.9d.62.3c.ce.bf.9c.4f.50.09.b9.67.58.26.5e.ef.ef.4f.3e.a4.d2.b6.e5.cc",
+  "hetero": [
+   [
+    "A",
+    "78P",
+    900,
+    18
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.3,
+  "rows": 2939,
+  "url": "https://files.rcsb.org/download/2RD6.cif"
+ },
+ "2V1X": {
+  "aliases": {},
+  "doi": "10.1073/PNAS.0806908106",
+  "download_sha256": "a4.a5.a8.36.53.c9.26.5f.92.b3.93.18.17.77.6f.a2.61.92.7f.37.7f.d7.39.5b.19.5f.2c.16.36.77.cb.08",
+  "export_sha256": "de.b2.7a.62.9e.f6.91.13.71.75.dc.aa.7c.83.69.ce.cd.8e.d6.a2.23.51.9d.e6.c6.b8.ab.37.5b.04.19.a0",
+  "hetero": [
+   [
+    "A",
+    "ADP",
+    1593,
+    27
+   ],
+   [
+    "B",
+    "ADP",
+    1593,
+    27
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.0,
+  "rows": 8630,
+  "url": "https://files.rcsb.org/download/2V1X.cif"
+ },
+ "2VUK": {
+  "aliases": {},
+  "doi": "10.1073/PNAS.0805326105",
+  "download_sha256": "72.05.97.a5.7f.8b.1f.5c.a1.b9.a8.28.f8.c2.e2.f5.95.c4.f2.08.05.3d.b7.e5.58.19.8a.fe.40.a7.ef.64",
+  "export_sha256": "73.57.31.c7.45.0f.80.f5.34.b1.77.71.01.74.ff.58.45.87.ef.63.ce.35.58.a9.e3.11.28.e5.ce.7e.03.38",
+  "hetero": [
+   [
+    "B",
+    "P83",
+    1291,
+    18
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.5,
+  "rows": 3573,
+  "url": "https://files.rcsb.org/download/2VUK.cif"
+ },
+ "2XB7": {
+  "aliases": {},
+  "doi": "10.1021/BI1005514",
+  "download_sha256": "b3.80.92.c1.f2.a2.b5.5c.fa.d8.c9.ab.06.b9.fd.10.b3.c9.94.10.9a.59.04.43.12.52.ab.e8.b4.4d.80.00",
+  "export_sha256": "1a.04.18.65.7b.1c.21.67.c1.a3.21.14.25.7a.83.f3.f4.80.2f.6b.a2.40.d5.08.d7.23.0e.77.34.3e.c7.e9",
+  "hetero": [
+   [
+    "A",
+    "GUI",
+    1501,
+    42
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.5,
+  "rows": 2360,
+  "url": "https://files.rcsb.org/download/2XB7.cif"
+ },
+ "3G5D": {
+  "aliases": {},
+  "doi": "10.1021/jm9002928",
+  "download_sha256": "13.38.08.e1.25.19.30.77.e3.75.9c.41.69.53.02.ca.33.a0.fc.a6.80.c0.71.b3.03.e9.6d.ff.de.a6.f2.5a",
+  "export_sha256": "65.bd.48.60.ce.5f.29.33.84.15.82.1b.33.ef.17.3b.86.4b.ae.ae.e9.c1.00.4a.b0.81.0f.fe.f1.5c.05.36",
+  "hetero": [
+   [
+    "A",
+    "1N1",
+    1,
+    33
+   ],
+   [
+    "B",
+    "1N1",
+    1,
+    33
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.2,
+  "rows": 4441,
+  "url": "https://files.rcsb.org/download/3G5D.cif"
+ },
+ "3K5V": {
+  "aliases": {},
+  "doi": "10.1038/nature08675",
+  "download_sha256": "da.ac.06.01.13.74.97.35.df.48.eb.78.c4.9a.db.a5.a7.41.8e.ec.99.71.da.5b.ca.52.06.0b.a8.41.a0.f2",
+  "export_sha256": "47.a8.99.05.37.55.d2.8a.d9.93.8e.6e.11.82.76.d7.47.14.04.e0.11.15.03.47.79.32.94.5a.63.ac.1c.d8",
+  "hetero": [
+   [
+    "A",
+    "STJ",
+    1,
+    27
+   ],
+   [
+    "A",
+    "STI",
+    2,
+    37
+   ],
+   [
+    "B",
+    "STJ",
+    1,
+    27
+   ],
+   [
+    "B",
+    "STI",
+    2,
+    37
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.74,
+  "rows": 5194,
+  "url": "https://files.rcsb.org/download/3K5V.cif"
+ },
+ "3L3L": {
+  "aliases": {},
+  "doi": "10.1016/j.bmcl.2009.12.042",
+  "download_sha256": "2d.3a.d8.d9.9a.5d.e4.28.0e.d5.7b.55.9b.65.94.86.d0.5e.d3.e2.82.c1.ce.5f.13.9f.5a.6f.1b.f1.47.91",
+  "export_sha256": "85.03.a4.17.6f.c6.48.89.05.65.2f.9a.77.47.54.cf.13.64.52.a6.89.e5.88.45.ad.00.eb.db.61.05.6b.17",
+  "hetero": [
+   [
+    "A",
+    "L3L",
+    351,
+    19
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.5,
+  "rows": 2850,
+  "url": "https://files.rcsb.org/download/3L3L.cif"
+ },
+ "3OXZ": {
+  "aliases": {},
+  "doi": "10.1111/j.1747-0285.2010.01054.x",
+  "download_sha256": "f1.4a.10.a3.bb.c8.4d.e5.b0.ca.78.21.2e.a2.c0.53.61.38.4b.17.0f.5f.a1.07.6f.7f.f3.e3.a7.c3.91.bd",
+  "export_sha256": "ca.d5.6f.8b.17.e9.bc.bd.59.6e.a1.5c.2f.43.83.c1.01.70.d2.d6.05.a4.01.34.6d.eb.32.65.89.04.6d.e4",
+  "hetero": [
+   [
+    "A",
+    "0LI",
+    1,
+    39
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.2,
+  "rows": 2280,
+  "url": "https://files.rcsb.org/download/3OXZ.cif"
+ },
+ "3PIY": {
+  "aliases": {},
+  "doi": "10.1002/pro.575",
+  "download_sha256": "f9.98.25.f2.6f.72.5b.7a.ca.9c.79.9b.66.23.03.a7.64.38.fb.b3.9e.94.5b.7b.4d.5b.12.97.3e.55.9b.72",
+  "export_sha256": "79.38.ef.ca.13.a4.32.5d.2a.c1.78.a5.ab.8a.65.28.09.14.c3.91.ca.78.fe.4c.ab.ab.ca.c3.d5.02.25.19",
+  "hetero": [
+   [
+    "A",
+    "585",
+    1,
+    34
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.55,
+  "rows": 2226,
+  "url": "https://files.rcsb.org/download/3PIY.cif"
+ },
+ "3SXR": {
+  "aliases": {},
+  "doi": "10.1111/j.1747-0285.2011.01230.x",
+  "download_sha256": "62.4b.cc.1d.8b.3f.44.c7.0f.3b.eb.84.aa.96.8c.f7.9c.95.e4.93.83.2c.6f.3b.ef.62.fc.c8.d8.99.36.55",
+  "export_sha256": "fb.49.c9.da.ce.53.25.85.e5.8e.8e.8c.96.f2.16.8a.10.6a.99.ae.08.95.5d.e0.a5.a4.96.37.d2.44.f1.5c",
+  "hetero": [
+   [
+    "A",
+    "1N1",
+    1,
+    33
+   ],
+   [
+    "B",
+    "1N1",
+    2,
+    33
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.4,
+  "rows": 4535,
+  "url": "https://files.rcsb.org/download/3SXR.cif"
+ },
+ "3UE4": {
+  "aliases": {},
+  "doi": "10.1371/journal.pone.0029828",
+  "download_sha256": "b3.f4.2f.42.75.9f.10.01.42.59.69.71.83.10.c4.a5.ef.6b.0b.fc.1a.1c.5a.8e.0f.cd.a6.69.55.10.aa.b8",
+  "export_sha256": "0a.6a.b9.41.72.18.f0.cc.52.91.34.0b.81.f6.81.2b.b6.ac.23.5b.13.89.9d.0c.cb.91.17.49.05.84.b4.45",
+  "hetero": [
+   [
+    "A",
+    "DB8",
+    601,
+    36
+   ],
+   [
+    "B",
+    "DB8",
+    601,
+    36
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.424,
+  "rows": 4588,
+  "url": "https://files.rcsb.org/download/3UE4.cif"
+ },
+ "3ZME": {
+  "aliases": {},
+  "doi": "10.1093/nar/gkt305",
+  "download_sha256": "3d.d0.fd.b9.96.ad.c5.4f.5b.43.7a.f1.44.8c.30.24.77.16.d1.15.a6.08.18.fe.94.3e.13.58.7f.f7.52.51",
+  "export_sha256": "9a.65.ff.99.24.e4.ca.d6.d4.68.c5.a0.32.a9.3d.8c.a1.a6.5e.55.52.8e.df.dc.66.c2.0c.f2.51.8f.a7.0b",
+  "hetero": [
+   [
+    "A",
+    "QC5",
+    1291,
+    22
+   ],
+   [
+    "B",
+    "QC5",
+    1292,
+    22
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.35,
+  "rows": 3764,
+  "url": "https://files.rcsb.org/download/3ZME.cif"
+ },
+ "4AGQ": {
+  "aliases": {},
+  "doi": "10.1021/JA301056A",
+  "download_sha256": "8a.f0.13.2f.99.61.aa.d7.dd.7b.5c.a4.7e.61.1c.9a.f8.13.e3.52.0c.bf.98.a9.25.8a.7b.98.d6.d6.db.40",
+  "export_sha256": "64.92.32.1b.ff.dc.cb.6d.02.85.d6.f2.a5.c7.18.87.33.08.fa.40.2b.85.82.11.6c.50.c0.16.6f.50.7d.3e",
+  "hetero": [
+   [
+    "A",
+    "P96",
+    1291,
+    30
+   ],
+   [
+    "B",
+    "P96",
+    1290,
+    30
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.42,
+  "rows": 3748,
+  "url": "https://files.rcsb.org/download/4AGQ.cif"
+ },
+ "4E26": {
+  "aliases": {},
+  "doi": "10.1021/jm3004416",
+  "download_sha256": "72.ef.33.28.78.89.8b.df.78.53.6d.13.d0.2d.10.44.84.2d.f1.9f.b6.c5.24.22.5d.fd.d1.d5.32.13.b1.0b",
+  "export_sha256": "03.e6.0d.ca.e4.f3.05.9f.77.9c.08.c2.63.a5.7d.e9.a6.cb.74.76.ca.1f.81.67.5c.c6.3f.5d.9c.46.b9.8e",
+  "hetero": [
+   [
+    "A",
+    "734",
+    801,
+    25
+   ],
+   [
+    "B",
+    "734",
+    801,
+    25
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.55,
+  "rows": 4393,
+  "url": "https://files.rcsb.org/download/4E26.cif"
+ },
+ "4HJO": {
+  "aliases": {},
+  "doi": "10.1042/BJ20121513",
+  "download_sha256": "c8.96.b9.aa.fc.f7.f6.fc.46.b3.57.fb.08.2d.5e.49.a4.78.26.a7.75.b5.ac.d5.6c.fa.aa.4a.41.eb.d4.a5",
+  "export_sha256": "67.ff.33.b7.6e.95.48.54.b9.f1.44.5d.3e.f0.0f.e5.63.8a.3d.b7.55.85.74.36.c0.7e.d0.f8.a1.32.b4.a5",
+  "hetero": [
+   [
+    "A",
+    "AQ4",
+    1001,
+    29
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.75,
+  "rows": 2264,
+  "url": "https://files.rcsb.org/download/4HJO.cif"
+ },
+ "4I22": {
+  "aliases": {},
+  "doi": "10.1016/j.str.2012.11.014",
+  "download_sha256": "8b.69.47.16.dc.8e.ae.ed.8c.1c.11.1a.b7.cb.07.ee.94.a3.35.c4.55.3f.fe.7d.6f.e2.71.06.e9.4e.13.ca",
+  "export_sha256": "48.25.ce.f8.f2.4f.cf.eb.df.b6.ab.39.4e.d8.74.fe.a5.29.dd.bf.92.67.bc.fa.e1.6a.d0.cf.9d.88.e2.64",
+  "hetero": [
+   [
+    "A",
+    "IRE",
+    9001,
+    31
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.71,
+  "rows": 2575,
+  "url": "https://files.rcsb.org/download/4I22.cif"
+ },
+ "4MKC": {
+  "aliases": {},
+  "doi": "10.1158/2159-8290.CD-13-0846",
+  "download_sha256": "ea.41.48.b4.61.4b.a7.33.23.4a.8c.ef.bf.04.a7.c8.b8.fd.f9.2d.09.06.33.c0.63.d9.7b.f6.d6.00.01.5f",
+  "export_sha256": "f1.86.2f.bc.bc.b3.9e.cd.2b.0b.43.99.b3.bd.c0.0d.ce.74.bf.76.54.e1.1a.08.c7.1d.c5.23.2c.0b.02.db",
+  "hetero": [
+   [
+    "A",
+    "4MK",
+    1503,
+    38
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.01,
+  "rows": 2631,
+  "url": "https://files.rcsb.org/download/4MKC.cif"
+ },
+ "4PJT": {
+  "aliases": {},
+  "doi": "10.1107/S2053230X14015088",
+  "download_sha256": "12.bc.d0.f8.42.eb.73.a5.73.77.f5.1d.c4.e4.34.6d.82.3e.8f.4c.2a.83.27.84.69.89.d9.00.68.6b.a5.0c",
+  "export_sha256": "9b.cd.36.a2.d4.05.3b.9d.04.5c.0e.d1.02.d0.5c.19.c3.1b.5c.c6.05.93.ac.bf.7a.db.c0.e8.ed.dc.7f.c5",
+  "hetero": [
+   [
+    "A",
+    "2YQ",
+    1105,
+    28
+   ],
+   [
+    "B",
+    "2YQ",
+    1105,
+    28
+   ],
+   [
+    "C",
+    "2YQ",
+    1104,
+    28
+   ],
+   [
+    "D",
+    "2YQ",
+    1104,
+    28
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.35,
+  "rows": 10711,
+  "url": "https://files.rcsb.org/download/4PJT.cif"
+ },
+ "4QL3": {
+  "aliases": {},
+  "doi": "10.1158/1541-7786.MCR-15-0203",
+  "download_sha256": "71.ae.a0.e0.92.54.56.74.09.9a.47.2e.0e.71.37.8d.3f.38.c3.21.11.64.fe.c7.4e.23.fd.b8.98.c8.cc.df",
+  "export_sha256": "f5.53.2f.32.e3.f8.b0.f5.5c.6b.85.54.ac.92.7c.9f.af.bf.48.2f.23.05.67.b4.29.f2.70.45.6c.17.14.1b",
+  "hetero": [
+   [
+    "A",
+    "GDP",
+    201,
+    37
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.041,
+  "rows": 2997,
+  "url": "https://files.rcsb.org/download/4QL3.cif"
+ },
+ "4R5W": {
+  "aliases": {},
+  "doi": "10.1021/acs.jmedchem.6b00990",
+  "download_sha256": "c2.48.f1.c6.2a.f4.99.a6.85.5f.55.a1.bd.4a.3e.ad.2c.24.b7.2d.30.ad.26.22.11.1a.38.1f.c9.8f.07.9a",
+  "export_sha256": "04.8c.e0.31.23.82.9a.e8.81.d2.05.77.75.12.03.9d.31.93.68.a7.6f.7b.b7.44.6b.3b.37.bb.eb.0b.46.86",
+  "hetero": [
+   [
+    "A",
+    "XAV",
+    1106,
+    21
+   ],
+   [
+    "B",
+    "XAV",
+    1103,
+    21
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.84,
+  "rows": 5644,
+  "url": "https://files.rcsb.org/download/4R5W.cif"
+ },
+ "4RV6": {
+  "aliases": {},
+  "doi": "10.1021/acs.jmedchem.6b00990",
+  "download_sha256": "c0.2f.49.0d.48.82.ae.3e.26.ec.f8.fc.98.9d.1d.d8.72.25.d1.06.84.f8.7f.ed.0e.fe.c8.97.b1.19.a0.35",
+  "export_sha256": "41.53.6c.78.b1.4d.99.fb.4f.fb.bd.52.bb.b6.f9.a2.e0.be.df.5f.92.5d.d0.5c.40.a8.72.5f.71.ce.f1.e0",
+  "hetero": [
+   [
+    "A",
+    "RPB",
+    1103,
+    24
+   ],
+   [
+    "B",
+    "RPB",
+    1103,
+    24
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 3.19,
+  "rows": 11027,
+  "url": "https://files.rcsb.org/download/4RV6.cif"
+ },
+ "4TVJ": {
+  "aliases": {},
+  "doi": "10.1021/acs.jmedchem.6b00990",
+  "download_sha256": "c5.28.bf.03.a6.27.eb.ff.d6.81.98.b1.7e.09.29.27.8c.48.31.eb.07.a3.19.e8.53.2b.9c.3b.51.bf.d7.84",
+  "export_sha256": "a8.85.c9.fc.c1.a8.73.b4.1a.4f.58.d4.cf.d3.be.ba.c7.59.30.13.e2.c7.19.97.3c.51.42.b9.50.0b.fa.d3",
+  "hetero": [
+   [
+    "A",
+    "09L",
+    601,
+    32
+   ],
+   [
+    "B",
+    "09L",
+    601,
+    32
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.1,
+  "rows": 5958,
+  "url": "https://files.rcsb.org/download/4TVJ.cif"
+ },
+ "4TWP": {
+  "aliases": {},
+  "doi": "10.1038/nature14119",
+  "download_sha256": "cb.04.ab.cd.de.5f.b7.e1.44.76.8c.03.26.f8.01.6a.15.23.2a.a2.a2.74.6c.b2.cc.09.24.ca.1c.14.b8.4a",
+  "export_sha256": "07.f7.ce.e8.91.a3.c9.40.80.d8.28.eb.5e.18.6b.be.6a.fb.4a.95.31.57.38.81.cf.02.69.6a.71.4a.5b.78",
+  "hetero": [
+   [
+    "A",
+    "AXI",
+    601,
+    28
+   ],
+   [
+    "B",
+    "AXI",
+    601,
+    28
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.4,
+  "rows": 4617,
+  "url": "https://files.rcsb.org/download/4TWP.cif"
+ },
+ "4UMX": {
+  "aliases": {},
+  "doi": "10.1074/JBC.M114.608497",
+  "download_sha256": "84.34.b6.4c.e2.ff.bf.bf.e5.0d.fa.10.88.af.83.f3.96.c2.41.d2.1d.c0.e8.5f.b0.3c.9e.9e.dc.c2.29.8e",
+  "export_sha256": "45.4f.f7.db.42.e0.32.26.04.da.05.43.63.ee.81.31.45.94.ee.68.ac.6d.bf.7d.e1.ab.43.9e.4b.48.5d.13",
+  "hetero": [
+   [
+    "A",
+    "VVS",
+    1415,
+    27
+   ],
+   [
+    "A",
+    "NAP",
+    1416,
+    48
+   ],
+   [
+    "B",
+    "NAP",
+    1415,
+    48
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.88,
+  "rows": 7374,
+  "url": "https://files.rcsb.org/download/4UMX.cif"
+ },
+ "4UND": {
+  "aliases": {},
+  "doi": "10.1021/acs.jmedchem.6b00990",
+  "download_sha256": "1e.48.5c.3f.08.aa.c0.47.3d.a3.c5.8b.37.ca.38.a3.2e.7f.e5.e8.fd.ed.4c.98.0b.a6.3f.31.2e.1b.af.7e",
+  "export_sha256": "f5.61.b9.26.16.81.ab.63.e1.d8.b2.8b.d2.eb.74.2f.2d.d9.ca.39.9e.3f.57.eb.41.e1.2b.6f.68.94.64.ba",
+  "hetero": [
+   [
+    "A",
+    "2YQ",
+    2011,
+    28
+   ],
+   [
+    "B",
+    "2YQ",
+    2011,
+    28
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.2,
+  "rows": 5677,
+  "url": "https://files.rcsb.org/download/4UND.cif"
+ },
+ "4UXB": {
+  "aliases": {},
+  "doi": "10.1021/acs.jmedchem.6b00990",
+  "download_sha256": "5e.f9.0e.da.ea.be.b7.6f.62.2a.ef.6a.15.a7.3c.ed.e3.0c.85.55.dd.aa.1e.f8.43.e5.e3.c4.85.7d.34.c0",
+  "export_sha256": "51.b0.2e.db.77.08.37.61.2f.65.20.a5.d9.14.aa.d7.3a.29.32.b6.8a.56.ed.1c.fe.64.e8.f3.15.ac.df.a4",
+  "hetero": [
+   [
+    "A",
+    "P34",
+    2011,
+    22
+   ],
+   [
+    "B",
+    "P34",
+    2010,
+    22
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 3.22,
+  "rows": 5286,
+  "url": "https://files.rcsb.org/download/4UXB.cif"
+ },
+ "4WA9": {
+  "aliases": {},
+  "doi": "10.1038/nature14119",
+  "download_sha256": "37.f4.dd.f0.d2.49.d7.9d.24.fe.90.30.38.df.12.5a.0e.de.97.86.17.de.2c.b4.a3.c9.9e.c7.71.94.5c.1e",
+  "export_sha256": "12.b7.14.30.10.27.dc.ae.a2.42.04.87.4d.cf.e7.0d.12.f2.b2.1d.62.26.ec.8f.8f.7b.e0.6b.e5.36.7e.c7",
+  "hetero": [
+   [
+    "B",
+    "AXI",
+    9000,
+    28
+   ],
+   [
+    "A",
+    "AXI",
+    9000,
+    28
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.2,
+  "rows": 4556,
+  "url": "https://files.rcsb.org/download/4WA9.cif"
+ },
+ "4WKQ": {
+  "aliases": {},
+  "doi": "",
+  "download_sha256": "b2.3c.36.53.23.27.cc.3a.81.2e.02.a6.ea.0a.67.31.e4.65.53.8d.f2.4c.11.32.b1.e1.02.a2.3d.bd.b7.3e",
+  "export_sha256": "2c.23.4e.49.5b.a8.51.e9.b8.e3.42.09.49.7e.80.49.e2.dc.1a.ca.11.d7.ef.9f.b0.4b.2d.72.cc.08.36.d2",
+  "hetero": [
+   [
+    "A",
+    "CSX",
+    797,
+    7
+   ],
+   [
+    "A",
+    "IRE",
+    1101,
+    31
+   ],
+   [
+    "A",
+    "MES",
+    1103,
+    12
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.85,
+  "rows": 2503,
+  "url": "https://files.rcsb.org/download/4WKQ.cif"
+ },
+ "4XV3": {
+  "aliases": {},
+  "doi": "10.1038/nature14982",
+  "download_sha256": "8e.dc.f2.46.80.ab.50.d6.28.91.63.d9.29.53.8f.d3.f4.dc.af.b9.7e.ea.1d.99.0b.89.a8.a8.46.0c.78.12",
+  "export_sha256": "f8.a9.fd.22.40.01.06.d6.93.fe.1b.ff.e3.c9.2d.22.62.2a.55.6c.5e.e4.bb.7b.3a.ac.c8.6f.fb.54.ba.7b",
+  "hetero": [
+   [
+    "A",
+    "P02",
+    801,
+    31
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.8,
+  "rows": 3939,
+  "url": "https://files.rcsb.org/download/4XV3.cif"
+ },
+ "4YC8": {
+  "aliases": {},
+  "doi": "10.1021/acschembio.5b01018",
+  "download_sha256": "6b.c4.13.f8.bf.eb.8d.9b.1b.e2.f9.8c.4b.01.22.f6.86.45.e3.91.1a.6b.f0.5b.0c.3c.a0.7d.c7.93.f4.e1",
+  "export_sha256": "4d.05.7c.e9.cf.46.58.98.52.ed.b6.59.63.ca.66.ee.b9.c8.a0.4a.b0.37.a2.f8.72.e2.32.fd.4b.18.fd.f8",
+  "hetero": [
+   [
+    "A",
+    "4B7",
+    601,
+    59
+   ],
+   [
+    "A",
+    "MES",
+    603,
+    25
+   ],
+   [
+    "B",
+    "4B7",
+    601,
+    67
+   ],
+   [
+    "B",
+    "MES",
+    603,
+    25
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.9,
+  "rows": 4280,
+  "url": "https://files.rcsb.org/download/4YC8.cif"
+ },
+ "4ZZZ": {
+  "aliases": {},
+  "doi": "10.1021/ACS.JMEDCHEM.5B00680",
+  "download_sha256": "73.9e.9f.01.02.e2.03.65.8b.4a.18.41.45.57.e3.b2.09.1a.68.62.ac.d1.8f.58.78.1e.7b.25.d6.df.78.3e",
+  "export_sha256": "fe.5a.ee.3a.f9.ff.0a.3a.cc.44.e4.6b.f2.61.e5.e3.21.9a.2e.78.cf.7a.6e.39.05.70.45.5f.e3.5e.1b.91",
+  "hetero": [
+   [
+    "A",
+    "FSU",
+    2019,
+    18
+   ],
+   [
+    "B",
+    "FSU",
+    2015,
+    18
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.9,
+  "rows": 5676,
+  "url": "https://files.rcsb.org/download/4ZZZ.cif"
+ },
+ "5A00": {
+  "aliases": {},
+  "doi": "10.1021/ACS.JMEDCHEM.5B00680",
+  "download_sha256": "bf.0f.b2.70.47.44.09.d1.b9.66.fb.bf.84.5d.8f.2f.17.d9.cd.94.ad.93.88.e0.45.dd.81.d8.b4.b2.56.87",
+  "export_sha256": "fb.e3.16.94.b1.cd.ea.eb.ab.c9.63.eb.b8.b7.e5.b2.cd.60.70.e3.44.1e.cd.8b.b7.4c.8a.3e.4d.21.f4.9b",
+  "hetero": [
+   [
+    "A",
+    "D7N",
+    2012,
+    28
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.75,
+  "rows": 2737,
+  "url": "https://files.rcsb.org/download/5A00.cif"
+ },
+ "5DS3": {
+  "aliases": {},
+  "doi": "10.1016/j.molcel.2015.10.013",
+  "download_sha256": "1f.06.69.a5.d3.4c.06.84.32.03.c7.87.dc.25.12.7c.c9.77.1c.bb.24.89.ac.de.4f.31.30.32.83.45.c5.0a",
+  "export_sha256": "22.f6.29.db.c0.da.9c.1f.03.45.93.c9.dc.11.da.ce.9f.bc.05.8f.48.a3.1f.ac.cf.51.13.1f.3f.71.65.74",
+  "hetero": [
+   [
+    "A",
+    "1PE",
+    1101,
+    16
+   ],
+   [
+    "A",
+    "09L",
+    1102,
+    32
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.6,
+  "rows": 1988,
+  "url": "https://files.rcsb.org/download/5DS3.cif"
+ },
+ "5EM8": {
+  "aliases": {},
+  "doi": "10.1021/acsmedchemlett.5b00428",
+  "download_sha256": "3d.23.ad.c0.6b.d1.28.26.b2.ee.d5.07.51.67.cd.ca.a1.09.0a.ea.e8.dc.da.37.97.bc.98.04.c7.a9.6d.dc",
+  "export_sha256": "ff.fc.c6.60.fc.ca.77.f5.dc.d5.a4.38.88.33.9c.4d.79.8f.e3.8a.69.87.15.49.4c.46.cb.11.a9.9c.08.ee",
+  "hetero": [
+   [
+    "A",
+    "5Q4",
+    1101,
+    32
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.8,
+  "rows": 2449,
+  "url": "https://files.rcsb.org/download/5EM8.cif"
+ },
+ "5FTO": {
+  "aliases": {},
+  "doi": "10.1021/ACS.JMEDCHEM.6B00064",
+  "download_sha256": "ef.b7.73.79.96.c5.ac.97.12.39.27.b1.3a.58.45.9a.c6.b4.05.b8.fd.ed.1f.38.f8.e7.e5.07.d6.36.6e.b9",
+  "export_sha256": "3d.ea.62.60.c8.d4.71.6e.fb.db.c2.84.cf.fc.cc.97.4a.dd.dd.cd.bf.97.53.a7.a4.2b.f2.c6.e4.07.f7.a3",
+  "hetero": [
+   [
+    "A",
+    "YMX",
+    2402,
+    41
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.22,
+  "rows": 2567,
+  "url": "https://files.rcsb.org/download/5FTO.cif"
+ },
+ "5MO4": {
+  "aliases": {},
+  "doi": "10.1038/nature21702",
+  "download_sha256": "52.05.ad.73.3a.ec.8c.4b.9e.73.13.0c.31.42.4f.72.91.e9.07.66.24.93.c6.5c.e5.6e.cf.29.8a.58.43.d0",
+  "export_sha256": "5e.74.94.ba.e4.c7.e1.4b.8c.85.36.2d.d3.a0.32.17.bd.ae.dc.f4.6a.55.d3.ae.b4.25.e0.5d.a3.81.fb.a9",
+  "hetero": [
+   [
+    "A",
+    "NIL",
+    601,
+    39
+   ],
+   [
+    "A",
+    "AY7",
+    602,
+    31
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.17,
+  "rows": 3770,
+  "url": "https://files.rcsb.org/download/5MO4.cif"
+ },
+ "5O1G": {
+  "aliases": {},
+  "doi": "10.1016/j.ejmech.2018.04.035",
+  "download_sha256": "9c.e3.2d.5a.a6.d5.7e.43.00.c2.55.72.40.46.b9.6b.94.87.da.5b.8c.c4.e1.74.89.c4.fb.c0.0f.e2.28.9b",
+  "export_sha256": "a5.a6.b7.40.c1.3f.ea.ff.d7.2d.50.da.5a.3b.07.b1.e9.b5.a6.3f.aa.47.cf.24.36.89.d2.36.58.64.41.c2",
+  "hetero": [
+   [
+    "A",
+    "9GK",
+    402,
+    25
+   ],
+   [
+    "B",
+    "9GK",
+    402,
+    25
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.35,
+  "rows": 3551,
+  "url": "https://files.rcsb.org/download/5O1G.cif"
+ },
+ "5O1H": {
+  "aliases": {},
+  "doi": "10.1016/j.ejmech.2018.04.035",
+  "download_sha256": "a1.95.19.47.bd.e0.58.29.ac.42.3c.ea.1d.62.ed.e6.d9.c5.be.f2.9f.bb.6b.a8.87.82.ba.98.85.75.31.6c",
+  "export_sha256": "33.55.67.44.dc.1a.b2.7d.f5.3e.b0.01.7d.de.b1.ce.6b.4c.39.42.e3.9b.2c.62.f6.b5.85.f1.48.19.32.06",
+  "hetero": [
+   [
+    "A",
+    "9GN",
+    402,
+    20
+   ],
+   [
+    "B",
+    "9GN",
+    402,
+    20
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.32,
+  "rows": 3547,
+  "url": "https://files.rcsb.org/download/5O1H.cif"
+ },
+ "5O1I": {
+  "aliases": {},
+  "doi": "10.1016/j.ejmech.2018.04.035",
+  "download_sha256": "2e.03.c7.53.57.52.25.b4.8d.00.1d.33.c4.3f.b9.16.d7.1b.ef.00.24.91.6c.15.c0.35.a4.14.ea.3c.9a.bd",
+  "export_sha256": "91.25.0c.e4.76.cb.e9.ae.27.cf.04.35.10.90.2c.b6.1d.34.32.d8.f1.76.10.2d.6a.c3.a7.eb.23.7e.79.19",
+  "hetero": [
+   [
+    "A",
+    "9GH",
+    402,
+    24
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.4,
+  "rows": 3584,
+  "url": "https://files.rcsb.org/download/5O1I.cif"
+ },
+ "5UGA": {
+  "aliases": {},
+  "doi": "10.1021/acs.jmedchem.6b01894",
+  "download_sha256": "5e.5d.c2.fa.8d.41.4a.8c.6f.34.7a.d9.9a.62.52.19.0c.ed.30.e2.98.85.50.90.41.e9.cb.fb.65.08.13.61",
+  "export_sha256": "53.fd.7a.5b.ef.c8.db.d7.d0.c7.09.f0.ff.48.ab.a1.ad.aa.1b.91.4d.bd.79.86.12.eb.f2.43.da.45.b5.d8",
+  "hetero": [
+   [
+    "A",
+    "8BM",
+    9001,
+    35
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.82,
+  "rows": 2530,
+  "url": "https://files.rcsb.org/download/5UGA.cif"
+ },
+ "5UGB": {
+  "aliases": {},
+  "doi": "10.1021/acs.jmedchem.6b01894",
+  "download_sha256": "6c.25.69.ce.36.a6.84.37.1c.f1.b0.af.39.28.a0.55.0b.4c.52.de.64.df.73.85.33.82.26.c9.cd.cc.f5.9f",
+  "export_sha256": "7f.7c.49.48.f2.b1.38.9c.3b.cf.0f.40.97.cb.6e.25.82.e2.1b.a0.84.2f.d1.12.fb.56.77.83.4f.c8.df.e3",
+  "hetero": [
+   [
+    "A",
+    "8BM",
+    9001,
+    35
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.53,
+  "rows": 2492,
+  "url": "https://files.rcsb.org/download/5UGB.cif"
+ },
+ "5VCC": {
+  "aliases": {},
+  "doi": "10.1021/acs.biochem.7b00334",
+  "download_sha256": "41.13.60.1e.6b.d2.a0.35.14.5d.ad.31.62.9f.6e.2e.1f.15.5b.48.fe.7a.c9.30.34.80.50.c9.0b.94.db.87",
+  "export_sha256": "ab.ea.8e.25.8d.90.fb.55.2b.f3.be.d9.d0.8e.41.65.8d.e7.7c.b2.f0.eb.ba.bf.9a.be.e1.40.96.96.58.bb",
+  "hetero": [
+   [
+    "A",
+    "HEM",
+    601,
+    43
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.7,
+  "rows": 4229,
+  "url": "https://files.rcsb.org/download/5VCC.cif"
+ },
+ "5VFI": {
+  "aliases": {},
+  "doi": "10.1021/acs.jmedchem.7b01712",
+  "download_sha256": "d8.fb.23.60.f8.91.ee.cb.b9.ea.05.17.17.8e.e2.45.3e.2f.a3.39.5d.12.b2.f6.96.de.ee.1f.c9.a7.a1.c5",
+  "export_sha256": "72.dd.d8.05.38.e0.de.67.7a.c0.f7.f9.5d.d1.b4.f6.5b.1e.78.b5.34.54.66.f9.37.47.d4.b2.7d.6b.9a.2b",
+  "hetero": [
+   [
+    "A",
+    "9AJ",
+    701,
+    49
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.59,
+  "rows": 2706,
+  "url": "https://files.rcsb.org/download/5VFI.cif"
+ },
+ "5VGO": {
+  "aliases": {},
+  "doi": "10.1021/acsmedchemlett.7b00103",
+  "download_sha256": "c9.89.34.95.dc.a7.48.2c.ef.cf.c5.fe.4b.3a.92.17.9d.d0.6d.93.0a.0d.7c.c2.f1.dd.a5.86.be.d2.50.94",
+  "export_sha256": "1d.ac.64.b2.4d.1c.53.e6.6a.5a.a0.65.94.de.51.c7.d3.db.c4.51.75.6b.02.23.3e.bd.82.e5.03.38.d7.9e",
+  "hetero": [
+   [
+    "A",
+    "PG0",
+    705,
+    8
+   ],
+   [
+    "A",
+    "PG0",
+    706,
+    8
+   ],
+   [
+    "A",
+    "9B1",
+    707,
+    38
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.621,
+  "rows": 2605,
+  "url": "https://files.rcsb.org/download/5VGO.cif"
+ },
+ "5X27": {
+  "aliases": {},
+  "doi": "10.18632/oncotarget.24113",
+  "download_sha256": "13.d6.0a.58.ed.60.e8.b3.07.6b.60.66.a9.97.f3.5b.8e.15.3b.6a.5c.7d.e6.b7.a0.fb.3e.7f.db.59.d0.31",
+  "export_sha256": "08.e6.52.21.d7.48.3c.67.18.33.14.af.5e.12.7b.df.af.45.8f.09.d3.12.a4.77.bb.6a.a5.ed.b4.d0.d0.db",
+  "hetero": [
+   [
+    "A",
+    "7XR",
+    1101,
+    35
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.952,
+  "rows": 2443,
+  "url": "https://files.rcsb.org/download/5X27.cif"
+ },
+ "5XDK": {
+  "aliases": {},
+  "doi": "10.18632/oncotarget.18588",
+  "download_sha256": "dd.d5.3f.f0.54.bc.6b.0d.0d.a6.04.20.87.eb.16.51.f3.a2.41.97.47.40.e4.36.87.d4.5d.6c.10.f0.1b.82",
+  "export_sha256": "d6.ed.66.8b.47.8a.f2.a6.67.1e.f4.73.65.75.50.0d.47.d1.cf.17.1b.f0.dd.e3.a7.89.8c.8a.0d.9e.61.33",
+  "hetero": [
+   [
+    "A",
+    "8JC",
+    1101,
+    40
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.346,
+  "rows": 2544,
+  "url": "https://files.rcsb.org/download/5XDK.cif"
+ },
+ "5XDL": {
+  "aliases": {},
+  "doi": "10.18632/oncotarget.18588",
+  "download_sha256": "81.60.6a.a3.7d.d2.82.ad.34.08.70.0b.fb.7a.71.7e.97.70.46.b1.49.40.63.0f.eb.db.1a.d6.de.4a.76.1a",
+  "export_sha256": "04.b5.bf.4e.ff.82.45.08.21.37.4a.4a.1d.a7.b3.dd.69.e7.07.48.3c.2f.02.47.4e.eb.04.e6.bd.05.64.9f",
+  "hetero": [
+   [
+    "A",
+    "8JC",
+    1101,
+    40
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.7,
+  "rows": 2343,
+  "url": "https://files.rcsb.org/download/5XDL.cif"
+ },
+ "6GGA": {
+  "aliases": {},
+  "doi": "10.4155/fmc-2019-0181",
+  "download_sha256": "d2.68.e5.cd.b5.60.9f.34.eb.f9.5f.d1.64.3f.a8.cc.0c.62.a1.2e.1f.6b.4f.2e.c0.80.e6.91.56.20.1b.28",
+  "export_sha256": "70.98.ae.01.62.7c.53.d8.46.ac.fe.e8.9b.31.ef.50.f0.b5.1d.ac.3e.2c.04.1c.2b.a2.39.01.8b.72.72.1b",
+  "hetero": [
+   [
+    "A",
+    "EY2",
+    401,
+    19
+   ],
+   [
+    "B",
+    "EY2",
+    401,
+    19
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.55000123008,
+  "rows": 3485,
+  "url": "https://files.rcsb.org/download/6GGA.cif"
+ },
+ "6GGB": {
+  "aliases": {},
+  "doi": "10.4155/fmc-2019-0181",
+  "download_sha256": "ca.d7.40.aa.f4.c8.59.3d.6a.a0.50.56.40.72.55.58.d5.3e.93.28.93.05.12.98.68.bd.8e.64.e5.28.d3.63",
+  "export_sha256": "0f.ef.d6.5c.78.07.a2.74.79.5f.e8.da.1f.f0.1a.d7.63.53.34.58.5c.2e.27.96.8f.d1.10.e8.0c.f9.71.7f",
+  "hetero": [
+   [
+    "A",
+    "EXQ",
+    402,
+    23
+   ],
+   [
+    "B",
+    "EPE",
+    403,
+    15
+   ],
+   [
+    "B",
+    "EXQ",
+    404,
+    23
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.32,
+  "rows": 3692,
+  "url": "https://files.rcsb.org/download/6GGB.cif"
+ },
+ "6GGC": {
+  "aliases": {},
+  "doi": "10.4155/fmc-2019-0181",
+  "download_sha256": "4d.56.db.c2.ac.e0.81.0c.03.63.1f.1c.83.7c.dc.2c.57.32.a1.f8.6b.b9.ca.61.d3.fa.93.83.b3.30.70.2a",
+  "export_sha256": "73.a6.91.ba.77.a1.8c.55.72.a5.fa.f3.a8.38.f0.b2.c6.f5.47.08.1f.b9.29.72.38.80.f9.21.49.91.6d.d2",
+  "hetero": [
+   [
+    "A",
+    "EXN",
+    402,
+    23
+   ],
+   [
+    "B",
+    "EXN",
+    402,
+    23
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.24,
+  "rows": 3618,
+  "url": "https://files.rcsb.org/download/6GGC.cif"
+ },
+ "6GGF": {
+  "aliases": {},
+  "doi": "10.4155/fmc-2019-0181",
+  "download_sha256": "87.ed.48.6e.8c.de.b9.f5.64.93.ca.b3.83.e2.c1.50.e2.49.26.01.ea.3c.7b.a6.57.4f.c8.0f.73.81.84.f2",
+  "export_sha256": "ab.53.8f.da.57.93.52.2e.76.b1.2f.09.b4.e2.47.4c.67.e8.46.88.65.6a.b8.e5.51.fc.82.b8.0c.05.26.27",
+  "hetero": [
+   [
+    "A",
+    "EXQ",
+    402,
+    24
+   ],
+   [
+    "B",
+    "EXQ",
+    402,
+    24
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.32000022323,
+  "rows": 3624,
+  "url": "https://files.rcsb.org/download/6GGF.cif"
+ },
+ "6P3D": {
+  "aliases": {},
+  "doi": "10.1038/s41467-020-18123-2",
+  "download_sha256": "42.1d.53.45.7c.8a.27.1e.77.99.a0.1f.cc.37.0b.9d.90.40.ab.c4.3c.40.fd.4f.d1.94.bf.a7.bc.bc.30.6f",
+  "export_sha256": "a6.f2.69.a9.b8.82.64.54.e5.61.f2.1d.0a.de.ef.57.b7.72.18.f2.f6.2d.4a.47.f1.71.e0.5a.1b.82.48.81",
+  "hetero": [
+   [
+    "A",
+    "0LI",
+    1001,
+    39
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.11,
+  "rows": 2293,
+  "url": "https://files.rcsb.org/download/6P3D.cif"
+ },
+ "6VKK": {
+  "aliases": {},
+  "doi": "10.1126/science.aax6367",
+  "download_sha256": "e9.bb.c7.07.ae.9e.c6.48.14.f0.2f.08.e9.e1.7b.61.72.96.2b.fa.a9.39.f5.c8.cc.82.01.17.7b.94.9c.3d",
+  "export_sha256": "ee.7f.cc.0d.fd.81.70.8e.92.b3.cc.89.75.2f.48.cd.43.c6.a6.d1.37.8a.87.ab.e0.39.f1.22.66.44.65.cb",
+  "hetero": [
+   [
+    "A",
+    "RPB",
+    1101,
+    24
+   ],
+   [
+    "D",
+    "RPB",
+    1101,
+    24
+   ],
+   [
+    "C",
+    "RPB",
+    1101,
+    24
+   ],
+   [
+    "B",
+    "RPB",
+    1202,
+    24
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.1,
+  "rows": 11126,
+  "url": "https://files.rcsb.org/download/6VKK.cif"
+ },
+ "7AAC": {
+  "aliases": {},
+  "doi": "10.1093/nar/gkab020",
+  "download_sha256": "60.b2.b2.1e.ba.9a.a0.55.12.ea.dc.98.f3.be.42.8b.7a.fa.2b.e9.86.19.90.81.cb.3e.f0.cc.68.fa.8e.e1",
+  "export_sha256": "f1.06.69.3d.9a.d3.ec.c3.26.a1.4f.b9.89.4c.60.aa.81.9c.87.dc.cb.2a.7d.fd.b3.2f.75.59.83.65.5c.8c",
+  "hetero": [
+   [
+    "A",
+    "78P",
+    1101,
+    18
+   ],
+   [
+    "B",
+    "78P",
+    1101,
+    18
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.593,
+  "rows": 6013,
+  "url": "https://files.rcsb.org/download/7AAC.cif"
+ },
+ "7AAD": {
+  "aliases": {},
+  "doi": "10.1093/nar/gkab020",
+  "download_sha256": "3e.20.cc.44.5e.ac.9f.b6.c4.6a.2f.38.89.9b.30.9b.ef.b1.3f.9c.c8.97.1b.07.b5.fa.ad.f1.be.1a.db.37",
+  "export_sha256": "af.f3.bd.78.0d.92.12.44.db.0d.96.22.bd.6a.8a.c1.78.8d.51.12.76.f7.b7.e0.7d.16.b9.ae.3c.28.89.13",
+  "hetero": [
+   [
+    "A",
+    "09L",
+    1101,
+    32
+   ],
+   [
+    "B",
+    "09L",
+    1101,
+    32
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.21,
+  "rows": 5644,
+  "url": "https://files.rcsb.org/download/7AAD.cif"
+ },
+ "7AUD": {
+  "aliases": {},
+  "doi": "10.7554/eLife.65339",
+  "download_sha256": "a2.09.51.ac.79.1c.4a.e7.be.f2.0f.24.a7.bc.08.8b.86.02.59.24.26.e8.a4.80.cb.69.d3.8a.73.92.f9.e5",
+  "export_sha256": "5c.e2.d7.4f.0a.9d.2e.8b.af.11.da.32.50.f6.b7.ef.7a.f4.f7.ac.b9.fe.07.73.ad.5a.c4.62.77.6d.88.64",
+  "hetero": [
+   [
+    "A",
+    "ADP",
+    1302,
+    27
+   ],
+   [
+    "A",
+    "RY8",
+    1303,
+    27
+   ],
+   [
+    "A",
+    "PG4",
+    1304,
+    13
+   ],
+   [
+    "A",
+    "PG4",
+    1305,
+    13
+   ],
+   [
+    "B",
+    "ADP",
+    1302,
+    27
+   ],
+   [
+    "B",
+    "RY8",
+    1303,
+    27
+   ],
+   [
+    "B",
+    "PG4",
+    1304,
+    13
+   ],
+   [
+    "C",
+    "ADP",
+    1302,
+    27
+   ],
+   [
+    "C",
+    "RY8",
+    1303,
+    27
+   ],
+   [
+    "C",
+    "PG4",
+    1304,
+    13
+   ],
+   [
+    "C",
+    "PG4",
+    1305,
+    13
+   ],
+   [
+    "D",
+    "ADP",
+    1302,
+    27
+   ],
+   [
+    "D",
+    "RY8",
+    1303,
+    27
+   ],
+   [
+    "D",
+    "PG4",
+    1304,
+    13
+   ],
+   [
+    "E",
+    "ADP",
+    1302,
+    27
+   ],
+   [
+    "E",
+    "RY8",
+    1303,
+    27
+   ],
+   [
+    "E",
+    "PG4",
+    1304,
+    13
+   ],
+   [
+    "F",
+    "ADP",
+    1302,
+    27
+   ],
+   [
+    "F",
+    "RY8",
+    1303,
+    27
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.96,
+  "rows": 25271,
+  "url": "https://files.rcsb.org/download/7AUD.cif"
+ },
+ "7CN1": {
+  "aliases": {},
+  "doi": "10.1016/j.str.2020.12.007",
+  "download_sha256": "48.98.51.93.4f.b8.75.b7.9f.72.cb.62.8c.94.6b.84.bd.76.25.2e.78.78.22.93.be.10.49.b6.d7.4e.ed.7e",
+  "export_sha256": "e9.48.92.67.20.f9.90.ba.ca.91.b9.03.e6.13.81.37.f1.15.89.62.79.89.8c.08.78.f9.12.21.6d.0d.3d.ad",
+  "hetero": [],
+  "method": "ELECTRON MICROSCOPY",
+  "resolution": 3.7,
+  "rows": 6290,
+  "url": "https://files.rcsb.org/download/7CN1.cif"
+ },
+ "7EW9": {
+  "aliases": {},
+  "doi": "10.1038/s41421-021-00368-w",
+  "download_sha256": "66.1b.fe.28.38.c4.63.cf.61.50.14.b6.7b.34.e2.05.8c.d5.73.74.bd.1c.ad.08.03.51.c2.0e.c9.c0.ad.1b",
+  "export_sha256": "1b.43.ee.51.71.89.55.4d.39.42.3f.11.12.b0.53.9c.21.8f.cc.cc.8e.ca.d4.d6.69.ac.aa.a4.64.18.f6.3d",
+  "hetero": [
+   [
+    "A",
+    "05C",
+    302,
+    36
+   ],
+   [
+    "A",
+    "GDP",
+    303,
+    28
+   ],
+   [
+    "B",
+    "05C",
+    302,
+    36
+   ],
+   [
+    "B",
+    "GDP",
+    303,
+    28
+   ],
+   [
+    "C",
+    "GDP",
+    302,
+    28
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.13,
+  "rows": 4450,
+  "url": "https://files.rcsb.org/download/7EW9.cif"
+ },
+ "7EWA": {
+  "aliases": {},
+  "doi": "10.1038/s41421-021-00368-w",
+  "download_sha256": "9e.ef.44.0a.16.9f.f3.f9.eb.e3.c9.a9.a8.6f.37.19.d0.14.de.4f.94.33.1e.8d.8c.60.40.1e.cd.0e.8e.25",
+  "export_sha256": "f7.cc.62.4d.16.8b.b6.40.80.19.83.45.5d.f2.2c.af.d6.d1.58.23.39.15.2d.09.ba.88.f2.e4.31.29.67.52",
+  "hetero": [
+   [
+    "A",
+    "GDP",
+    302,
+    28
+   ],
+   [
+    "A",
+    "05F",
+    303,
+    37
+   ],
+   [
+    "B",
+    "05F",
+    202,
+    37
+   ],
+   [
+    "B",
+    "GNP",
+    203,
+    32
+   ],
+   [
+    "C",
+    "GNP",
+    202,
+    32
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.25,
+  "rows": 4239,
+  "url": "https://files.rcsb.org/download/7EWA.cif"
+ },
+ "7EWB": {
+  "aliases": {},
+  "doi": "10.1038/s41421-021-00368-w",
+  "download_sha256": "1a.56.53.56.30.d3.57.35.e6.88.ad.7b.2c.79.95.c4.c7.bf.78.09.fd.7f.3a.44.a6.9a.17.1d.24.9b.39.f8",
+  "export_sha256": "87.43.7c.54.f3.ee.a5.28.6b.c3.82.18.bd.b0.54.94.91.13.a6.d2.88.12.67.d0.31.6e.d9.6f.a5.e1.bd.4e",
+  "hetero": [
+   [
+    "A",
+    "GDP",
+    302,
+    28
+   ],
+   [
+    "A",
+    "05I",
+    303,
+    37
+   ],
+   [
+    "B",
+    "05I",
+    202,
+    37
+   ],
+   [
+    "B",
+    "GNP",
+    203,
+    32
+   ],
+   [
+    "C",
+    "05I",
+    202,
+    37
+   ],
+   [
+    "C",
+    "GNP",
+    203,
+    32
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.99,
+  "rows": 4576,
+  "url": "https://files.rcsb.org/download/7EWB.cif"
+ },
+ "7KK3": {
+  "aliases": {},
+  "doi": "10.1074/jbc.RA120.016573",
+  "download_sha256": "82.ed.65.1f.bc.0a.1b.7f.16.04.61.73.5a.23.d0.4a.7e.6d.f8.ea.1b.67.bf.f0.3d.7c.21.d8.5c.ea.ca.28",
+  "export_sha256": "d7.73.f0.e8.0a.73.05.92.e3.fe.56.fe.a9.7b.d1.ed.6d.88.35.42.93.36.40.a0.61.58.98.1c.27.42.9c.57",
+  "hetero": [
+   [
+    "A",
+    "2YQ",
+    9001,
+    28
+   ],
+   [
+    "B",
+    "2YQ",
+    9001,
+    28
+   ],
+   [
+    "C",
+    "2YQ",
+    9001,
+    28
+   ],
+   [
+    "D",
+    "2YQ",
+    9001,
+    28
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.06,
+  "rows": 10984,
+  "url": "https://files.rcsb.org/download/7KK3.cif"
+ },
+ "7KK4": {
+  "aliases": {},
+  "doi": "10.1074/jbc.RA120.016573",
+  "download_sha256": "18.60.f7.41.77.7b.e6.10.10.31.70.93.c0.60.a4.59.b9.49.23.39.24.16.2a.12.22.6e.8c.0f.b4.eb.37.cd",
+  "export_sha256": "bb.bb.5d.9b.28.ab.50.98.3d.b8.b3.c8.25.04.c4.b5.b0.4e.bf.13.ef.2c.9a.60.2d.39.22.70.42.bf.c1.7d",
+  "hetero": [
+   [
+    "A",
+    "09L",
+    9001,
+    32
+   ],
+   [
+    "B",
+    "09L",
+    9001,
+    32
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.96,
+  "rows": 5601,
+  "url": "https://files.rcsb.org/download/7KK4.cif"
+ },
+ "7KK6": {
+  "aliases": {},
+  "doi": "10.1074/jbc.RA120.016573",
+  "download_sha256": "2b.8b.a8.d1.71.bf.7e.58.4e.d4.89.e4.12.d0.df.ee.f7.d8.92.9f.be.78.ec.74.2c.7f.37.e6.0e.dd.b7.f2",
+  "export_sha256": "fb.45.23.c5.ee.94.9e.91.01.69.42.91.f2.28.3f.f5.4d.94.e4.9e.f5.ef.23.2a.91.bb.88.ce.1f.06.2d.1a",
+  "hetero": [
+   [
+    "A",
+    "78P",
+    9001,
+    18
+   ],
+   [
+    "B",
+    "78P",
+    9001,
+    18
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.06,
+  "rows": 5734,
+  "url": "https://files.rcsb.org/download/7KK6.cif"
+ },
+ "7N4Q": {
+  "aliases": {},
+  "doi": "10.1016/j.bmc.2021.116275",
+  "download_sha256": "34.c7.fc.b0.25.28.4e.1d.66.19.07.f0.6a.0e.4e.dc.54.cd.f0.c5.65.2a.25.dc.09.99.a3.89.13.cd.b5.9f",
+  "export_sha256": "fb.09.e5.36.5d.5c.35.5e.ef.ec.d4.bc.39.96.7f.7e.b5.d2.68.2e.d9.64.67.4c.00.41.99.50.74.8d.b0.9d",
+  "hetero": [
+   [
+    "A",
+    "0B9",
+    701,
+    31
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.5,
+  "rows": 2412,
+  "url": "https://files.rcsb.org/download/7N4Q.cif"
+ },
+ "7PG5": {
+  "aliases": {},
+  "doi": "10.1038/s41586-023-05972-2",
+  "download_sha256": "1a.a5.b2.d2.73.e6.27.37.b1.78.5f.6a.b7.ce.26.9d.c0.bf.d8.3e.f7.ca.78.19.9b.63.55.b0.3e.c2.61.eb",
+  "export_sha256": "35.09.da.56.7f.1a.ea.a9.62.43.b9.59.31.ea.60.a9.8c.4a.9a.b9.a3.10.03.dc.b0.c4.91.7a.3f.b3.a1.8c",
+  "hetero": [],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.20029074868,
+  "rows": 10787,
+  "url": "https://files.rcsb.org/download/7PG5.cif"
+ },
+ "7R7K": {
+  "aliases": {},
+  "doi": "10.1038/s43018-022-00399-6",
+  "download_sha256": "d6.4d.1e.c7.b1.03.14.a2.62.2b.78.04.4a.89.24.89.48.53.f0.68.d0.7b.29.12.04.4f.79.4c.62.fb.da.39",
+  "export_sha256": "c9.4f.ca.39.9b.0b.97.28.13.1b.92.09.79.81.94.c4.fa.50.9a.13.34.cb.a9.23.51.77.6a.6a.d2.db.fc.c5",
+  "hetero": [
+   [
+    "A",
+    "25J",
+    1501,
+    51
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.831,
+  "rows": 2582,
+  "url": "https://files.rcsb.org/download/7R7K.cif"
+ },
+ "7RPZ": {
+  "aliases": {},
+  "doi": "10.1021/acs.jmedchem.1c01688",
+  "download_sha256": "10.2f.e7.db.c6.30.e3.76.24.59.7e.e3.c2.04.44.6b.83.9c.26.07.9c.70.14.da.88.51.14.31.2a.f5.76.ee",
+  "export_sha256": "64.cf.e9.86.a1.ac.42.15.bc.8d.97.52.fd.ea.fe.50.d5.7f.6e.13.64.17.55.bf.c2.8b.e1.07.37.f7.06.40",
+  "hetero": [
+   [
+    "A",
+    "GDP",
+    201,
+    28
+   ],
+   [
+    "A",
+    "6IC",
+    202,
+    44
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.3,
+  "rows": 1693,
+  "url": "https://files.rcsb.org/download/7RPZ.cif"
+ },
+ "7U8H": {
+  "aliases": {},
+  "doi": "10.1021/acs.jmedchem.2c01120",
+  "download_sha256": "5c.24.1e.2e.70.06.6e.f1.21.e0.4d.62.1f.a5.c9.33.ab.8d.90.86.27.ff.b9.03.18.1e.d4.46.21.e3.73.f1",
+  "export_sha256": "9f.00.03.61.c6.9c.58.96.54.a0.0e.1a.9a.28.63.a6.32.09.06.e7.23.1d.da.47.c8.7d.62.1a.11.f4.13.b7",
+  "hetero": [
+   [
+    "A",
+    "2XO",
+    201,
+    11
+   ],
+   [
+    "A",
+    "GDP",
+    202,
+    28
+   ],
+   [
+    "A",
+    "LX6",
+    204,
+    12
+   ],
+   [
+    "B",
+    "2XO",
+    201,
+    11
+   ],
+   [
+    "B",
+    "GDP",
+    202,
+    28
+   ],
+   [
+    "B",
+    "LX6",
+    204,
+    12
+   ],
+   [
+    "C",
+    "2XO",
+    201,
+    11
+   ],
+   [
+    "C",
+    "GDP",
+    202,
+    28
+   ],
+   [
+    "D",
+    "2XO",
+    201,
+    11
+   ],
+   [
+    "D",
+    "GDP",
+    202,
+    28
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.702,
+  "rows": 6340,
+  "url": "https://files.rcsb.org/download/7U8H.cif"
+ },
+ "8AZV": {
+  "aliases": {},
+  "doi": "10.1038/s41586-023-06123-3",
+  "download_sha256": "87.19.0b.db.15.5d.62.f8.2a.7b.d4.9c.f4.b4.b6.5a.b5.74.9e.e1.78.bc.22.44.97.f9.49.98.af.16.d7.13",
+  "export_sha256": "41.e7.35.51.76.3a.d7.d3.ec.80.70.28.5c.03.0d.6f.5d.ba.1a.56.34.04.cf.4e.ad.ea.52.58.0d.b8.c4.3e",
+  "hetero": [
+   [
+    "A",
+    "GDP",
+    201,
+    40
+   ],
+   [
+    "A",
+    "OFU",
+    205,
+    61
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.05,
+  "rows": 3212,
+  "url": "https://files.rcsb.org/download/8AZV.cif"
+ },
+ "8AZX": {
+  "aliases": {},
+  "doi": "10.1038/s41586-023-06123-3",
+  "download_sha256": "fd.80.b7.17.ac.cb.48.89.78.a6.79.dd.0f.69.07.13.e3.eb.66.7c.53.78.63.9c.7e.c2.f7.a5.2c.e1.8b.a2",
+  "export_sha256": "b2.67.82.b9.6f.6d.3a.6d.3a.35.e4.8a.94.92.6d.fa.ff.4b.b6.f1.22.54.07.2f.bd.a0.82.d0.5d.64.02.d6",
+  "hetero": [
+   [
+    "A",
+    "GDP",
+    201,
+    40
+   ],
+   [
+    "A",
+    "OFU",
+    205,
+    61
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.04,
+  "rows": 3116,
+  "url": "https://files.rcsb.org/download/8AZX.cif"
+ },
+ "8AZY": {
+  "aliases": {},
+  "doi": "10.1038/s41586-023-06123-3",
+  "download_sha256": "ae.7b.d8.c0.77.54.0d.64.2c.20.23.2c.d2.3f.6c.24.e2.84.09.7f.90.e9.d3.a5.4b.68.e0.65.71.b6.3d.88",
+  "export_sha256": "20.ab.88.a3.de.e5.d2.a3.f4.9b.6a.cb.6a.85.90.93.f9.7b.aa.a5.6d.48.63.6f.e6.52.17.4a.2c.80.e1.1a",
+  "hetero": [
+   [
+    "A",
+    "GDP",
+    201,
+    40
+   ],
+   [
+    "A",
+    "OFU",
+    207,
+    61
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.09,
+  "rows": 3100,
+  "url": "https://files.rcsb.org/download/8AZY.cif"
+ },
+ "8AZZ": {
+  "aliases": {},
+  "doi": "10.1038/s41586-023-06123-3",
+  "download_sha256": "4f.e9.07.53.98.b1.3e.5d.72.07.bc.80.68.ad.a3.07.c0.c1.39.b1.8e.f5.5c.36.14.c1.e0.c4.fa.3a.0e.65",
+  "export_sha256": "53.7b.8b.ae.06.ef.63.16.e5.07.9d.0e.f9.dd.05.1b.86.6f.ee.1f.b7.97.21.aa.65.62.e0.73.27.2d.e8.9c",
+  "hetero": [
+   [
+    "A",
+    "GDP",
+    201,
+    40
+   ],
+   [
+    "A",
+    "OFU",
+    205,
+    61
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.02,
+  "rows": 3176,
+  "url": "https://files.rcsb.org/download/8AZZ.cif"
+ },
+ "8B00": {
+  "aliases": {},
+  "doi": "10.1038/s41586-023-06123-3",
+  "download_sha256": "12.fe.a8.5c.4a.dd.e8.11.e2.cb.a4.89.e3.39.68.0b.9d.86.0c.23.be.30.fe.b8.2b.c5.92.7e.6f.32.c5.6d",
+  "export_sha256": "03.4a.f1.ee.fe.dd.4a.43.83.9c.b2.fb.b4.bc.89.10.f5.c6.4e.b0.69.c8.d6.0e.4d.e0.63.1d.e5.71.cb.8e",
+  "hetero": [
+   [
+    "A",
+    "GDP",
+    201,
+    40
+   ],
+   [
+    "A",
+    "OFU",
+    206,
+    61
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.04,
+  "rows": 3067,
+  "url": "https://files.rcsb.org/download/8B00.cif"
+ },
+ "8FLN": {
+  "aliases": {},
+  "doi": "10.1182/blood.2022018674",
+  "download_sha256": "8c.b1.60.1f.39.9c.6b.b4.78.08.f8.a8.f1.a2.c4.fc.80.56.95.be.5b.87.52.b8.e0.43.09.06.82.88.c9.cd",
+  "export_sha256": "ad.c3.de.39.6b.63.16.f4.e5.47.b7.5c.58.93.27.c0.9e.30.cb.5c.fe.e5.04.e4.fe.e3.78.5a.50.45.9c.a5",
+  "hetero": [
+   [
+    "A",
+    "Y7W",
+    701,
+    34
+   ],
+   [
+    "A",
+    "BTB",
+    705,
+    14
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.334,
+  "rows": 2403,
+  "url": "https://files.rcsb.org/download/8FLN.cif"
+ },
+ "8PFO": {
+  "aliases": {},
+  "doi": "10.1038/s41586-024-07350-y",
+  "download_sha256": "3d.e1.44.32.27.e5.3a.2f.c9.2f.8b.05.69.b5.ee.40.a1.00.24.7e.61.77.f0.84.51.d3.eb.e7.24.17.c8.b6",
+  "export_sha256": "41.85.10.a1.8d.24.f7.4e.bf.a6.f3.15.d1.50.dd.b6.06.38.a6.f2.e2.6e.c7.1d.8f.2a.63.4b.e5.7a.6b.a8",
+  "hetero": [
+   [
+    "A",
+    "YHC",
+    2002,
+    61
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.9,
+  "rows": 3575,
+  "url": "https://files.rcsb.org/download/8PFO.cif"
+ },
+ "8TSA": {
+  "aliases": {},
+  "doi": "10.1158/2159-8290.CD-23-0944",
+  "download_sha256": "43.f8.dd.21.90.50.25.19.6a.95.82.4f.d7.8d.b3.8c.48.4b.77.45.89.bf.1a.28.e6.9e.a4.d7.48.fa.14.1c",
+  "export_sha256": "4a.d5.86.8b.97.c1.f3.40.a3.27.63.e5.97.34.3c.eb.e6.8f.0d.e5.61.52.1f.58.64.01.46.4b.ae.09.16.81",
+  "hetero": [
+   [
+    "A",
+    "UIW",
+    1101,
+    47
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.51,
+  "rows": 21101,
+  "url": "https://files.rcsb.org/download/8TSA.cif"
+ },
+ "9D3W": {
+  "aliases": {
+   "A1A5L": "X01"
+  },
+  "doi": "10.1021/acs.jmedchem.4c01405",
+  "download_sha256": "42.61.e5.21.f4.28.c4.1d.40.de.6e.34.ae.15.63.58.dd.89.59.7d.9f.41.bd.35.bb.e4.97.1e.13.87.11.ec",
+  "export_sha256": "ba.9d.ed.db.49.11.cf.17.ad.8e.99.27.81.90.4c.93.0b.0e.79.6d.d0.cc.cc.55.f4.1e.41.bc.cd.0a.a9.c6",
+  "hetero": [
+   [
+    "A",
+    "X01",
+    1101,
+    67
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 2.53,
+  "rows": 4996,
+  "url": "https://files.rcsb.org/download/9D3W.cif"
+ },
+ "9GBE": {
+  "aliases": {
+   "A1IJ8": "X01"
+  },
+  "doi": "10.1158/2159-8290.CD-24-0231",
+  "download_sha256": "1f.85.7b.8c.6d.8d.0b.d4.2e.9c.6e.21.cb.ce.e0.a0.8f.f0.de.89.49.3c.04.ad.71.a8.33.9b.fa.71.b9.4d",
+  "export_sha256": "71.51.79.d8.2b.6e.61.f3.d1.23.3b.72.d1.5d.90.16.e0.7a.c9.8d.92.df.6c.75.5c.11.5f.77.a2.bf.0b.79",
+  "hetero": [
+   [
+    "A",
+    "X01",
+    1501,
+    32
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.58,
+  "rows": 2782,
+  "url": "https://files.rcsb.org/download/9GBE.cif"
+ },
+ "9O0N": {
+  "aliases": {},
+  "doi": "10.1038/s41467-026-68319-1",
+  "download_sha256": "9c.a3.2c.46.ab.ff.e5.82.ca.46.0a.c6.8e.15.f3.42.ec.bd.6b.92.73.97.21.d0.0e.18.5f.59.68.34.c9.a7",
+  "export_sha256": "82.b0.89.e2.be.49.d2.13.53.ac.48.10.b2.aa.ba.8e.8a.16.7b.df.fa.70.5c.77.40.01.49.75.10.b1.5e.3b",
+  "hetero": [
+   [
+    "A",
+    "GDP",
+    201,
+    28
+   ],
+   [
+    "A",
+    "6IC",
+    203,
+    44
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.4,
+  "rows": 1627,
+  "url": "https://files.rcsb.org/download/9O0N.cif"
+ },
+ "9O0O": {
+  "aliases": {},
+  "doi": "10.1038/s41467-026-68319-1",
+  "download_sha256": "36.b8.ee.a0.3d.98.46.ef.cb.d8.8e.60.42.a1.6e.fe.0c.93.03.d8.52.67.26.df.b3.6f.63.a5.b6.fc.e4.2d",
+  "export_sha256": "c7.fc.02.b6.79.21.fe.12.7d.ee.d9.d1.f9.de.5e.e9.bd.d5.67.99.6c.e3.1f.ac.85.1b.09.1e.20.e0.16.70",
+  "hetero": [
+   [
+    "A",
+    "GNP",
+    201,
+    32
+   ],
+   [
+    "A",
+    "6IC",
+    203,
+    44
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.9,
+  "rows": 1637,
+  "url": "https://files.rcsb.org/download/9O0O.cif"
+ },
+ "9S9O": {
+  "aliases": {
+   "A1JMR": "X01"
+  },
+  "doi": "10.1038/s41419-026-08492-9",
+  "download_sha256": "5e.48.22.56.90.60.06.58.15.d1.94.40.e9.9d.ed.ac.c9.e1.a5.55.8b.7a.40.66.b1.4f.b8.53.dc.8d.70.74",
+  "export_sha256": "a0.f6.ad.a9.1f.79.1a.b8.ef.63.09.35.3d.10.2d.12.78.58.21.61.d8.3f.c6.61.d3.2a.dc.59.4c.38.a0.9f",
+  "hetero": [
+   [
+    "A",
+    "X01",
+    402,
+    39
+   ],
+   [
+    "B",
+    "X01",
+    402,
+    39
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.49,
+  "rows": 3714,
+  "url": "https://files.rcsb.org/download/9S9O.cif"
+ },
+ "9U8J": {
+  "aliases": {},
+  "doi": "",
+  "download_sha256": "38.c7.e7.65.f4.15.49.b9.02.32.cf.28.2c.6f.ba.20.d7.38.7b.5f.1a.05.72.b7.e7.db.13.1f.07.ef.cd.42",
+  "export_sha256": "ab.a3.53.34.28.86.57.88.ce.7b.a9.c3.87.b3.23.0d.4d.6b.2d.4e.52.58.e4.0c.34.1e.f5.02.02.7e.cc.ef",
+  "hetero": [
+   [
+    "A",
+    "GDP",
+    201,
+    28
+   ],
+   [
+    "A",
+    "6IC",
+    202,
+    44
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.34,
+  "rows": 1577,
+  "url": "https://files.rcsb.org/download/9U8J.cif"
+ },
+ "9XBZ": {
+  "aliases": {
+   "A1EZK": "X01"
+  },
+  "doi": "10.1021/acs.jmedchem.6c01832",
+  "download_sha256": "86.fb.77.64.10.27.ed.06.42.2d.9e.e0.ca.01.f6.f3.ac.68.ee.8c.ee.e2.32.7b.01.e4.a3.e1.43.1c.65.ae",
+  "export_sha256": "2f.20.a9.55.21.f0.ba.57.fc.3d.1c.df.7e.68.a8.2b.92.12.c3.8d.91.08.a0.97.e4.8e.83.58.1b.5e.66.ad",
+  "hetero": [
+   [
+    "A",
+    "X01",
+    201,
+    45
+   ],
+   [
+    "A",
+    "GDP",
+    202,
+    28
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.34,
+  "rows": 1475,
+  "url": "https://files.rcsb.org/download/9XBZ.cif"
+ },
+ "9Y56": {
+  "aliases": {
+   "A1CSI": "X01"
+  },
+  "doi": "10.1021/acs.jmedchem.5c02785",
+  "download_sha256": "ea.cf.dd.37.05.6b.7b.99.91.84.91.19.64.20.5f.03.7b.c4.5a.1d.a3.bc.35.df.97.de.10.37.6c.84.66.34",
+  "export_sha256": "4c.47.ad.f4.d0.c6.44.af.8a.a1.ca.1a.57.a4.f2.ae.f3.25.a7.09.eb.15.5d.05.df.e3.93.d0.c3.6e.c9.db",
+  "hetero": [
+   [
+    "A",
+    "IMD",
+    701,
+    5
+   ],
+   [
+    "A",
+    "X01",
+    702,
+    48
+   ]
+  ],
+  "method": "X-RAY DIFFRACTION",
+  "resolution": 1.601,
+  "rows": 2708,
+  "url": "https://files.rcsb.org/download/9Y56.cif"
+ },
+ "TEC": {
+  "download_sha256": "03.40.b3.fb.b0.fe.ba.9e.a8.aa.2f.0f.15.5a.bb.ee.03.d4.71.dc.be.48.14.5c.ac.c6.fc.35.93.05.1b.c8",
+  "export_sha256": "a6.27.40.d5.24.00.69.d7.0a.15.a3.78.32.5d.09.ac.08.14.21.e5.39.65.9e.02.ba.d3.f1.48.de.49.13.b2",
+  "method": "AlphaFold DB prediction",
+  "resolution": null,
+  "rows": 2268,
+  "url": "https://alphafold.ebi.ac.uk/files/AF-P42680-F1-model_v6.pdb"
+ }
+}

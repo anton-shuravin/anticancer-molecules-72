@@ -1,0 +1,18 @@
+{
+ "grid": {
+  "clashes": 0,
+  "excess": 79858,
+  "guard": 71174,
+  "pairs": 25269791,
+  "witness": [
+   3600,
+   4562
+  ]
+ },
+ "metal": [],
+ "n": 7115,
+ "off": 6917,
+ "pdb": "be.e8.df.f1.aa.e5.0b.e0.e3.ba.6f.38.c8.04.1d.43.a4.d2.a6.99.cb.0d.38.dc.98.c7.99.e0.bf.ec.25.f9",
+ "protein": 6856,
+ "sdf": "f8.be.24.f3.05.f9.69.70.5e.8c.26.af.bc.ee.06.6e.3f.6d.27.c0.1a.f3.ce.58.6e.f4.2f.06.e4.89.65.44"
+}

@@ -1,0 +1,385 @@
+{
+ "1M17": {
+  "component": "AQ4",
+  "database": "BindingDB",
+  "identity": 100,
+  "median": 0.97,
+  "method": "Kd",
+  "nM": [
+   0.35,
+   0.47,
+   0.48,
+   0.52,
+   0.67,
+   0.7,
+   0.85,
+   0.97,
+   1.0,
+   1.2,
+   1.4,
+   1.6,
+   140.0,
+   190.0,
+   310.0
+  ],
+  "source": "https://data.rcsb.org/rest/v1/core/entry/1M17"
+ },
+ "2ITY": {
+  "component": "IRE",
+  "database": "BindingDB",
+  "identity": 100,
+  "median": 2.0,
+  "method": "Kd",
+  "nM": [
+   0.52,
+   0.54,
+   0.57,
+   0.94,
+   0.98,
+   1.0,
+   1.1,
+   1.4,
+   1.8,
+   2.0,
+   2.4,
+   4.6,
+   11.0,
+   35.0,
+   35.3,
+   40.0,
+   53.5,
+   140.0,
+   470.0
+  ],
+  "source": "https://data.rcsb.org/rest/v1/core/entry/2ITY"
+ },
+ "2ITZ": {
+  "component": "IRE",
+  "database": "BindingDB",
+  "identity": 100,
+  "median": 2.6,
+  "method": "Kd",
+  "nM": [
+   2.4,
+   2.6,
+   940.0
+  ],
+  "source": "https://data.rcsb.org/rest/v1/core/entry/2ITZ"
+ },
+ "2RD6": {
+  "component": "78P",
+  "database": "BindingDB",
+  "identity": 99,
+  "median": 1.7,
+  "method": "Kd",
+  "nM": [
+   1.7
+  ],
+  "source": "https://data.rcsb.org/rest/v1/core/entry/2RD6"
+ },
+ "2XB7": {
+  "component": "GUI",
+  "database": "BindingDB",
+  "identity": 100,
+  "median": 1.1,
+  "method": "Kd",
+  "nM": [
+   1.1
+  ],
+  "source": "https://data.rcsb.org/rest/v1/core/entry/2XB7"
+ },
+ "3L3L": {
+  "component": "L3L",
+  "database": "BindingDB",
+  "identity": 99,
+  "median": 33.0,
+  "method": "Ki",
+  "nM": [
+   33.0
+  ],
+  "source": "https://data.rcsb.org/rest/v1/core/entry/3L3L"
+ },
+ "4HJO": {
+  "component": "AQ4",
+  "database": "BindingDB",
+  "identity": 99,
+  "median": 0.985,
+  "method": "Kd",
+  "nM": [
+   0.35,
+   0.47,
+   0.48,
+   0.52,
+   0.67,
+   0.7,
+   0.85,
+   0.97,
+   1.0,
+   1.2,
+   1.4,
+   1.6,
+   140.0,
+   190.0,
+   310.0,
+   970.0
+  ],
+  "source": "https://data.rcsb.org/rest/v1/core/entry/4HJO"
+ },
+ "4MKC": {
+  "component": "4MK",
+  "database": "BindingDB",
+  "identity": 99,
+  "median": 1.3,
+  "method": "Kd",
+  "nM": [
+   1.3
+  ],
+  "source": "https://data.rcsb.org/rest/v1/core/entry/4MKC"
+ },
+ "4PJT": {
+  "component": "2YQ",
+  "database": "BindingDB",
+  "identity": 100,
+  "median": 1.1,
+  "method": "Kd",
+  "nM": [
+   0.6,
+   1.1,
+   2.9
+  ],
+  "source": "https://data.rcsb.org/rest/v1/core/entry/4PJT"
+ },
+ "4R5W": {
+  "component": "XAV",
+  "database": "BindingDB",
+  "identity": 99,
+  "median": 910.0,
+  "method": "Kd",
+  "nM": [
+   620.0,
+   1200.0
+  ],
+  "source": "https://data.rcsb.org/rest/v1/core/entry/4R5W"
+ },
+ "4RV6": {
+  "component": "RPB",
+  "database": "BindingDB",
+  "identity": 99,
+  "median": 3.2,
+  "method": "Kd",
+  "nM": [
+   3.2
+  ],
+  "source": "https://data.rcsb.org/rest/v1/core/entry/4RV6"
+ },
+ "4UND": {
+  "component": "2YQ",
+  "database": "BindingDB",
+  "identity": 99,
+  "median": 1.1,
+  "method": "Kd",
+  "nM": [
+   0.6,
+   1.1,
+   2.9
+  ],
+  "source": "https://data.rcsb.org/rest/v1/core/entry/4UND"
+ },
+ "4UXB": {
+  "component": "P34",
+  "database": "BindingDB",
+  "identity": 99,
+  "median": 110.0,
+  "method": "Kd",
+  "nM": [
+   110.0
+  ],
+  "source": "https://data.rcsb.org/rest/v1/core/entry/4UXB"
+ },
+ "4WKQ": {
+  "component": "IRE",
+  "database": "BindingDB",
+  "identity": 100,
+  "median": 2.0,
+  "method": "Kd",
+  "nM": [
+   0.52,
+   0.54,
+   0.57,
+   0.94,
+   0.98,
+   1.0,
+   1.1,
+   1.4,
+   1.8,
+   2.0,
+   2.4,
+   4.6,
+   11.0,
+   35.0,
+   35.3,
+   40.0,
+   53.5,
+   140.0,
+   470.0
+  ],
+  "source": "https://data.rcsb.org/rest/v1/core/entry/4WKQ"
+ },
+ "4ZZZ": {
+  "component": "FSU",
+  "database": "BindingDB",
+  "identity": 100,
+  "median": 87.0,
+  "method": "Kd",
+  "nM": [
+   87.0
+  ],
+  "source": "https://data.rcsb.org/rest/v1/core/entry/4ZZZ"
+ },
+ "5A00": {
+  "component": "D7N",
+  "database": "BindingDB",
+  "identity": 100,
+  "median": 9.0,
+  "method": "Kd",
+  "nM": [
+   8.6,
+   9.0,
+   30.0
+  ],
+  "source": "https://data.rcsb.org/rest/v1/core/entry/5A00"
+ },
+ "5DS3": {
+  "component": "09L",
+  "database": "BindingDB",
+  "identity": 100,
+  "median": 0.555,
+  "method": "Kd",
+  "nM": [
+   0.24,
+   0.31,
+   0.8,
+   8.0
+  ],
+  "source": "https://data.rcsb.org/rest/v1/core/entry/5DS3"
+ },
+ "5EM8": {
+  "component": "5Q4",
+  "database": "BindingDB",
+  "identity": 100,
+  "median": 554.5,
+  "method": "Ki",
+  "nM": [
+   19.0,
+   1090.0
+  ],
+  "source": "https://data.rcsb.org/rest/v1/core/entry/5EM8"
+ },
+ "5FTO": {
+  "component": "YMX",
+  "database": "BindingDB",
+  "identity": 100,
+  "median": 6.2,
+  "method": "Ki",
+  "nM": [
+   6.2
+  ],
+  "source": "https://data.rcsb.org/rest/v1/core/entry/5FTO"
+ },
+ "5UGB": {
+  "component": "8BM",
+  "database": "BindingDB",
+  "identity": 100,
+  "median": 161.0,
+  "method": "Ki",
+  "nM": [
+   161.0
+  ],
+  "source": "https://data.rcsb.org/rest/v1/core/entry/5UGB"
+ },
+ "5X27": {
+  "component": "7XR",
+  "database": "BindingDB",
+  "identity": 99,
+  "median": 0.6,
+  "method": "Kd",
+  "nM": [
+   0.6
+  ],
+  "source": "https://data.rcsb.org/rest/v1/core/entry/5X27"
+ },
+ "6VKK": {
+  "component": "RPB",
+  "database": "BindingDB",
+  "identity": 99,
+  "median": 3.2,
+  "method": "Kd",
+  "nM": [
+   3.2
+  ],
+  "source": "https://data.rcsb.org/rest/v1/core/entry/6VKK"
+ },
+ "7AAC": {
+  "component": "78P",
+  "database": "BindingDB",
+  "identity": 99,
+  "median": 1.7,
+  "method": "Kd",
+  "nM": [
+   1.7
+  ],
+  "source": "https://data.rcsb.org/rest/v1/core/entry/7AAC"
+ },
+ "7AAD": {
+  "component": "09L",
+  "database": "BindingDB",
+  "identity": 99,
+  "median": 0.555,
+  "method": "Kd",
+  "nM": [
+   0.24,
+   0.31,
+   0.8,
+   8.0
+  ],
+  "source": "https://data.rcsb.org/rest/v1/core/entry/7AAD"
+ },
+ "7KK3": {
+  "component": "2YQ",
+  "database": "BindingDB",
+  "identity": 99,
+  "median": 1.1,
+  "method": "Kd",
+  "nM": [
+   0.6,
+   1.1,
+   2.9
+  ],
+  "source": "https://data.rcsb.org/rest/v1/core/entry/7KK3"
+ },
+ "7KK4": {
+  "component": "09L",
+  "database": "BindingDB",
+  "identity": 99,
+  "median": 0.555,
+  "method": "Kd",
+  "nM": [
+   0.24,
+   0.31,
+   0.8,
+   8.0
+  ],
+  "source": "https://data.rcsb.org/rest/v1/core/entry/7KK4"
+ },
+ "7KK6": {
+  "component": "78P",
+  "database": "BindingDB",
+  "identity": 99,
+  "median": 1.7,
+  "method": "Kd",
+  "nM": [
+   1.7
+  ],
+  "source": "https://data.rcsb.org/rest/v1/core/entry/7KK6"
+ }
+}

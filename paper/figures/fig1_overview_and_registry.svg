@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 326" width="880" height="326" font-family="Georgia, 'CMU Serif', serif">
+<rect x="0" y="0" width="880" height="326" fill="#FFFFFF"/>
+<text x="16" y="21" font-size="12" font-weight="bold" fill="#000000">A. Four-Stage Physical Design and Counter-Target Architecture</text>
+<rect x="18.0" y="36.0" width="434.0" height="56.0" rx="4" fill="#EAF1F8" stroke="#5B7FA6" stroke-width="1.1"/>
+<text x="235.0" y="53.0" text-anchor="middle" font-size="10.8" font-weight="bold" fill="#1F4E79">Stage 1: Two-Step Medicinal-Chemistry Coupling Space</text>
+<text x="235.0" y="69.0" text-anchor="middle" font-size="9.3" fill="#1E2D3D">Suzuki-Miyaura + {SNAr, Buchwald-Hartwig, amide, red. amin., ether}</text>
+<text x="235.0" y="83.0" text-anchor="middle" font-size="9.0" fill="#1E2D3D">0 PAINS, 0 Brenk, SA &lt;= 3.30, MW 343-504 Da, CNS BBB gates (P04/05/08/09)</text>
+<polygon points="230.0,94.0 240.0,94.0 235.0,104.0" fill="#4A6D8C"/>
+<rect x="18.0" y="106.0" width="434.0" height="56.0" rx="4" fill="#D6E5F3" stroke="#5B7FA6" stroke-width="1.1"/>
+<text x="235.0" y="123.0" text-anchor="middle" font-size="10.8" font-weight="bold" fill="#1A436B">Stage 2: 0.001 A Explicit-H Mutant &amp; Counter-Target Pairing</text>
+<text x="235.0" y="139.0" text-anchor="middle" font-size="9.3" fill="#1E2D3D">12 mutant oncology panels vs WT paralogs + hERG (7CN1) + CYP3A4 (5VCC)</text>
+<text x="235.0" y="153.0" text-anchor="middle" font-size="9.0" fill="#1E2D3D">372 full-atom complexes; 0 steric clashes across 14.93B nonbonded atom pairs</text>
+<polygon points="230.0,164.0 240.0,164.0 235.0,174.0" fill="#4A6D8C"/>
+<rect x="18.0" y="176.0" width="434.0" height="56.0" rx="4" fill="#BDD4EC" stroke="#5B7FA6" stroke-width="1.1"/>
+<text x="235.0" y="193.0" text-anchor="middle" font-size="10.8" font-weight="bold" fill="#133557">Stage 3: Calibrated Physical Free Energy &amp; Strain Screen</text>
+<text x="235.0" y="209.0" text-anchor="middle" font-size="9.3" fill="#1E2D3D">OBC-II GB + Debye-Huckel (150-500 mM) + Shrake-Rupley SASA + MMFF94s</text>
+<text x="235.0" y="223.0" text-anchor="middle" font-size="9.0" fill="#1E2D3D">49-crystal PDB calibration (LOO RMSE = 0.7826 kcal/mol); strain &lt;= 4.99 kcal/mol</text>
+<polygon points="230.0,234.0 240.0,234.0 235.0,244.0" fill="#4A6D8C"/>
+<rect x="18.0" y="246.0" width="434.0" height="56.0" rx="4" fill="#174A7E" stroke="#0F2E4D" stroke-width="1.1"/>
+<text x="235.0" y="263.0" text-anchor="middle" font-size="10.8" font-weight="bold" fill="#FFFFFF">Stage 4: Explicit-Water Dynamics &amp; OpenMM 8.6 Validation</text>
+<text x="235.0" y="279.0" text-anchor="middle" font-size="9.3" fill="#E8F1FA">72 selected leads (6 x 12) + 444 explicit-water MD runs (rigid &amp; flexible)</text>
+<text x="235.0" y="293.0" text-anchor="middle" font-size="9.0" fill="#E8F1FA">Independent single-cell OpenMM validation (Amber ff14SB / GAFF 2.11 / TIP3P)</text>
+<line x1="468" y1="12" x2="468" y2="312" stroke="#CCCCCC" stroke-width="1"/>
+<text x="484" y="21" font-size="12" font-weight="bold" fill="#000000">B. Global Registry Novelty and Precursor Catalog Audit</text>
+<text x="484" y="55.0" font-size="9.9" fill="#111111">PubChem (119M+) exact SMILES</text>
+<rect x="676.0" y="44.0" width="110.0" height="14" rx="2" fill="#F2F4F7" stroke="#B8C2CC" stroke-width="0.8"/>
+<rect x="676.0" y="44.0" width="2.6" height="14" fill="#1E7A46"/>
+<text x="793.0" y="55.0" font-size="9.1" font-weight="bold" fill="#123252">0 / 72 matches</text>
+<text x="484" y="83.0" font-size="9.9" fill="#111111">PubChem 2D connectivity / tautomer</text>
+<rect x="676.0" y="72.0" width="110.0" height="14" rx="2" fill="#F2F4F7" stroke="#B8C2CC" stroke-width="0.8"/>
+<rect x="676.0" y="72.0" width="2.6" height="14" fill="#1E7A46"/>
+<text x="793.0" y="83.0" font-size="9.1" font-weight="bold" fill="#123252">0 / 72 matches</text>
+<text x="484" y="111.0" font-size="9.9" fill="#111111">SureChEMBL chemical patents</text>
+<rect x="676.0" y="100.0" width="110.0" height="14" rx="2" fill="#F2F4F7" stroke="#B8C2CC" stroke-width="0.8"/>
+<rect x="676.0" y="100.0" width="2.6" height="14" fill="#1E7A46"/>
+<text x="793.0" y="111.0" font-size="9.1" font-weight="bold" fill="#123252">0 / 72 matches</text>
+<text x="484" y="139.0" font-size="9.9" fill="#111111">ChEMBL bioactive (&gt;= 75% Tanimoto)</text>
+<rect x="676.0" y="128.0" width="110.0" height="14" rx="2" fill="#F2F4F7" stroke="#B8C2CC" stroke-width="0.8"/>
+<rect x="676.0" y="128.0" width="2.6" height="14" fill="#1E7A46"/>
+<text x="793.0" y="139.0" font-size="9.1" font-weight="bold" fill="#123252">0 / 72 matches</text>
+<text x="484" y="167.0" font-size="9.9" fill="#111111">PubChem 2D &gt;= 95% Tanimoto</text>
+<rect x="676.0" y="156.0" width="110.0" height="14" rx="2" fill="#F2F4F7" stroke="#B8C2CC" stroke-width="0.8"/>
+<rect x="676.0" y="156.0" width="19.9" height="14" rx="2" fill="#7A9CC6"/>
+<text x="793.0" y="167.0" font-size="9.1" font-weight="bold" fill="#123252">59 / 72 have 0 hits</text>
+<line x1="484" y1="192" x2="866" y2="192" stroke="#DDDDDD" stroke-width="0.9"/>
+<text x="484" y="212" font-size="11.2" font-weight="bold" fill="#000000">Two-Step Synthetic Precursor Registration (PubChem Vendors)</text>
+<text x="484" y="238.0" font-size="9.9" fill="#111111">Cataloged unique building blocks</text>
+<rect x="676.0" y="226.0" width="110.0" height="15" rx="2" fill="#F2F4F7" stroke="#B8C2CC" stroke-width="0.8"/>
+<rect x="676.0" y="226.0" width="69.4" height="15" rx="2" fill="#2B6CB0"/>
+<text x="793.0" y="238.0" font-size="9.1" font-weight="bold" fill="#111111">70 / 111 (63.1%)</text>
+<text x="484" y="267.0" font-size="9.9" fill="#111111">Leads from 100% cataloged blocks</text>
+<rect x="676.0" y="255.0" width="110.0" height="15" rx="2" fill="#F2F4F7" stroke="#B8C2CC" stroke-width="0.8"/>
+<rect x="676.0" y="255.0" width="35.1" height="15" rx="2" fill="#1E7A46"/>
+<text x="793.0" y="267.0" font-size="9.1" font-weight="bold" fill="#111111">23 / 72 (31.9%)</text>
+<text x="484" y="296.0" font-size="9.9" fill="#111111">Positive drug patent controls</text>
+<rect x="676.0" y="284.0" width="110.0" height="15" rx="2" fill="#F2F4F7" stroke="#B8C2CC" stroke-width="0.8"/>
+<rect x="676.0" y="284.0" width="110.0" height="15" rx="2" fill="#555555"/>
+<text x="793.0" y="296.0" font-size="9.1" font-weight="bold" fill="#111111">3 / 3 (&gt;230k hits)</text>
+</svg>

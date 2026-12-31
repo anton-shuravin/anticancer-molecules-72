@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Anticancer Small Molecules: 72 Low-Strain Mutant-Selective Leads Across 12 Human Oncology Targets"
+message: "Cite this work for non-commercial academic and humanitarian oncology research under LicenseRef-AS-HAM-1.0."
+type: dataset
+authors:
+  - family-names: "Shuravin"
+    given-names: "Anton"
+license: "LicenseRef-AS-HAM-1.0"
+date-released: "2026-12-31"
+keywords:
+  - medicinal-chemistry
+  - oncology
+  - small-molecules
+  - allostery
+  - kras-g12d
+  - tp53-y220c
+  - structural-biophysics
+  - molecular-dynamics

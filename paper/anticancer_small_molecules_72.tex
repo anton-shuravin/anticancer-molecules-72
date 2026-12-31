@@ -1,0 +1,542 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,booktabs,graphicx}
+
+\title{Low-Strain Mutant-Selective Small-Molecule Leads Across Twelve Human Oncology Targets: Two-Step Medicinal Chemistry, Paired Counter-Target Biophysics, and Explicit-Water Dynamics}
+\author{Anton Shuravin}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Somatic resistance mutations in human cancers alter drug-binding pockets so clinical inhibitors lose affinity or cause toxicity via wild-type paralogs, cardiac hERG, and hepatic CYP3A4. This study evaluates two-step synthetic small-molecule scaffolds at $0.001\text{ \AA}$ explicit-hydrogen resolution across twelve somatic oncology panels paired against wild-type paralogs, hERG (\texttt{7CN1}), and CYP3A4 (\texttt{5VCC}) from $150$ to $500\text{ mM}$ NaCl under a 49-crystal calibration ($\mathrm{RMSE} = 0.7826\text{ kcal mol}^{-1}$). Selecting six low-strain candidates per panel yields 72 leads ($343.4$ to $503.5\text{ Da}$) with 372 clash-free complexes, 444 explicit-water molecular dynamics trajectories, OpenMM validation, $0/72$ matches in PubChem ($119\text{M}+$), SureChEMBL patents, or ChEMBL ($\ge 75\%$ Tanimoto), and $23/72$ leads built from $100\%$ cataloged precursors. All structures are computational (\emph{in silico}) preclinical candidates requiring wet-lab synthesis and biological assays.
+\end{abstract}
+
+\section{Introduction and Clinical Rationale}
+\label{sec:intro}
+
+Acquired and truncal missense mutations inside drug-binding pockets remain a primary cause of therapeutic relapse across solid and hematologic malignancies. Prominent clinical examples span oncogenic GTPase switch pockets (\texttt{KRAS G12D} with secondary \texttt{Y96D/R68S/H95D} substitutions, \texttt{KRAS G12V}, and \texttt{KRAS G12R}) \cite{hallin2022}, cavity-destabilized tumor suppressors (\texttt{TP53 Y220C}) \cite{boeckler2008}, gatekeeper and covalent-site kinase mutants (\texttt{EGFR L858R/T790M/C797S}, \texttt{ALK G1202R}, \texttt{BCR-ABL1 T315I}, and \texttt{BTK C481S/L528W}) \cite{niederst2015,solomon2018,wylie2017,wang2022,gomez2023}, neomorphic metabolic enzymes (\texttt{IDH1 R132H}) \cite{deng2015}, regulatory or monomer-selective kinase clefts (\texttt{PIK3CA H1047R} and \texttt{BRAF V600E}) \cite{varkaris2024}, and synthetic-lethal DNA-repair enzymes (\texttt{PARP1} selective over \texttt{PARP2} in homologous-recombination-deficient tumors and \texttt{WRN} RecQ helicase in microsatellite-instability-high tumors) \cite{johannes2021,lieb2019,ferretti2024}. Across GLOBOCAN global cancer incidence and mortality registries combined with TCGA somatic alteration frequencies (accounting for co-mutations without double-counting), these twelve target alterations occur in approximately $2.5$ to $3.0$ million new cancer diagnoses and more than $1.2$ million cancer deaths worldwide each year \cite{bray2024}.
+
+Structure-based computational lead discovery against mutant oncology pockets regularly fails during experimental translation for three identifiable physical reasons:
+\begin{enumerate}
+\item \textbf{Unpaired single-target affinity scoring.} Optimizing predicted affinity for a mutant pocket in isolation favors large, lipophilic, or electrostatically promiscuous ligands that bind equally strongly to the wild-type human paralog (inducing dose-limiting normal-tissue toxicity such as wild-type \texttt{PI3K-alpha} hyperglycemia \cite{varkaris2024} or \texttt{PARP2}-mediated erythroid progenitor depletion \cite{johannes2021}), occlude the cardiac \texttt{hERG} potassium channel pore (\texttt{7CN1}) \cite{wang2017herg}, or coordinate hepatic \texttt{CYP3A4} heme iron (\texttt{5VCC}) \cite{sevrioukova2017}.
+\item \textbf{Internal conformational strain and pocket distortion.} Flexible docking algorithms frequently obtain favorable intermolecular scores by bending the ligand $10$ to $15\text{ kcal mol}^{-1}$ above its unbound global conformational minimum or by buckling protein aromatic side chains and peptide $\omega$ bonds into non-physical torsions.
+\item \textbf{Synthetic inaccessibility of unconstrained molecular graphs.} Generative chemical models that edit atoms without reaction constraints often output ring topologies requiring ten or more custom synthetic steps, preventing rapid wet-lab falsification.
+\end{enumerate}
+
+This paper reports a self-contained structural biophysics and virtual medicinal-chemistry study organized as a four-stage causal pipeline to address all three failure modes sequentially (Figure \ref{fig:overview}). Section \ref{sec:methods} defines each stage with explicit mathematical definitions and physical units: (i) two-step synthetic reaction-tree construction and physicochemical/central-nervous-system (CNS) filtering; (ii) $0.001\text{ \AA}$ explicit-hydrogen macromolecular preparation across mutant targets, wild-type paralogs, \texttt{hERG}, and \texttt{CYP3A4}; (iii) paired target-over-control free-energy scoring across $150$ to $500\text{ mM}$ NaCl calibrated against $49$ experimental protein-ligand crystal complexes; and (iv) explicit-water molecular dynamics across rigid and flexible water models paired with independent \texttt{OpenMM 8.6} (\texttt{Amber ff14SB / GAFF 2.11 / TIP3P}) verification \cite{eastman2024,maier2015,wang2004gaff}. Section \ref{sec:results} analyzes the resulting $72$ low-strain small-molecule leads ($6$ per panel across \texttt{P01} to \texttt{P12}), two-state $\mathrm{pH}\ 6.4/7.4$ tumor-acidity partitioning in \texttt{PARP1}, and eight dual-target combinations for co-mutated tumors. Section \ref{sec:novelty} presents a live chemical-registry and commercial precursor audit across PubChem ($119\text{M}+$ compounds), SureChEMBL patents, and ChEMBL bioactives. Section \ref{sec:limitations} details negative holdout controls, sub-threshold panels, and the wet-lab experiments required to test these computational hypotheses.
+
+\begin{figure}
+\includegraphics{figures/fig1_overview_and_registry.svg}
+\caption{Architecture of the four-stage computational medicinal-chemistry pipeline and global chemical registry audit. (A) Sequential coupling of two-step synthetic graph construction, $0.001\text{ \AA}$ explicit-hydrogen mutant versus counter-target receptor preparation, 49-crystal calibrated continuum free-energy and strain filtering across $150$ to $500\text{ mM}$ NaCl, and explicit-water molecular dynamics with independent OpenMM 8.6 validation. (B) Live chemical registry and patent audit across PubChem ($119\text{M}+$ compounds), SureChEMBL, and ChEMBL alongside commercial PubChem building-block coverage.}
+\label{fig:overview}
+\end{figure}
+
+\section{Computational Methods and Biophysical Model}
+\label{sec:methods}
+
+Each stage of the workflow produces an explicit structural or energetic intermediate that serves directly as the input to the following stage.
+
+\subsection{Two-Step Synthetic Reaction Space and Physicochemical Gates}
+\label{sec:library}
+
+To guarantee that every candidate carries a direct synthetic disconnection before 3D coordinate generation, molecular graphs are assembled exclusively from two sequential medicinal-chemistry coupling steps starting from aryl/heteroaryl halides, boronic acids, cyclic and aliphatic amines, alcohols, carboxylic acids, and aldehydes. Step 1 executes a Suzuki-Miyaura biaryl or heteroaryl cross-coupling to establish the central scaffold; Step 2 executes one of five peripheral bond formations: nucleophilic aromatic substitution ($\mathrm{S}_{\mathrm{N}}\mathrm{Ar}$), Buchwald-Hartwig C-N cross-coupling, amide bond formation, reductive amination, or Williamson/aryl ether synthesis. Bidirectional reaction-template checks confirm that every product disconnects cleanly back to its assigned starting materials (\texttt{results/admet.json}).
+
+Every neutral molecular graph must pass six medicinal-chemistry quality gates computed with RDKit prior to 3D conformer embedding \cite{ertl2009,baell2010}: zero pan-assay interference (PAINS) substructures, zero Brenk structural-alert motifs, fragment synthetic accessibility score $\mathrm{SA} \le 3.30$, heavy-atom count $N_{\mathrm{heavy}} \in [26, 44]$, molecular weight $\mathrm{MW} \in [340, 585]\text{ Da}$, and rotatable bond count $N_{\mathrm{rot}} \le 8$. Panels targeting malignancies with frequent brain metastases or primary intracranial tumors (\texttt{P04 EGFR C797S}, \texttt{P05 IDH1 R132H}, \texttt{P08 BRAF V600E}, and \texttt{P09 ALK G1202R}) enforce four additional blood-brain-barrier physicochemical gates: $\mathrm{MW} \le 425\text{ Da}$, topological polar surface area $\mathrm{TPSA} \in [40, 72]\text{ \AA}^2$, hydrogen-bond donors $\mathrm{HBD} \le 2$, and physiological distribution coefficient $\log D_{7.4} \in [1.6, 3.4]$. Intrinsic aqueous solubility $\log_{10} S$ ($\text{mol L}^{-1}$) and $\log D_{\mathrm{pH}}$ are evaluated via the Delaney ESOL equation \cite{delaney2004} and single-site Henderson-Hasselbalch protonation:
+\begin{equation}
+\label{eq:esol}
+\begin{aligned}
+\log_{10} S &= 0.16 - 0.63\,\mathrm{cLogP} - 0.0062\,\mathrm{MW} + 0.066\,N_{\mathrm{rot}} - 0.74\,f_{\mathrm{arom}}, \\
+\log D_{\mathrm{pH}} &= \mathrm{cLogP} - \log_{10}\left(1 + 10^{\mathrm{p}K_a - \mathrm{pH}}\right),
+\end{aligned}
+\end{equation}
+where $\mathrm{cLogP}$ is the Wildman-Crippen octanol-water partition coefficient, $f_{\mathrm{arom}}$ is the aromatic heavy-atom fraction, and basic amine centers receive ring-dependent priors $\mathrm{p}K_a \in \{7.1, 7.6, 9.4\}$ (with neutral non-basic compounds satisfying $\log D_{\mathrm{pH}} = \mathrm{cLogP}$).
+
+\subsection{Explicit-Hydrogen Receptor Preparation and Counter-Target Register}
+\label{sec:receptors}
+
+Selectivity is evaluated structurally by docking every candidate not only into its primary mutant target set $\mathcal{T}_p$, but also into matched wild-type or isoform paralogs plus two universal off-target safety structures (\texttt{inputs/crystals/index.json}; Table \ref{tab:crystals}): the open-state cryo-EM tetramer pore of human cardiac \texttt{hERG} (\texttt{7CN1}, $3.70\text{ \AA}$) \cite{wang2017herg} and human hepatic \texttt{CYP3A4} containing six-coordinate heme iron (\texttt{5VCC}, $1.70\text{ \AA}$, four porphyrin nitrogens and \texttt{Cys442} thiolate coordinated to $\mathrm{Fe}$) \cite{sevrioukova2017}. Across the calibration and screening cohorts, the macromolecular register comprises $89$ X-ray crystal structures ($1.02$ to $2.96\text{ \AA}$ resolution), $1$ cryo-EM structure (\texttt{7CN1}), and $1$ AlphaFold DB kinase-domain model (\texttt{TEC}, \texttt{AF-P42680-F1} residues $355$ onward, superposed onto the homologous \texttt{BTK} active site) \cite{jumper2021}. In the wild-type \texttt{EGFR} control (\texttt{4WKQ}, $1.85\text{ \AA}$), oxidized S-oxycysteine (\texttt{CSX797}) is converted to reduced \texttt{Cys797} thiol while retaining intact peptide linkages to \texttt{Gly796} and \texttt{Leu798}.
+
+\begin{table}
+\scriptsize
+\caption{Structural oncology register across panels \texttt{P01} to \texttt{P12}, listing primary mutant or synthetic-lethal PDB structures (with crystallographic resolutions in $\text{\AA}$), matched wild-type/isoform and universal safety counter-screens (\texttt{7CN1 hERG} at $3.70\text{ \AA}$, \texttt{5VCC CYP3A4} at $1.70\text{ \AA}$), and associated human cancer indications.}
+\label{tab:crystals}
+\begin{tabular}{llll}
+\toprule
+Panel & Target Alteration & Design PDBs (Resolution, \AA) & Counter-Target Controls & Associated Human Cancers \\
+\midrule
+\texttt{P01} & KRAS G12D (+Y96D/R68S/H95D) & \texttt{7RPZ} (1.30), \texttt{9U8J} (1.34) & \texttt{9O0N} WT (1.40), \texttt{7CN1}, \texttt{5VCC} & PDAC, CRC, lung NSCLC \\
+\texttt{P02} & TP53 Y220C ($\mathrm{Zn}^{2+}$ retained) & \texttt{9S9O} (1.49), \texttt{6GGB} (1.32) & \texttt{1UOL} WT (1.90), \texttt{7CN1}, \texttt{5VCC} & Ovarian, TNBC, gastric, AML \\
+\texttt{P03} & KRAS G12V and G12R & \texttt{8AZZ} (1.02), \texttt{9XBZ} (1.34) & \texttt{9O0N} WT (1.40), \texttt{7CN1}, \texttt{5VCC} & PDAC, CRC, lung adenocarcinoma \\
+\texttt{P04} & EGFR L858R/T790M/C797S (CNS) & \texttt{9D3W} (2.53) & \texttt{4WKQ} WT (1.85), \texttt{7CN1}, \texttt{5VCC} & Osimertinib-refractory NSCLC \\
+\texttt{P05} & IDH1 R132H dimer (CNS) & \texttt{4UMX} (1.88) & \texttt{1T09} WT (2.70), \texttt{7CN1}, \texttt{5VCC} & Glioma, cholangiocarcinoma, AML \\
+\texttt{P06} & PIK3CA H1047R interface & \texttt{8TSA} (2.51) & \texttt{7PG5} WT (2.20), \texttt{7CN1}, \texttt{5VCC} & Breast, endometrial, HNSCC \\
+\texttt{P07} & PARP1 over PARP2 (pH 6.4/7.4) & \texttt{7KK4} (1.96) & \texttt{4TVJ} PARP2 (2.10), \texttt{7CN1}, \texttt{5VCC} & BRCA1/2-mutant ovarian, breast \\
+\texttt{P08} & BRAF V600E $\alpha$C-OUT (CNS) & \texttt{4XV3} (2.80), \texttt{6P3D} (2.11) & \texttt{4E26} WT dimer (2.55), \texttt{7CN1}, \texttt{5VCC} & Melanoma, CRC, thyroid, glioma \\
+\texttt{P09} & ALK G1202R / L1196M (CNS) & \texttt{ALKR}, \texttt{9GBE} (1.58) & \texttt{7R7K} WT (1.83), \texttt{7CN1}, \texttt{5VCC} & Refractory ALK+ NSCLC, neuroblastoma \\
+\texttt{P10} & BCR-ABL1 T315I + myristoyl & \texttt{5MO4} (2.17), \texttt{3K5V} (1.74) & \texttt{3G5D} (2.20), \texttt{2PL0} (2.80), \texttt{7CN1}, \texttt{5VCC} & Refractory $\mathrm{Ph}^{+}$ CML and ALL \\
+\texttt{P11} & BTK C481S and L528W & \texttt{8FLN} (1.33), \texttt{9Y56} (1.60) & \texttt{4WKQ}, \texttt{3SXR} (2.40), \texttt{TEC}, \texttt{7CN1}, \texttt{5VCC} & CLL, MCL, B-cell lymphomas \\
+\texttt{P12} & WRN RecQ helicase (MSI-H) & \texttt{8PFO} (1.90) & \texttt{7AUD} (2.96), \texttt{2V1X} (2.00), \texttt{7CN1}, \texttt{5VCC} & MSI-H / dMMR CRC, endometrial \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+All atomic coordinates are represented at $0.001\text{ \AA}$ precision with explicit polar and nonpolar hydrogens and Gasteiger-Marsili partial charges. During local induced-fit pocket relaxation, unrestrained distance springs can buckle aromatic side chains or twist glycine peptide bonds out of plane. Every consecutive four-atom quartet $(\mathbf{r}_1, \mathbf{r}_2, \mathbf{r}_3, \mathbf{r}_4)$ around aromatic rings (\texttt{Phe, Tyr, His, Trp}) and across every peptide $\mathrm{X{-}C{-}N{-}Y}$ bond ($\mathrm{X} \in \{\mathrm{C}_{\alpha}, \mathrm{O}\}$, $\mathrm{Y} \in \{\mathrm{C}_{\alpha}, \mathrm{H}\}$ or $\mathrm{C}_{\delta}$ on \texttt{Pro}) is therefore regularized by a signed-volume planarity restraint:
+\begin{equation}
+\label{eq:planarity}
+V(\mathbf{r}_1,\mathbf{r}_2,\mathbf{r}_3,\mathbf{r}_4) = (\mathbf{r}_2 - \mathbf{r}_1) \cdot \bigl[(\mathbf{r}_3 - \mathbf{r}_1) \times (\mathbf{r}_4 - \mathbf{r}_1)\bigr], \qquad U_{\mathrm{plane}} = \frac{1}{2} k_{\mathrm{plane}}\, V^2,
+\end{equation}
+where $V$ ($\text{\AA}^3$) vanishes for coplanar quartets, $k_{\mathrm{plane}} = 240\text{ kcal mol}^{-1}\text{ \AA}^{-6}$ for aromatic cycles ($55$ in dynamics), and $k_{\mathrm{plane}} = 120\text{ kcal mol}^{-1}\text{ \AA}^{-6}$ for peptide bonds ($27.5$ in dynamics). Every accepted complex must exhibit static aromatic torsion $< 5.0^\circ$, typed heavy-atom bond length deviation $< 0.12\text{ \AA}$, and whole-receptor $\mathrm{C}_{\alpha}\text{-}\mathrm{C}\text{-}\mathrm{N}\text{-}\mathrm{C}_{\alpha}$ and $\mathrm{O}\text{-}\mathrm{C}\text{-}\mathrm{N}\text{-}\mathrm{C}_{\alpha}$ planarity within $10.0^\circ$ of $0^\circ$ or $180^\circ$. Peptide planarity energy differences between bound and apo receptors are subtracted prior to scoring receptor deformation so that $\omega$ restraints enforce stereochemical validity without biasing affinity differences.
+
+In \texttt{5VCC} \texttt{CYP3A4} (heme iron coordinate $\mathbf{F} = (-22.576, -26.230, -11.423)\text{ \AA}$, distal normal reference $\mathbf{R} = (-16.618112, -27.628205, -10.431292)\text{ \AA}$), the docking site center $\mathbf{S}$ is positioned along the substrate access channel between \texttt{Phe304} and \texttt{Arg212}:
+\begin{equation}
+\label{eq:heme}
+\mathbf{S} = 0.35\,\mathbf{R} + 0.65\,\bigl(\mathbf{F} + (5.1, -6.9, -0.4)\text{ \AA}\bigr) = (-17.175739, -31.204372, -11.335902)\text{ \AA}.
+\end{equation}
+All released \texttt{5VCC} poses keep their heavy-atom centroid within $4.145\text{ \AA}$ of $\mathbf{S}$ (admission gate $6.5\text{ \AA}$) and maintain a static distance $d(\mathrm{C{-}H}, \mathrm{Fe}) \ge 4.50\text{ \AA}$ from the nearest H-bearing ligand C atom to heme $\mathrm{Fe}$.
+
+\subsection{Continuum Free-Energy Function, 49-Crystal Calibration, and Paired Margin}
+\label{sec:scoring}
+
+Unbound 3D ligand conformers are generated deterministically via ETKDGv3 and minimized under the MMFF94s force field \cite{halgren1999}. Pose generation combines core alignment (\texttt{P01, P02}) or $1,200$-orientation cavity grids per conformer (up to $4$ conformers, plus $3,400$-orientation \texttt{Ser797/Cys797} cone sampling in \texttt{P04}) with explicit induced-fit relaxation of the ligand and pocket neighborhood. Let $E_{\mathrm{free,min}}$ denote the global minimum MMFF94s intramolecular energy across unbound conformers and unrestrained minimizations from every bound pose of a candidate. Internal ligand conformational strain at bound pose $x$ is $E_{\mathrm{strain}}(x) = E_{\mathrm{intra}}(x) - E_{\mathrm{free,min}}$; fresh evaluation of the exported free conformer at $0.0001\text{ \AA}$ precision must agree within $0.001\text{ kcal mol}^{-1}$. Selected leads must satisfy $0 \le E_{\mathrm{strain}} \le 5.5\text{ kcal mol}^{-1}$ on the primary target, $\max_{x} E_{\mathrm{strain}}(x) \le 8.0\text{ kcal mol}^{-1}$ across all target and control poses, zero nonbonded steric clashes (van der Waals sum minus $0.350\text{ \AA}$, exported with a $0.348\text{ \AA}$ guard), and $\ge 30\%$ burial of isolated ligand Shrake-Rupley solvent-accessible surface area ($1.4\text{ \AA}$ water probe, $192$ Fibonacci points per atom; minimum observed across all $372$ poses is $50.14\%$) \cite{shrake1973}.
+
+At bound pose $x$ and NaCl concentration $s \in \{150, 200, 250, 300, 350, 400, 450, 500\}\text{ mM}$, the modeled binding free energy $G(x, s)$ ($\text{kcal mol}^{-1}$, more negative denoting stronger binding) combines electrostatic, desolvation, short-range, and conformational reorganization terms:
+\begin{equation}
+\label{eq:energy}
+\begin{aligned}
+G(x, s) &= w_0^{(f)} + w_{\mathrm{Coul}}^{(f)} E_{\mathrm{Coul}}(x) + w_{\mathrm{GBx}}^{(f)} \Delta G_{\mathrm{GB,cross}}(x, s) + w_{\mathrm{GBs}}^{(f)} \Delta G_{\mathrm{GB,self}}(x, s) \\
+&\quad + w_{\mathrm{disp}}^{(f)} E_{\mathrm{disp}}(x) + w_{\mathrm{rep}}^{(f)} E_{\mathrm{rep}}(x) + w_{\mathrm{HB}}^{(f)} E_{\mathrm{HB}}(x) + w_{\mathrm{salt}}^{(f)} E_{\mathrm{salt}}(x) + w_{\mathrm{ion}}^{(f)} E_{\mathrm{ion}}(x) \\
+&\quad + w_{\mathrm{SASA}}^{(f)} \Delta A_{\mathrm{apolar}}(x) + w_{\mathrm{strain}}^{(f)} E_{\mathrm{strain}}(x) + w_{\mathrm{def}}^{(f)} E_{\mathrm{deform}}(x) + \sum_{k=1}^{5} w_{\mathrm{mol},k}^{(f)} M_k + w_{\mathrm{cov}}^{(f)} C_{\mathrm{KRAS}}(x).
+\end{aligned}
+\end{equation}
+Here $E_{\mathrm{Coul}}$ is intermolecular Coulomb interaction at internal dielectric $\varepsilon_{\mathrm{in}} = 4$; $\Delta G_{\mathrm{GB,cross}}$ and $\Delta G_{\mathrm{GB,self}}$ are Onufriev-Bashford-Case (\texttt{OBC-II}) generalized Born cross- and self-desolvation differences ($10\text{ \AA}$ Born-radius cutoff, solvent dielectric $\varepsilon_{\mathrm{out}} = 78.5$) \cite{obc2004} screened by the Debye-Huckel inverse length $\kappa(s) = 0.329\sqrt{s / 1000}\text{ \AA}^{-1}$; $E_{\mathrm{disp}}$ and $E_{\mathrm{rep}}$ are $8\text{ \AA}$ Lennard-Jones $6$-$12$ attraction and repulsion sums; $E_{\mathrm{HB}}$, $E_{\mathrm{salt}}$, and $E_{\mathrm{ion}}$ capture directional neutral H-bonds, charged H-bonds, and opposite-charge ion pairs; $\Delta A_{\mathrm{apolar}}$ is buried nonpolar Shrake-Rupley surface area; $E_{\mathrm{deform}}$ is receptor elastic and aromatic deformation energy relative to the identically relaxed ligand-free pocket; $M_k$ are ligand rotor, heavy-atom, ion $\log P$, TPSA, and donor/acceptor covariates; and $C_{\mathrm{KRAS}}$ measures Switch-II pocket contact coverage in family \texttt{K}.
+
+\begin{table}
+\caption{Cross-validation performance across $n = 49$ experimental protein-ligand crystal complexes ($RT \ln K$ at $298.15\text{ K}$, standardized to $150\text{ mM}$ NaCl; \texttt{results/fit.json}, \texttt{results/validation.json}). Leave-one-complex-out (LOO) withholds one crystal structure at a time with nested inner-fold selection; leave-ligand-out (LLO) excludes every crystal complex sharing the held-out chemical ligand.}
+\label{tab:calibration}
+\begin{tabular}{lrrr}
+\toprule
+Calibration Family or Cross-Validation Protocol & Complexes ($n$) & Pearson $r$ & RMSE ($\text{kcal mol}^{-1}$) \\
+\midrule
+KRAS Switch-II family (\texttt{K}, LOO structure holdout) & 12 & 0.8592 & 1.0817 \\
+TP53 Y220C cavity family (\texttt{T}, LOO structure holdout) & 10 & 0.8370 & 0.7534 \\
+PARP1 catalytic family (\texttt{P}, LOO structure holdout) & 16 & 0.8941 & 0.5761 \\
+EGFR kinase family (\texttt{E}, LOO structure holdout) & 8 & 0.8453 & 0.7741 \\
+ALK kinase family (\texttt{A}, LOO structure holdout) & 3 & 0.9595 & 0.2487 \\
+\midrule
+Pooled nested LOO structure holdout (primary error scale) & 49 & 0.9388 & 0.7826 \\
+Pooled nested LLO whole-ligand holdout & 49 & 0.8707 & 1.1496 \\
+Equal-weight ensemble sensitivity, LOO structure holdout & 49 & 0.9354 & 0.8079 \\
+Equal-weight ensemble sensitivity, LLO whole-ligand holdout & 49 & 0.9301 & 0.8430 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Coefficients $w^{(f)}$ across the five calibration families (\texttt{K} for \texttt{P01, P03}; \texttt{T} for \texttt{P02}; \texttt{E} for \texttt{P04}; \texttt{P} for \texttt{P05-P07, P12}; \texttt{A} for \texttt{P08-P11}) were fitted against $49$ experimental $K_D / K_i$ crystal complexes from RCSB and BindingDB ($\ge 99\%$ sequence identity, $298.15\text{ K}$; \texttt{inputs/measurements}, Table \ref{tab:calibration}). Because identical weights $w^{(f)}$, slope, and intercept evaluate every target $t \in \mathcal{T}_p$ and every counter-target $c \in \mathcal{C}_p$ for a given molecule, ligand-only constants cancel in paired differences. Within each panel, candidates are ranked by their worst-case paired selectivity margin:
+\begin{equation}
+\label{eq:margin}
+\Delta G_{\mathrm{margin}}(s) = \min_{c \in \mathcal{C}_p} G(c, s) - \max_{t \in \mathcal{T}_p} G(t, s).
+\end{equation}
+A positive value $\Delta G_{\mathrm{margin}}(s) > 0$ indicates that every required mutant or primary target state binds more favorably than every wild-type paralog, \texttt{hERG}, and \texttt{CYP3A4} control at salinity $s$. All $72$ selected leads satisfy $\max_{t \in \mathcal{T}_p} G(t, 150\text{ mM}) < -7.5\text{ kcal mol}^{-1}$ and $\Delta G_{\mathrm{margin}}(s) > 0$ across all eight salinities $s \in [150, 500]\text{ mM}$.
+
+\subsection{Explicit-Water Pocket Dynamics and Independent OpenMM Validation}
+\label{sec:dynamics}
+
+Continuum generalized Born scoring cannot test whether explicit water molecules bridge or disrupt protein-ligand hydrogen bonds under thermal fluctuations. Every complex is therefore hydrated with $48$ explicit water molecules at observed crystallographic and non-overlapping pocket sites (\texttt{physical/trajectories}, \texttt{results/solvent.csv}). All residues intersecting the $5.5\text{ \AA}$ pocket shell, additional atoms within $8.0\text{ \AA}$, the full ligand, and all $48$ pocket waters evolve dynamically ($\Delta t = 0.5\text{ fs}$, exterior harmonic tethers beyond $7.0\text{ \AA}$), using a $64\text{ fs}$ velocity-rescaled equilibration at $310\text{ K}$ followed by an unthermostatted $128\text{ fs}$ microcanonical observation window ($64$ contact samples, $33$ saved frames). Two water parameterizations are evaluated from identical starting coordinates: (i) rigid \texttt{TIP3P} water ($\mathrm{O{-}H} = 0.9572\text{ \AA}$, $\angle\,\mathrm{HOH} = 104.52^\circ$) across all $72$ primary target complexes, and (ii) flexible harmonic water ($k_{OH} = 900\text{ kcal mol}^{-1}\text{ \AA}^{-2}$, $k_{\theta} = 110\text{ kcal mol}^{-1}\text{ rad}^{-2}$ with \texttt{TIP3P} nonbonded parameters) across all $72$ primary and $300$ secondary/control complexes ($444$ trajectories total). Qualifying water bridges require two directed H-bonds ($\mathrm{H}\cdots\mathrm{A} \le 2.65\text{ \AA}$, $\mathrm{D}\cdots\mathrm{A} \le 3.65\text{ \AA}$, $\angle\,\mathrm{DHA} \ge 120^\circ$) utilizing distinct water donor hydrogens.
+
+To provide fully independent external verification without custom scoring code, the accompanying single-cell notebook (\texttt{openmm\_pan\_oncology\_validation.ipynb}) embeds all $72$ primary complexes and parameterizes each system in \texttt{OpenMM 8.6} \cite{eastman2024} using \texttt{Amber ff14SB} for protein chains \cite{maier2015}, \texttt{GAFF 2.11} for small-molecule ligands and cofactors \cite{wang2004gaff}, explicit \texttt{TIP3P} periodic solvent ($1.0\text{ nm}$ padding, neutralized with $150\text{ mM}$ NaCl), Ewald long-range electrostatics ($0.9\text{ nm}$ real-space cutoff), harmonic coordination springs on crystallographic $\mathrm{Mg}^{2+}$ and $\mathrm{Zn}^{2+}$ centers, a $310\text{ K}$ Langevin middle integrator ($2\text{ fs}$ step), and a $1\text{ bar}$ Monte Carlo barostat (\texttt{results/openmm.json}).
+
+\section{Results Across Twelve Oncology Panels}
+\label{sec:results}
+
+Across all $372$ exported explicit-hydrogen complexes (\texttt{PDB} and \texttt{V3000 SDF}), spatial pair verification (\texttt{results/exchange\_check.json}) confirms $0$ steric clashes across $14,933,930,382$ eligible nonbonded atom pairs. Stereochemical audit (\texttt{results/stereochemistry.json}) verifies maximum static aromatic ring torsion $4.745^\circ$ (limit $5.0^\circ$), maximum typed heavy-atom bond deviation $0.0693\text{ \AA}$ (limit $0.12\text{ \AA}$), maximum static peptide $\mathrm{C}_{\alpha}\text{-}\mathrm{C}\text{-}\mathrm{N}\text{-}\mathrm{C}_{\alpha}$ and $\mathrm{O}\text{-}\mathrm{C}\text{-}\mathrm{N}\text{-}\mathrm{C}_{\alpha}$ planarity deviations $8.044^\circ$ and $7.051^\circ$ (limit $10.0^\circ$), trigonal protein $\mathrm{C/N}$ angles in $[95.57^\circ, 142.91^\circ]$, tetrahedral angles in $[88.31^\circ, 130.79^\circ]$, and positive chiral $\mathrm{C}_{\alpha}$ volumes ($\ge 1.0872\text{ \AA}^3$) across $5,165,784$ angle checks.
+
+\begin{table}
+\scriptsize
+\caption{Quantitative selectivity and physical energy-component contrasts across panels \texttt{P01} to \texttt{P12} at $150\text{ mM}$ NaCl (\texttt{results/contrast.csv}). Columns report leads exceeding the $0.7826\text{ kcal mol}^{-1}$ LOO holdout RMSE, top panel lead and margin $\Delta G_{\mathrm{margin}}(150\text{ mM})$, limiting target/control pair, and largest favorable (\texttt{Gain}) and unfavorable (\texttt{Cost}) component differences (control minus target, $\text{kcal mol}^{-1}$).}
+\label{tab:panels}
+\begin{tabular}{llrllrrr}
+\toprule
+Panel & Target Class & $>$RMSE & Best Lead & Limiting Pair & Best $\Delta G_{150}$ & Top Gain & Top Cost \\
+\midrule
+\texttt{P01} & KRAS G12D (+Y96D/R68S/H95D) & 6 / 6 & \texttt{P01\_01} & \texttt{9U8J} / \texttt{5VCC} & +1.8106 & Coul +19.326 & GB\_x -18.222 \\
+\texttt{P02} & TP53 Y220C cavity ($\mathrm{Zn}^{2+}$) & 6 / 6 & \texttt{P02\_01} & \texttt{6GGB} / \texttt{7CN1} & +3.0748 & Coul +4.594 & GB\_x -4.305 \\
+\texttt{P03} & KRAS G12V and G12R & 5 / 6 & \texttt{P03\_01} & \texttt{9XBZ} / \texttt{5VCC} & +1.9400 & Coul +5.915 & GB\_x -5.665 \\
+\texttt{P04} & EGFR L858R/T790M/C797S (CNS) & 2 / 6 & \texttt{P04\_01} & \texttt{9D3W} / \texttt{7CN1} & +3.2056 & Deform +3.393 & GB\_x -0.976 \\
+\texttt{P05} & IDH1 R132H dimer (CNS) & 6 / 6 & \texttt{P05\_01} & \texttt{4UMX} / \texttt{7CN1} & +1.6161 & Deform +2.159 & Disp -1.747 \\
+\texttt{P06} & PIK3CA H1047R interface & 5 / 6 & \texttt{P06\_01} & \texttt{8TSA} / \texttt{7CN1} & +1.7318 & Deform +1.123 & Coul -0.516 \\
+\texttt{P07} & PARP1 over PARP2 (pH 6.4/7.4) & 6 / 6 & \texttt{P07\_01} & \texttt{7KK4} / \texttt{4TVJ} & +2.9966 & Deform +2.504 & Disp -0.591 \\
+\texttt{P08} & BRAF V600E $\alpha$C-OUT (CNS) & 0 / 6 & \texttt{P08\_01} & \texttt{6P3D} / \texttt{4E26} & +0.6890 & Disp +1.409 & GB\_x -1.175 \\
+\texttt{P09} & ALK G1202R / L1196M (CNS) & 4 / 6 & \texttt{P09\_01} & \texttt{ALKR} / \texttt{7CN1} & +1.7525 & Coul +3.324 & GB\_x -3.225 \\
+\texttt{P10} & BCR-ABL1 T315I + myristoyl & 1 / 6 & \texttt{P10\_01} & \texttt{3K5V} / \texttt{2PL0} & +0.7880 & Disp +1.364 & GB\_x -1.015 \\
+\texttt{P11} & BTK C481S and L528W & 0 / 6 & \texttt{P11\_01} & \texttt{L528W} / \texttt{4WKQ} & +0.4200 & GB\_x +1.368 & Coul -1.537 \\
+\texttt{P12} & WRN RecQ helicase (MSI-H) & 6 / 6 & \texttt{P12\_01} & \texttt{8PFO} / \texttt{5VCC} & +2.3080 & Deform +2.556 & GB\_x -1.280 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table \ref{tab:panels} summarizes panel-by-panel selectivity, and Figure \ref{fig:structures} displays the 2D chemical structures of the twelve panel-leading compounds (\texttt{P01\_01} through \texttt{P12\_01}). Across all $72$ leads, molecular weight spans $343.4$ to $503.5\text{ Da}$ ($351.5$ to $403.5\text{ Da}$ across the $24$ CNS-gated leads in \texttt{P04, P05, P08, P09}), synthetic accessibility spans $2.15$ to $3.30$, $\mathrm{Fsp}^{3}$ spans $0.143$ to $0.545$, $\log D_{7.4}$ spans $0.86$ to $5.23$ ($1.65$ to $3.38$ in CNS panels), and $72/72$ leads maintain $\Delta G_{\mathrm{margin}}(s) > 0$ across the full $150$ to $500\text{ mM}$ NaCl scan (Figure \ref{fig:margins}A). At $150\text{ mM}$, $47/72$ leads ($65.3\%$) exceed the $0.7826\text{ kcal mol}^{-1}$ LOO holdout RMSE ($45/72$ across all eight salinities simultaneously).
+
+\begin{figure}
+\includegraphics{figures/fig2_representative_structures.svg}
+\caption{Kekulized 2D chemical structures of the top-ranked lead in each oncology panel (\texttt{P01\_01} through \texttt{P12\_01}), depicted in their modeled $\mathrm{pH}\ 7.4$ protonation states (\texttt{results/admet.json}). Sub-captions report neutral molecular weight ($\text{Da}$), fragment synthetic accessibility ($\mathrm{SA}$), primary bound MMFF94s strain ($\text{kcal mol}^{-1}$), and $150\text{ mM}$ worst-control selectivity margin ($\text{kcal mol}^{-1}$). Complete records for all 72 leads appear in Appendix \ref{app:catalog}.}
+\label{fig:structures}
+\end{figure}
+
+Energy-component decompositions (Figure \ref{fig:margins}B; \texttt{results/contrast.csv}) distinguish two physical selectivity regimes. In polar Switch-II, cavity-stabilizing, and solvent-front pockets (\texttt{P01 KRAS G12D}, \texttt{P02 TP53 Y220C}, \texttt{P03 KRAS G12V/G12R}, and \texttt{P09 ALK G1202R}), strong intermolecular Coulomb interactions ($+3.32$ to $+19.33\text{ kcal mol}^{-1}$, driven by \texttt{Asp12}/\texttt{Asp96} ionic contacts in \texttt{KRAS} and dipolar cavity complementarity in \texttt{TP53 Y220C}) outweigh opposing \texttt{OBC-II} cross-desolvation penalties ($-3.22$ to $-18.22\text{ kcal mol}^{-1}$), producing net margins of $+1.75$ to $+3.07\text{ kcal mol}^{-1}$. In shape-restricted allosteric and isoform-selective clefts (\texttt{P04 EGFR C797S}, \texttt{P05 IDH1 R132H}, \texttt{P06 PIK3CA H1047R}, \texttt{P07 PARP1}, and \texttt{P12 WRN}), favorable target pocket accommodation relative to tighter wild-type or counter-target pores contributes $+1.12$ to $+3.39\text{ kcal mol}^{-1}$ in differential receptor deformation energy.
+
+\begin{figure}
+\includegraphics{figures/fig3_margins_and_components.svg}
+\caption{Selectivity margins and physical component contrasts across \texttt{P01} to \texttt{P12}. (A) Worst-control margins $\Delta G_{\mathrm{margin}}(150\text{ mM})$ for all 72 leads (circles) with vertical bars spanning $150$ to $500\text{ mM}$ NaCl relative to the $0.7826\text{ kcal mol}^{-1}$ LOO holdout RMSE threshold (dashed red line). (B) Largest favorable (\texttt{Gain}, blue) and unfavorable (\texttt{Cost}, red) energy-component differences and net margin (navy diamonds) for the twelve panel leaders.}
+\label{fig:margins}
+\end{figure}
+
+Primary-pose conformational strain spans $0.045$ to $4.990\text{ kcal mol}^{-1}$ (all-pose maximum $7.991\text{ kcal mol}^{-1}$), and static \texttt{5VCC} \texttt{CYP3A4} ligand $\mathrm{C{-}H}$ to heme $\mathrm{Fe}$ distance is $\ge 4.509\text{ \AA}$ across all $72$ leads (Figure \ref{fig:strain}). Across the $444$ explicit-water trajectories, primary complexes maintain mean kinetic temperatures of $292.74$ to $329.81\text{ K}$, ligand heavy-atom RMSD of $0.209$ to $0.470\text{ \AA}$ (rigid \texttt{TIP3P}) and $0.226$ to $0.489\text{ \AA}$ (flexible water), $100\%$ retention of the four nearest pocket residues within $4.5\text{ \AA}$ across all $64$ samples, and qualifying distinct-H water bridges in $62/72$ primary flexible-water runs (\texttt{results/solvent.csv}).
+
+\begin{figure}
+\includegraphics{figures/fig4_strain_and_heme_clearance.svg}
+\caption{Conformational strain and \texttt{CYP3A4} heme-iron clearance across all 72 leads. (A) Primary-pose MMFF94s strain versus $150\text{ mM}$ selectivity margin across systemic ($48$ leads, blue) and CNS-gated ($24$ leads, green) panels relative to the $5.5\text{ kcal mol}^{-1}$ primary strain cutoff. (B) Static minimized versus $33$-frame explicit-water MD minimum distance from H-bearing ligand C atoms to \texttt{5VCC} \texttt{CYP3A4} heme $\mathrm{Fe}$ ($66/72$ leads remain $\ge 4.50\text{ \AA}$ across all frames; absolute dynamic minimum $4.286\text{ \AA}$).}
+\label{fig:strain}
+\end{figure}
+
+For panel \texttt{P07} (\texttt{PARP1} over \texttt{PARP2}), hypoxic tumor extracellular acidity ($\mathrm{pH}\ 6.4$ versus physiological $\mathrm{pH}\ 7.4$) was evaluated via two-state protonation rescoring (\texttt{results/partition}), refining both neutral ($G_0$) and protonated ($G_1$) species against a common relaxed apo \texttt{7KK4} pocket at $150\text{ mM}$. With ionized fraction $q(\mathrm{pH}) = (1 + 10^{\mathrm{pH} - \mathrm{p}K_a})^{-1}$ at $T = 310\text{ K}$, the apparent association factor and equal-neutral-activity bound-pool ratio are given by Equation \eqref{eq:partition}:
+\begin{equation}
+\label{eq:partition}
+\mathcal{A}(\mathrm{pH}) = \bigl(1 - q(\mathrm{pH})\bigr) e^{-G_0 / RT} + q(\mathrm{pH})\, e^{-G_1 / RT}, \qquad \mathcal{R}_{\mathrm{pool}} = \frac{\mathcal{A}(6.4)}{\mathcal{A}(7.4)} \cdot \frac{1 + 10^{\mathrm{p}K_a - 6.4}}{1 + 10^{\mathrm{p}K_a - 7.4}}.
+\end{equation}
+Neutral-minus-charged energy shifts are small ($+0.3819$ and $+0.1723\text{ kcal mol}^{-1}$ for \texttt{P07\_02} and \texttt{P07\_05}, leaving rankings invariant), $\mathcal{A}(6.4)/\mathcal{A}(7.4)$ spans $0.356$ to $1.379$ ($> 1$ for $5/6$ leads), and $\mathcal{R}_{\mathrm{pool}}$ spans $1.43$ to $8.99$. In addition, Table \ref{tab:combos} maps eight biologically grounded dual-panel combinations for two-agent \emph{in vitro} synergy matrices in co-mutated or bypass-resistant tumors.
+
+\begin{table}
+\scriptsize
+\caption{Eight dual-target combination hypotheses pairing leads from panels \texttt{P01} to \texttt{P12} for two-agent \emph{in vitro} Bliss/Loewe dose-matrix evaluation in co-mutated or TKI-refractory tumors.}
+\label{tab:combos}
+\begin{tabular}{lll}
+\toprule
+Panel Pairing & Co-Mutated / Refractory Tumor Context & Mechanistic Basis for Two-Agent Experimental Profiling \\
+\midrule
+\texttt{P01/P03} + \texttt{P02} & \texttt{KRAS} + \texttt{TP53 Y220C} PDAC, CRC, NSCLC & Suppress RAS-MAPK flux while restoring mutant p53 apoptotic function \\
+\texttt{P01/P03} + \texttt{P06} & \texttt{KRAS} + \texttt{PIK3CA H1047R} CRC, PDAC, lung & Co-block MAPK and PI3K-AKT bypass while sparing WT insulin homeostasis \\
+\texttt{P04} + \texttt{P06/P08} & Refractory \texttt{EGFR C797S} NSCLC + bypass & Target C797S EGFR plus acquired PIK3CA or BRAF V600E within CNS window \\
+\texttt{P08} + \texttt{P06} & \texttt{BRAF V600E} + \texttt{PIK3CA} CRC, melanoma & Block PI3K-mediated escape under monomer-selective BRAF V600E blockade \\
+\texttt{P07} + \texttt{P12} & MSI-high / dMMR CRC, endometrial, gastric & Pair WRN TA-repeat fork arrest with PARP2-sparing PARP1 inhibition \\
+\texttt{P07} + \texttt{P06} & \texttt{PIK3CA}-mutant breast, ovarian, endometrial & PI3K-alpha inhibition downregulates BRCA1/2 transcription sensitizing to PARP1 \\
+\texttt{P10} dual-site & Compound-mutant $\mathrm{Ph}^{+}$ CML and ALL & Orthogonal T315I ATP-site (\texttt{5MO4}) + myristoyl-pocket (\texttt{3K5V}) locking \cite{wylie2017} \\
+\texttt{P05} + \texttt{P07} & \texttt{IDH1 R132H} glioma, cholangiocarcinoma, AML & Exploit 2-hydroxyglutarate homologous-recombination defect with PARP1 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Chemical Registry Novelty and Precursor Catalog Audit}
+\label{sec:novelty}
+
+All $72$ neutral and modeled ligand SMILES were queried live against PubChem ($119\text{M}+$ compounds via PUG-REST exact, 2D connectivity, tautomer, patent-cross-reference, and 2D Tanimoto endpoints) \cite{kim2023pubchem}, SureChEMBL extracted patent chemistry records, and ChEMBL bioactive molecules ($\ge 75\%$ 2D Tanimoto similarity; \texttt{results/novelty\_audit\_72\_leads.json}) \cite{zdrazil2024chembl}. Three approved kinase drugs served as concurrent positive detector controls: imatinib (\texttt{CID 5291}, $25$ connectivity records, $101,741$ patent links, SureChEMBL positive), gefitinib (\texttt{CID 123631}, $70$ connectivity records, $114,514$ patent links, SureChEMBL positive), and osimertinib (\texttt{CID 71496458}, $14$ connectivity records, $14,491$ patent links, SureChEMBL positive).
+
+\begin{table}
+\caption{Live chemical registry, patent database, 2D similarity, and synthetic precursor audit across all 72 leads alongside three approved kinase inhibitor positive controls (\texttt{results/novelty\_audit\_72\_leads.json}).}
+\label{tab:novelty}
+\begin{tabular}{lrrrr}
+\toprule
+Database Endpoint or Precursor Metric & Drug Controls ($n=3$) & Leads ($n=72$) & Percentage & Audit Finding \\
+\midrule
+PubChem ($119\text{M}+$) exact SMILES match & 3 / 3 & 0 / 72 & 0.0\% & 0 registered CIDs \\
+PubChem 2D skeleton (\texttt{same\_connectivity}) & 3 / 3 & 0 / 72 & 0.0\% & 0 skeleton isomers \\
+PubChem \texttt{same\_tautomer} match & 3 / 3 & 0 / 72 & 0.0\% & 0 tautomer matches \\
+SureChEMBL or PubChem PatentID hit & 3 / 3 ($230,746$ hits) & 0 / 72 & 0.0\% & 0 indexed patents \\
+ChEMBL bioactive match ($\ge 75\%$ 2D Tanimoto) & 3 / 3 & 0 / 72 & 0.0\% & 0 bioactive neighbors \\
+PubChem 2D similarity $\ge 95\%$ Tanimoto & 3 / 3 & 13 / 72 & 18.1\% & 59/72 have 0 neighbors \\
+\midrule
+Unique starting building blocks in PubChem & N/A & 70 / 111 & 63.1\% & Up to 521 suppliers \\
+Leads from $100\%$ cataloged building blocks & N/A & 23 / 72 & 31.9\% & Direct 2-step assembly \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+As summarized in Table \ref{tab:novelty}, $0/72$ leads match any registered compound in PubChem ($119\text{M}+$) by exact SMILES, salt/stereo-insensitive 2D connectivity, or tautomerism; $0/72$ appear in SureChEMBL patent records; and $0/72$ match any ChEMBL bioactive compound at $\ge 75\%$ 2D Tanimoto similarity ($59/72$ return zero neighbors across PubChem even at $\ge 95\%$ 2D Tanimoto). Across the $111$ unique starting precursors used in the two-step reaction trees, $70/111$ ($63.1\%$) carry active PubChem compound entries with commercial chemical directory listings, enabling $23/72$ leads ($31.9\%$) to be synthesized in two steps exclusively from catalog-registered reagents (reported per compound in Tables \ref{tab:leads1} and \ref{tab:leads2}), while the remaining $49$ leads use substituted dihalo-heteroaryl cores requiring standard precursor preparation prior to Suzuki-Miyaura coupling. Because broad Markush genus claims in pharmaceutical patents can encompass ring families without indexing individual species in SureChEMBL, all $72$ structures and $372$ coordinate sets are published with SHA-256 Merkle commitments (\texttt{PROVENANCE\_MERKLE\_LEDGER.json}) as timestamped defensive prior art under 35 U.S.C. 102 and EPC Art. 54.
+
+\section{Limitations, Failure Modes, and Experimental Falsifiability}
+\label{sec:limitations}
+
+Every negative control and sensitivity failure observed during model validation is retained to guide experimental prioritization:
+\begin{enumerate}
+\item \textbf{Whole-ligand holdout variance and GDP-KRAS sign inversion.} Whereas pooled LOO structure holdout achieves $\mathrm{RMSE} = 0.7826\text{ kcal mol}^{-1}$ ($r = 0.9388$), withholding all crystal complexes of each ligand (LLO) raises pooled RMSE to $1.1496\text{ kcal mol}^{-1}$ ($1.9100\text{ kcal mol}^{-1}$ on the $12$-complex KRAS subset; Table \ref{tab:calibration}). In the GDP-bound KRAS pair, experimental wild-type minus \texttt{G12D} $\Delta\Delta G$ is $-1.100\text{ kcal mol}^{-1}$ for \texttt{MRTX1133} and $-0.909\text{ kcal mol}^{-1}$ for \texttt{BI-2865}; LLO preserves the sign for \texttt{BI-2865} ($-0.858\text{ kcal mol}^{-1}$) but inverts the sign for \texttt{MRTX1133} ($+1.769\text{ kcal mol}^{-1}$; \texttt{results/validation.json}).
+\item \textbf{Receptor state and deformation-weight sensitivity.} In panel \texttt{P03}, substituting apo GDP-bound \texttt{KRAS G12R} (\texttt{4QL3}, $1.04\text{ \AA}$) for holo Switch-II-open \texttt{9XBZ} ($1.34\text{ \AA}$) shifts the six \texttt{G12R} margins to $[-2.310, +0.001]\text{ kcal mol}^{-1}$ (\texttt{G12R\_stress\_margin} in \texttt{results/leads.csv}). Setting the receptor deformation weight $w_{\mathrm{def}}^{(f)}$ to zero at fixed coordinates leaves $29/72$ leads positive across all eight salinities (identifying deformation-sensitive leads such as \texttt{P04\_01}, where $+3.393\text{ kcal mol}^{-1}$ of its $+3.206\text{ kcal mol}^{-1}$ margin over \texttt{7CN1} stems from pocket deformation). Fixed-pose acceptor sensitivity checks confirm that adding neutral tertiary-amine N acceptors preserves $576/576$ positive salt margins (\texttt{results/amine\_contacts.json}), while excluding Fe-bound porphyrin N acceptors in \texttt{5VCC} alters only \texttt{P08\_05} ($+0.4393 \to +0.6471\text{ kcal mol}^{-1}$; \texttt{results/heme\_contacts.json}).
+\item \textbf{Sub-RMSE panels and dynamic trajectory diagnostics.} Peak margins in \texttt{P08 BRAF} ($+0.6890\text{ kcal mol}^{-1}$, \texttt{6P3D} vs \texttt{4E26}) and \texttt{P11 BTK} ($+0.4200\text{ kcal mol}^{-1}$, \texttt{L528W} vs \texttt{4WKQ}) lie within the $0.7826\text{ kcal mol}^{-1}$ single-score RMSE scale due to generalized Born desolvation and \texttt{4WKQ} H-bond competition. In explicit-water MD, high static margin does not guarantee persistent side-chain H-bonding (\texttt{P04\_04} retains \texttt{Ser797 OG} H-bonds in $70.31\%$ of flexible-water samples versus $0\%$ in \texttt{P04\_01}), and six \texttt{5VCC} trajectories (\texttt{P03\_02, P03\_05, P03\_06, P04\_06, P10\_03, P12\_03}) transiently sample $\mathrm{C}\text{-}\mathrm{H}\cdots\mathrm{Fe}$ distances of $4.286$ to $4.468\text{ \AA}$.
+\item \textbf{Experimental falsification protocol.} Advancing any candidate from this computational release requires: (i) two-step wet-lab synthesis, chiral separation where stereocenters are unassigned, and NMR/HRMS characterization; (ii) $100\text{ ns}$ explicit-solvent alchemical free-energy perturbation (FEP) across mutant and wild-type states; (iii) direct biophysical binding ($K_D$ via SPR or ITC) and enzymatic/cellular $\mathrm{IC}_{50}$ assays across mutant versus isogenic wild-type cell lines; and (iv) experimental \texttt{hERG} automated patch-clamp, human liver microsome intrinsic clearance ($\mathrm{CL}_{\mathrm{int}}$), bidirectional MDCK-MDR1 efflux (for CNS leads), and \emph{in vivo} pharmacokinetic profiling.
+\end{enumerate}
+
+\section{Data Availability and Humanitarian Research Governance}
+\label{sec:availability}
+
+All $72$ ligand \texttt{V3000 SDF} files, $372$ explicit-hydrogen $0.001\text{ \AA}$ complex \texttt{PDB} and \texttt{V3000 SDF} coordinate sets, $300$ comparison ligand poses, $444$ explicit-water trajectory JSON files, offline 3D WebGL inspection station (\texttt{physical/station.html}), methods register (\texttt{physical/methods.html}), single-cell \texttt{OpenMM 8.6} validation notebook (\texttt{openmm\_pan\_oncology\_validation.ipynb}), standalone verification suite (\texttt{tests/}), and cryptographic SHA-256 Merkle provenance ledger (\texttt{PROVENANCE\_MERKLE\_LEDGER.json}) are provided in the public repository under \texttt{LicenseRef-AS-HAM-1.0} (royalty-free for non-commercial academic, hospital, and humanitarian oncology wet-lab synthesis and biological testing; timestamped defensive prior art against third-party patent capture; unauthorized commercial corporate use and all AI/ML model training prohibited pursuant to EU Directive 2019/790 Art. 4(3) and 17 U.S.C. 1202). Upstream macromolecular crystal entries from wwPDB retain their CC0 1.0 dedication and AlphaFold DB entry \texttt{AF-P42680-F1} retains CC-BY-4.0 attribution.
+
+\appendix
+\section{Complete Reference Catalog of the 72 Computational Leads}
+\label{app:catalog}
+
+Tables \ref{tab:leads1} and \ref{tab:leads2} list the physicochemical, conformational strain, paired target-over-control selectivity, and two-step synthetic parameters for all $72$ leads (\texttt{P01\_01} to \texttt{P06\_06} and \texttt{P07\_01} to \texttt{P12\_06}), and Table \ref{tab:smiles} provides the canonical neutral SMILES string for every molecule.
+
+\begin{table}
+\scriptsize
+\caption{Physicochemical, conformational strain, paired selectivity, and two-step synthetic parameters for leads \texttt{P01\_01} through \texttt{P06\_06} ($36$ leads). \texttt{Strain} reports primary / all-pose maximum MMFF94s strain ($\text{kcal mol}^{-1}$); \texttt{Margin} reports $150\text{ mM}$ / eight-salinity minimum $\Delta G_{\mathrm{margin}}$ ($\text{kcal mol}^{-1}$); \texttt{BBs} reports PubChem-cataloged / total starting building blocks.}
+\label{tab:leads1}
+\begin{tabular}{lllrrrrrrlll}
+\toprule
+Lead & Graph & PDB & MW & SA & $\log D$ & Strain & $G_{150}$ & Margin & Ctrl & 2-Step Route & BBs \\
+\midrule
+\texttt{P01\_01} & \texttt{P01\_1204} & \texttt{7RPZ} & 490.5 & 3.00 & 2.52 & 4.99/4.99 & -11.18 & +1.81/+1.63 & \texttt{5VCC} & Suzuki + SNAr & 1/3 \\
+\texttt{P01\_02} & \texttt{P01\_0080} & \texttt{7RPZ} & 422.4 & 2.92 & 2.75 & 1.68/7.98 & -11.16 & +1.45/+1.39 & \texttt{9O0N} & Suzuki + SNAr & 1/3 \\
+\texttt{P01\_03} & \texttt{P01\_0581} & \texttt{7RPZ} & 448.5 & 2.74 & 2.75 & 4.74/4.78 & -9.68 & +1.06/+1.01 & \texttt{9O0N} & Suzuki + SNAr & 1/3 \\
+\texttt{P01\_04} & \texttt{P01\_1205} & \texttt{7RPZ} & 476.5 & 2.86 & 3.53 & 3.64/3.64 & -8.89 & +0.88/+0.86 & \texttt{9O0N} & Suzuki + SNAr & 1/3 \\
+\texttt{P01\_05} & \texttt{P01\_0218} & \texttt{7RPZ} & 454.5 & 3.03 & 2.68 & 3.25/4.77 & -11.92 & +0.88/+0.84 & \texttt{9O0N} & Suzuki + SNAr & 1/3 \\
+\texttt{P01\_06} & \texttt{P01\_0367} & \texttt{7RPZ} & 455.5 & 3.21 & 2.21 & 2.43/3.42 & -12.56 & +0.79/+0.75 & \texttt{9O0N} & Suzuki + SNAr & 1/3 \\
+\texttt{P02\_01} & \texttt{P02\_0381} & \texttt{9S9O} & 416.5 & 2.43 & 3.80 & 2.38/6.33 & -10.38 & +3.07/+3.03 & \texttt{7CN1} & Suzuki + Amide & 2/3 \\
+\texttt{P02\_02} & \texttt{P02\_0476} & \texttt{9S9O} & 388.5 & 2.57 & 3.34 & 3.70/3.70 & -7.73 & +2.81/+2.76 & \texttt{7CN1} & Suzuki + Reductive amination & 3/3 \\
+\texttt{P02\_03} & \texttt{P02\_0411} & \texttt{9S9O} & 395.4 & 2.38 & 3.62 & 1.65/4.94 & -9.01 & +2.68/+2.61 & \texttt{5VCC} & Suzuki + Reductive amination & 2/3 \\
+\texttt{P02\_04} & \texttt{P02\_0632} & \texttt{9S9O} & 406.5 & 2.90 & 4.54 & 1.76/3.20 & -8.59 & +2.27/+2.27 & \texttt{5VCC} & Suzuki + Amide & 2/3 \\
+\texttt{P02\_05} & \texttt{P02\_0010} & \texttt{9S9O} & 439.5 & 2.84 & 3.52 & 2.05/2.05 & -9.54 & +1.77/+1.72 & \texttt{5VCC} & Suzuki + Reductive amination & 2/3 \\
+\texttt{P02\_06} & \texttt{P02\_0145} & \texttt{9S9O} & 408.5 & 2.83 & 5.23 & 1.05/3.53 & -9.73 & +1.64/+1.61 & \texttt{7CN1} & Suzuki + Amide & 2/3 \\
+\texttt{P03\_01} & \texttt{P03\_0582} & \texttt{8AZZ} & 485.4 & 3.16 & 2.42 & 3.25/4.96 & -12.04 & +1.94/+1.88 & \texttt{5VCC} & Suzuki + SNAr & 1/3 \\
+\texttt{P03\_02} & \texttt{P03\_0577} & \texttt{8AZZ} & 472.4 & 3.14 & 2.82 & 3.88/7.36 & -12.23 & +1.89/+1.88 & \texttt{9O0N} & Suzuki + SNAr & 1/3 \\
+\texttt{P03\_03} & \texttt{P03\_0509} & \texttt{8AZZ} & 399.4 & 2.15 & 3.90 & 0.36/7.15 & -9.06 & +1.04/+1.03 & \texttt{9O0N} & Suzuki + Amide & 3/3 \\
+\texttt{P03\_04} & \texttt{P03\_0598} & \texttt{8AZZ} & 428.4 & 3.23 & 2.78 & 1.98/6.70 & -11.52 & +0.91/+0.91 & \texttt{9O0N} & Suzuki + SNAr & 1/3 \\
+\texttt{P03\_05} & \texttt{P03\_0584} & \texttt{8AZZ} & 503.5 & 3.25 & 2.82 & 4.14/4.60 & -11.34 & +0.83/+0.83 & \texttt{9O0N} & Suzuki + SNAr & 1/3 \\
+\texttt{P03\_06} & \texttt{P03\_0556} & \texttt{8AZZ} & 458.4 & 3.28 & 2.26 & 2.83/3.23 & -12.26 & +0.38/+0.38 & \texttt{5VCC} & Suzuki + SNAr & 1/3 \\
+\texttt{P04\_01} & \texttt{P04\_0359} & \texttt{9D3W} & 399.4 & 2.41 & 2.50 & 1.12/4.04 & -9.77 & +3.21/+3.19 & \texttt{7CN1} & Suzuki + Reductive amination & 2/3 \\
+\texttt{P04\_02} & \texttt{P04\_0363} & \texttt{9D3W} & 398.4 & 2.32 & 2.87 & 0.40/3.06 & -8.86 & +0.99/+0.98 & \texttt{4WKQ} & Suzuki + Amide & 2/3 \\
+\texttt{P04\_03} & \texttt{P04\_0306} & \texttt{9D3W} & 373.5 & 2.34 & 2.90 & 0.95/3.92 & -11.07 & +0.55/+0.55 & \texttt{4WKQ} & Suzuki + Ether & 3/3 \\
+\texttt{P04\_04} & \texttt{P04\_0806} & \texttt{9D3W} & 357.4 & 2.64 & 3.15 & 0.71/4.09 & -10.81 & +0.53/+0.53 & \texttt{4WKQ} & Suzuki + SNAr & 2/3 \\
+\texttt{P04\_05} & \texttt{P04\_0168} & \texttt{9D3W} & 366.4 & 2.27 & 3.17 & 0.10/6.95 & -9.76 & +0.50/+0.50 & \texttt{4WKQ} & Suzuki + Buchwald & 2/3 \\
+\texttt{P04\_06} & \texttt{P04\_0287} & \texttt{9D3W} & 372.4 & 2.76 & 2.37 & 1.26/4.10 & -9.71 & +0.48/+0.46 & \texttt{4WKQ} & Suzuki + Reductive amination & 2/3 \\
+\texttt{P05\_01} & \texttt{P05\_0535} & \texttt{4UMX} & 391.5 & 2.59 & 3.13 & 0.05/4.21 & -9.98 & +1.62/+1.61 & \texttt{7CN1} & Suzuki + Amide & 3/3 \\
+\texttt{P05\_02} & \texttt{P05\_0127} & \texttt{4UMX} & 360.5 & 2.34 & 3.14 & 0.59/1.89 & -9.57 & +1.36/+1.32 & \texttt{5VCC} & Suzuki + Ether & 2/3 \\
+\texttt{P05\_03} & \texttt{P05\_0134} & \texttt{4UMX} & 365.4 & 2.30 & 3.03 & 1.79/4.87 & -9.77 & +1.10/+1.09 & \texttt{5VCC} & Suzuki + Amide & 3/3 \\
+\texttt{P05\_04} & \texttt{P05\_0470} & \texttt{4UMX} & 396.5 & 2.50 & 2.67 & 2.09/4.62 & -9.48 & +1.06/+1.03 & \texttt{5VCC} & Suzuki + Amide & 3/3 \\
+\texttt{P05\_05} & \texttt{P05\_0120} & \texttt{4UMX} & 374.5 & 2.45 & 2.28 & 0.70/6.98 & -8.67 & +0.98/+0.98 & \texttt{1T09} & Suzuki + Ether & 3/3 \\
+\texttt{P05\_06} & \texttt{P05\_0403} & \texttt{4UMX} & 400.5 & 2.48 & 2.96 & 2.32/5.59 & -8.92 & +0.94/+0.93 & \texttt{5VCC} & Suzuki + Ether & 3/3 \\
+\texttt{P06\_01} & \texttt{P06\_0617} & \texttt{8TSA} & 356.4 & 2.65 & 2.34 & 0.08/3.80 & -10.16 & +1.73/+1.73 & \texttt{7CN1} & Suzuki + SNAr & 2/3 \\
+\texttt{P06\_02} & \texttt{P06\_0682} & \texttt{8TSA} & 350.4 & 2.65 & 2.74 & 0.29/2.92 & -10.21 & +1.63/+1.61 & \texttt{5VCC} & Suzuki + SNAr & 3/3 \\
+\texttt{P06\_03} & \texttt{P06\_0422} & \texttt{8TSA} & 393.4 & 2.80 & 4.66 & 1.39/7.04 & -9.44 & +1.53/+1.53 & \texttt{5VCC} & Suzuki + Buchwald & 2/3 \\
+\texttt{P06\_04} & \texttt{P06\_0586} & \texttt{8TSA} & 364.4 & 2.69 & 2.79 & 1.34/4.99 & -10.62 & +1.24/+1.24 & \texttt{7CN1} & Suzuki + SNAr & 3/3 \\
+\texttt{P06\_05} & \texttt{P06\_0034} & \texttt{8TSA} & 364.3 & 2.82 & 4.36 & 0.15/2.02 & -8.83 & +1.21/+1.21 & \texttt{5VCC} & Suzuki + Buchwald & 2/3 \\
+\texttt{P06\_06} & \texttt{P06\_0607} & \texttt{8TSA} & 381.5 & 2.65 & 2.35 & 1.27/7.82 & -9.95 & +0.78/+0.75 & \texttt{5VCC} & Suzuki + SNAr & 3/3 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}
+\scriptsize
+\caption{Physicochemical, conformational strain, paired selectivity, and two-step synthetic parameters for leads \texttt{P07\_01} through \texttt{P12\_06} ($36$ leads). Column definitions match Table \ref{tab:leads1}.}
+\label{tab:leads2}
+\begin{tabular}{lllrrrrrrlll}
+\toprule
+Lead & Graph & PDB & MW & SA & $\log D$ & Strain & $G_{150}$ & Margin & Ctrl & 2-Step Route & BBs \\
+\midrule
+\texttt{P07\_01} & \texttt{P07\_0475} & \texttt{7KK4} & 405.5 & 2.54 & 3.19 & 4.74/6.95 & -10.25 & +3.00/+2.99 & \texttt{4TVJ} & Suzuki + Amide & 2/3 \\
+\texttt{P07\_02} & \texttt{P07\_0499} & \texttt{7KK4} & 430.5 & 2.55 & 2.64 & 1.67/4.65 & -11.27 & +2.40/+2.38 & \texttt{4TVJ} & Suzuki + Amide & 2/3 \\
+\texttt{P07\_03} & \texttt{P07\_0589} & \texttt{7KK4} & 413.4 & 2.46 & 2.77 & 2.46/4.35 & -10.24 & +1.16/+1.11 & \texttt{4TVJ} & Suzuki + Amide & 2/3 \\
+\texttt{P07\_04} & \texttt{P07\_0116} & \texttt{7KK4} & 386.5 & 2.42 & 2.43 & 4.54/7.97 & -11.22 & +1.10/+1.08 & \texttt{5VCC} & Suzuki + Amide & 2/3 \\
+\texttt{P07\_05} & \texttt{P07\_0320} & \texttt{7KK4} & 428.4 & 2.49 & 2.56 & 0.47/6.24 & -11.30 & +1.00/+0.95 & \texttt{5VCC} & Suzuki + Amide & 2/3 \\
+\texttt{P07\_06} & \texttt{P07\_0313} & \texttt{7KK4} & 387.4 & 2.49 & 2.85 & 0.54/1.12 & -10.91 & +0.96/+0.96 & \texttt{4TVJ} & Suzuki + Reductive amination & 2/3 \\
+\texttt{P08\_01} & \texttt{P08\_0479} & \texttt{4XV3} & 355.4 & 2.41 & 1.85 & 0.28/6.16 & -11.69 & +0.69/+0.67 & \texttt{4E26} & Suzuki + Ether & 2/3 \\
+\texttt{P08\_02} & \texttt{P08\_1625} & \texttt{4XV3} & 379.5 & 2.56 & 3.09 & 2.47/4.07 & -12.24 & +0.62/+0.61 & \texttt{4E26} & Suzuki + Ether & 2/3 \\
+\texttt{P08\_03} & \texttt{P08\_1616} & \texttt{4XV3} & 400.4 & 2.82 & 2.35 & 1.60/3.42 & -11.25 & +0.47/+0.47 & \texttt{5VCC} & Suzuki + Ether & 2/3 \\
+\texttt{P08\_04} & \texttt{P08\_1602} & \texttt{4XV3} & 363.5 & 2.76 & 1.88 & 2.75/5.09 & -11.55 & +0.45/+0.44 & \texttt{5VCC} & Suzuki + Ether & 2/3 \\
+\texttt{P08\_05} & \texttt{P08\_0034} & \texttt{4XV3} & 359.4 & 2.46 & 3.04 & 2.36/5.98 & -12.40 & +0.44/+0.44 & \texttt{5VCC} & Suzuki + Ether & 3/3 \\
+\texttt{P08\_06} & \texttt{P08\_1663} & \texttt{4XV3} & 389.4 & 2.84 & 3.02 & 1.78/4.20 & -10.94 & +0.42/+0.40 & \texttt{4E26} & Suzuki + Ether & 2/3 \\
+\texttt{P09\_01} & \texttt{P09\_1661} & \texttt{ALKR} & 381.5 & 2.72 & 2.21 & 4.02/4.53 & -10.79 & +1.75/+1.72 & \texttt{7CN1} & Suzuki + Ether & 2/3 \\
+\texttt{P09\_02} & \texttt{P09\_1683} & \texttt{ALKR} & 402.5 & 2.93 & 2.41 & 0.58/5.29 & -11.50 & +1.39/+1.39 & \texttt{7R7K} & Suzuki + Ether & 2/3 \\
+\texttt{P09\_03} & \texttt{P09\_1429} & \texttt{ALKR} & 351.5 & 2.24 & 2.46 & 1.98/5.75 & -11.34 & +1.12/+1.12 & \texttt{7R7K} & Suzuki + Ether & 3/3 \\
+\texttt{P09\_04} & \texttt{P09\_1410} & \texttt{ALKR} & 365.4 & 2.51 & 2.07 & 0.42/4.53 & -10.93 & +0.87/+0.83 & \texttt{5VCC} & Suzuki + Ether & 3/3 \\
+\texttt{P09\_05} & \texttt{P09\_1634} & \texttt{ALKR} & 403.5 & 2.86 & 2.07 & 4.50/7.69 & -10.93 & +0.65/+0.65 & \texttt{7R7K} & Suzuki + Ether & 2/3 \\
+\texttt{P09\_06} & \texttt{P09\_1086} & \texttt{ALKR} & 351.5 & 3.30 & 3.19 & 0.29/1.57 & -12.77 & +0.58/+0.58 & \texttt{7R7K} & Suzuki + SNAr & 2/3 \\
+\texttt{P10\_01} & \texttt{P10\_0769} & \texttt{5MO4} & 391.4 & 2.54 & 4.79 & 2.21/6.21 & -11.78 & +0.79/+0.78 & \texttt{2PL0} & Suzuki + SNAr & 3/3 \\
+\texttt{P10\_02} & \texttt{P10\_0510} & \texttt{5MO4} & 379.4 & 2.40 & 2.77 & 1.84/6.52 & -11.51 & +0.75/+0.74 & \texttt{2PL0} & Suzuki + Amide & 3/3 \\
+\texttt{P10\_03} & \texttt{P10\_0589} & \texttt{5MO4} & 366.5 & 2.37 & 2.88 & 0.54/2.85 & -11.73 & +0.48/+0.48 & \texttt{7CN1} & Suzuki + Amide & 3/3 \\
+\texttt{P10\_04} & \texttt{P10\_0917} & \texttt{5MO4} & 349.5 & 2.44 & 3.25 & 0.30/2.83 & -12.37 & +0.47/+0.47 & \texttt{2PL0} & Suzuki + SNAr & 3/3 \\
+\texttt{P10\_05} & \texttt{P10\_0172} & \texttt{5MO4} & 413.4 & 2.35 & 3.10 & 4.34/4.83 & -11.25 & +0.43/+0.43 & \texttt{5VCC} & Suzuki + Ether & 3/3 \\
+\texttt{P10\_06} & \texttt{P10\_0540} & \texttt{5MO4} & 393.4 & 2.61 & 4.17 & 3.17/3.54 & -12.01 & +0.29/+0.29 & \texttt{2PL0} & Suzuki + SNAr & 3/3 \\
+\texttt{P11\_01} & \texttt{P11\_0037} & \texttt{8FLN} & 373.4 & 2.89 & 0.86 & 3.50/5.42 & -12.26 & +0.42/+0.42 & \texttt{4WKQ} & Suzuki + Reductive amination & 2/3 \\
+\texttt{P11\_02} & \texttt{P11\_0387} & \texttt{8FLN} & 358.4 & 2.61 & 2.47 & 2.45/7.99 & -12.80 & +0.39/+0.39 & \texttt{3SXR} & Suzuki + Buchwald & 2/3 \\
+\texttt{P11\_03} & \texttt{P11\_0124} & \texttt{8FLN} & 345.4 & 2.46 & 3.31 & 0.39/5.29 & -12.49 & +0.35/+0.35 & \texttt{3SXR} & Suzuki + Amide & 3/3 \\
+\texttt{P11\_04} & \texttt{P11\_0378} & \texttt{8FLN} & 343.4 & 2.56 & 4.12 & 0.12/6.67 & -12.87 & +0.34/+0.34 & \texttt{TEC} & Suzuki + SNAr & 2/3 \\
+\texttt{P11\_05} & \texttt{P11\_0304} & \texttt{8FLN} & 390.4 & 2.75 & 2.09 & 3.77/6.71 & -12.74 & +0.24/+0.23 & \texttt{3SXR} & Suzuki + Amide & 2/3 \\
+\texttt{P11\_06} & \texttt{P11\_0681} & \texttt{8FLN} & 399.4 & 2.92 & 3.69 & 0.75/5.30 & -11.99 & +0.24/+0.24 & \texttt{TEC} & Suzuki + Amide & 3/3 \\
+\texttt{P12\_01} & \texttt{P12\_0382} & \texttt{8PFO} & 347.5 & 2.28 & 2.93 & 4.65/4.65 & -7.54 & +2.31/+2.30 & \texttt{5VCC} & Suzuki + SNAr & 3/3 \\
+\texttt{P12\_02} & \texttt{P12\_0298} & \texttt{8PFO} & 354.4 & 2.57 & 2.33 & 3.32/3.71 & -10.43 & +1.88/+1.86 & \texttt{5VCC} & Suzuki + Ether & 2/3 \\
+\texttt{P12\_03} & \texttt{P12\_0692} & \texttt{8PFO} & 376.5 & 2.56 & 2.58 & 3.30/3.46 & -10.12 & +1.85/+1.85 & \texttt{5VCC} & Suzuki + SNAr & 2/3 \\
+\texttt{P12\_04} & \texttt{P12\_0342} & \texttt{8PFO} & 389.5 & 2.53 & 4.80 & 1.59/7.75 & -9.90 & +1.52/+1.52 & \texttt{5VCC} & Suzuki + SNAr & 2/3 \\
+\texttt{P12\_05} & \texttt{P12\_0742} & \texttt{8PFO} & 376.4 & 2.51 & 2.83 & 1.08/1.92 & -10.82 & +1.20/+1.20 & \texttt{5VCC} & Suzuki + Amide & 2/3 \\
+\texttt{P12\_06} & \texttt{P12\_0410} & \texttt{8PFO} & 376.5 & 2.34 & 1.97 & 1.16/6.46 & -9.77 & +1.13/+1.13 & \texttt{5VCC} & Suzuki + Amide & 2/3 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}
+\scriptsize
+\caption{Canonical neutral SMILES strings for all 72 computational anticancer small-molecule leads (\texttt{P01\_01} to \texttt{P12\_06}). Modeled $\mathrm{pH}\ 7.4$ protonated SMILES and 3D coordinates are provided in \texttt{results/leads.csv} and \texttt{physical/*.sdf}.}
+\label{tab:smiles}
+\begin{tabular}{lll}
+\toprule
+Lead & Panel Target & Neutral SMILES \\
+\midrule
+\texttt{P01\_01} & KRAS G12D & \texttt{NC(=O)c1c(-c2cc(F)cc3cccc(F)c23)ccc2c(N3CCN(C4COC4)CC3)nc(N)nc12} \\
+\texttt{P01\_02} & KRAS G12D & \texttt{CN1CCN(c2nc(N)nc3c(F)c(-c4cccc5ccc(F)c(O)c45)ncc23)CC1} \\
+\texttt{P01\_03} & KRAS G12D & \texttt{CN1CCN(c2nc(N)nc3c(F)c(-c4cccc5ccc(F)c(C(N)=O)c45)ccc23)CC1} \\
+\texttt{P01\_04} & KRAS G12D & \texttt{CC(C)N1CCN(c2nc(N)nc3c(C(N)=O)c(-c4cc(F)cc5cccc(F)c45)ccc23)CC1} \\
+\texttt{P01\_05} & KRAS G12D & \texttt{CN1CCN(c2nc(N)nc3c(CO)c(-c4cc(F)cc5ccc(F)c(F)c45)ncc23)CC1} \\
+\texttt{P01\_06} & KRAS G12D & \texttt{CN1CCN(c2nc(N)nc3c(C(N)=O)c(-c4cc(F)cc5scc(F)c45)ncc23)CC1} \\
+\texttt{P02\_01} & TP53 Y220C & \texttt{CN1CCN(C(=O)c2ccc3c(c2)c2ccc(-c4ccncc4)cc2n3CCF)CC1} \\
+\texttt{P02\_02} & TP53 Y220C & \texttt{CCn1c2ccc(CN3CCC(O)CC3)cc2c2ccc(-c3cc(C)co3)cc21} \\
+\texttt{P02\_03} & TP53 Y220C & \texttt{FC(F)(F)Cn1c2ccc(CN3CCC3)cc2c2ccc(-c3ccncc3)cc21} \\
+\texttt{P02\_04} & TP53 Y220C & \texttt{Cc1coc(-c2ccc3c4cc(C(=O)N5CC(C)(O)C5)ccc4n(CCF)c3c2)c1} \\
+\texttt{P02\_05} & TP53 Y220C & \texttt{CC(F)(F)n1c2ccc(CN3CCC(O)CC3)cc2c2ccc(-c3cc(F)ccn3)cc21} \\
+\texttt{P02\_06} & TP53 Y220C & \texttt{Cc1csc(-c2ccc3c4cc(C(=O)N5CCOC5)ccc4n(CCF)c3c2)c1} \\
+\texttt{P03\_01} & KRAS G12V / G12R & \texttt{CN1CCN(c2nc(N)nc3c(C(N)=O)c(-c4cc(F)c(F)c5cc(F)cc(F)c45)ncc23)CC1} \\
+\texttt{P03\_02} & KRAS G12V / G12R & \texttt{CN1CCN(c2nc(N)nc3c(CO)c(-c4cc(F)c(F)c5cc(F)cc(F)c45)ncc23)CC1} \\
+\texttt{P03\_03} & KRAS G12V / G12R & \texttt{CN1CCN(C(=O)c2cc(-c3ccc(C(F)(F)F)cc3)c3ccccc3n2)CC1} \\
+\texttt{P03\_04} & KRAS G12V / G12R & \texttt{Nc1nc(N2CCOCC2)c2cnc(-c3cc(F)c(F)c4cncc(F)c34)c(O)c2n1} \\
+\texttt{P03\_05} & KRAS G12V / G12R & \texttt{CN1CCN(c2nc(OCCO)nc3c(F)c(-c4cc(F)c(F)c5cc(F)cc(O)c45)ncc23)CC1} \\
+\texttt{P03\_06} & KRAS G12V / G12R & \texttt{NC(=O)c1cc(F)cc2c(F)c(F)cc(-c3ncc4c(N5CC(O)C5)nc(N)nc4c3F)c12} \\
+\texttt{P04\_01} & EGFR C797S & \texttt{COC1CCN(Cc2cccc3c(-c4ccc(OC(F)F)cc4)ncnc23)CC1} \\
+\texttt{P04\_02} & EGFR C797S & \texttt{CN1CCN(C(=O)c2cccc3c(-c4ccc(OC(F)F)cc4)ncnc23)CC1} \\
+\texttt{P04\_03} & EGFR C797S & \texttt{c1ccc2oc(-c3ncnc4c(OCCN5CCCCC5)cccc34)cc2c1} \\
+\texttt{P04\_04} & EGFR C797S & \texttt{COc1ccc(-c2cnc3c(N4CC(C)(O)C4)ccc(F)c3n2)cc1F} \\
+\texttt{P04\_05} & EGFR C797S & \texttt{CCN1CCN(c2cccc3c(-c4ccc(F)c(OC)c4)ncnc23)CC1} \\
+\texttt{P04\_06} & EGFR C797S & \texttt{Cc1ccc(-c2cnc3c(CN4CCC(F)(F)CC4)ccc(F)c3n2)cn1} \\
+\texttt{P05\_01} & IDH1 R132H & \texttt{Cc1nc2cc(C(=O)N3CCOCC3)cc(-c3ccc(C4COC4)cc3)c2n1C} \\
+\texttt{P05\_02} & IDH1 R132H & \texttt{Cc1oc2c(-c3ccc(C\#N)cc3)cccc2c1OCCN1CCCCC1} \\
+\texttt{P05\_03} & IDH1 R132H & \texttt{COc1ccc(-c2cc(C(=O)N3CCOCC3)cc3nc(C)n(C)c23)cc1} \\
+\texttt{P05\_04} & IDH1 R132H & \texttt{COc1cc(F)cc(-c2cc(C(=O)N3CCN(C)CC3)cc3nc(C)n(C)c23)c1} \\
+\texttt{P05\_05} & IDH1 R132H & \texttt{Cc1nc2cc(OCCN3CCCCC3)cc(-c3ccc(C\#N)cc3)c2n1C} \\
+\texttt{P05\_06} & IDH1 R132H & \texttt{Cc1nc2cc(OCCN3CCCCC3)cc(-c3ccc4ncccc4c3)c2n1C} \\
+\texttt{P06\_01} & PI3K alpha H1047R & \texttt{CN1C(=O)Cc2c(-c3cc(F)cc(CO)c3)cc(N3CCOCC3)cc21} \\
+\texttt{P06\_02} & PI3K alpha H1047R & \texttt{O=C1Cc2cc(-c3ccc4c(c3)CCO4)c(N3CCC(O)CC3)cc2N1} \\
+\texttt{P06\_03} & PI3K alpha H1047R & \texttt{CN1C(=O)Cc2c(-c3ccc4ncccc4c3)cc(N3CCC(F)(F)CC3)cc21} \\
+\texttt{P06\_04} & PI3K alpha H1047R & \texttt{O=C1Cc2cc(-c3ccc(C4(O)CC4)cc3)c(N3CCC(O)CC3)cc2N1} \\
+\texttt{P06\_05} & PI3K alpha H1047R & \texttt{O=C1Cc2cc(-c3cc(F)cc(F)c3)c(N3CCC(F)(F)CC3)cc2N1} \\
+\texttt{P06\_06} & PI3K alpha H1047R & \texttt{O=C1Cc2cc(-c3cc(F)cc(CO)c3)c(N3CCN(C4CC4)CC3)cc2N1} \\
+\texttt{P07\_01} & PARP1 / PARP2 & \texttt{CN1CCN(C(=O)c2cc(-c3cc(C4CC4)ccc3F)cc3cc[nH]c(=O)c23)CC1} \\
+\texttt{P07\_02} & PARP1 / PARP2 & \texttt{O=C(c1cc2c(=O)[nH]ncc2cc1-c1ccc(OC2CC2)cc1)N1CCN(C2CC2)CC1} \\
+\texttt{P07\_03} & PARP1 / PARP2 & \texttt{CN1CCN(C(=O)c2cc(-c3ccc(OC(F)F)cc3)cc3cc[nH]c(=O)c23)CC1} \\
+\texttt{P07\_04} & PARP1 / PARP2 & \texttt{CCN1CCN(C(=O)c2cc(-c3ccc(C\#N)cc3)cc3cc[nH]c(=O)c23)CC1} \\
+\texttt{P07\_05} & PARP1 / PARP2 & \texttt{CCN1CCN(C(=O)c2cc3c(=O)[nH]ncc3cc2-c2ccc(OC(F)F)cc2)CC1} \\
+\texttt{P07\_06} & PARP1 / PARP2 & \texttt{O=c1[nH]ncc2cc(-c3ccc(OC(F)F)cc3)c(CN3CCOCC3)cc12} \\
+\texttt{P08\_01} & BRAF V600E & \texttt{COc1cc(F)cc(-c2cc3nc(OCCN4CCCC4)ccc3[nH]2)c1} \\
+\texttt{P08\_02} & BRAF V600E & \texttt{c1cc2c(cc1-c1cc3nc(OCCN4CCOCC4)ccc3[nH]1)CCCO2} \\
+\texttt{P08\_03} & BRAF V600E & \texttt{N\#Cc1cc(-c2cc3nc(OCCN4CCC(F)(F)CC4)ccc3[nH]2)ccc1F} \\
+\texttt{P08\_04} & BRAF V600E & \texttt{CC1(C)CN(CCOc2ccc3[nH]c(-c4ccc5c(c4)OCC5)cc3n2)C1} \\
+\texttt{P08\_05} & BRAF V600E & \texttt{Fc1cc(F)cc(-c2c[nH]c3ncc(OCCN4CCOCC4)cc23)c1} \\
+\texttt{P08\_06} & BRAF V600E & \texttt{CC1(C)CN(CCOc2ccc3[nH]c(-c4ccc(C(F)F)c(F)c4)cc3n2)C1} \\
+\texttt{P09\_01} & ALK G1202R & \texttt{Cc1c(-c2ccc3c(c2)OC(C)(C)C3)cc(OCCN2CCCCC2)nc1N} \\
+\texttt{P09\_02} & ALK G1202R & \texttt{Cc1c(-c2ccc(C3CCC3)nc2)cc(OCCN2CCC(F)(F)CC2)nc1N} \\
+\texttt{P09\_03} & ALK G1202R & \texttt{Nc1nc(OCCN2CCCCC2)ccc1-c1ccc(C2CCC2)cc1} \\
+\texttt{P09\_04} & ALK G1202R & \texttt{CC1(C)CN(CCOc2ccc(-c3ccc(C(F)(F)F)cc3)c(N)n2)C1} \\
+\texttt{P09\_05} & ALK G1202R & \texttt{Cc1c(-c2ccc3c(c2)CCCO3)cc(OCCN2CCC(F)(F)CC2)nc1N} \\
+\texttt{P09\_06} & ALK G1202R & \texttt{Cc1c(-c2ccc3c(c2)CCO3)cc(N2CCC3(CC2)COC3)nc1N} \\
+\texttt{P10\_01} & BCR-ABL T315I & \texttt{OCC1CCN(c2cc(OC(F)F)c(F)cc2-c2ccc3c(c2)CCC3)CC1} \\
+\texttt{P10\_02} & BCR-ABL T315I & \texttt{Cc1ccc(-c2cc(F)c(OC(F)F)cc2C(=O)N2CCN(C)CC2)cn1} \\
+\texttt{P10\_03} & BCR-ABL T315I & \texttt{Cc1nc(-c2ccc(C3(O)CC3)cc2)ccc1C(=O)N1CCC(CO)CC1} \\
+\texttt{P10\_04} & BCR-ABL T315I & \texttt{Cc1nc(-c2ccc3c(c2)OCCC3)ccc1N1CCN(C2CC2)CC1} \\
+\texttt{P10\_05} & BCR-ABL T315I & \texttt{COc1cc(-c2cc(F)c(OC(F)F)cc2OCCN2CCCCC2)ccc1F} \\
+\texttt{P10\_06} & BCR-ABL T315I & \texttt{OC1CCN(c2cc(OC(F)F)c(F)cc2-c2ccc(C3COC3)cc2)CC1} \\
+\texttt{P11\_01} & BTK C481S / L528W & \texttt{COC1CCN(Cc2c(N)ncc3c(-c4cc(F)cc(F)c4)cnn23)CC1} \\
+\texttt{P11\_02} & BTK C481S / L528W & \texttt{CN1CCN(c2c(N)ncc3c(-c4ccc5ccccc5c4)cnn23)CC1} \\
+\texttt{P11\_03} & BTK C481S / L528W & \texttt{N\#Cc1ccc(-c2cc(C(=O)N3CCCCC3)c3[nH]c(N)nc3c2)cc1} \\
+\texttt{P11\_04} & BTK C481S / L528W & \texttt{Nc1ncc2c(-c3ccc4ccccc4c3)cnn2c1N1CCCCC1} \\
+\texttt{P11\_05} & BTK C481S / L528W & \texttt{CCN1CCN(C(=O)c2c(N)ncc3c(-c4cc5ccccc5o4)cnn23)CC1} \\
+\texttt{P11\_06} & BTK C481S / L528W & \texttt{N\#Cc1ccc(-c2cc(C(=O)N3CCC(F)(F)CC3)c3[nH]c(N)nc3c2)cc1F} \\
+\texttt{P12\_01} & WRN helicase & \texttt{CCN1CCN(c2cc(-c3ccc4ccccc4c3)cc(=O)n2C)CC1} \\
+\texttt{P12\_02} & WRN helicase & \texttt{Cn1c(OCCN2CCOCC2)cc(-c2cc3ccccc3o2)cc1=O} \\
+\texttt{P12\_03} & WRN helicase & \texttt{COc1cnc2cc(-c3ccc4c(c3)CCO4)cc(N3CCN(C)CC3)c2n1} \\
+\texttt{P12\_04} & WRN helicase & \texttt{COc1cnc2cc(-c3ccc(C4CC4)cc3)cc(N3CCC(OC)CC3)c2n1} \\
+\texttt{P12\_05} & WRN helicase & \texttt{Cn1c(C(=O)N2CCC(CO)CC2)cc(-c2ccc(C(F)F)cc2)cc1=O} \\
+\texttt{P12\_06} & WRN helicase & \texttt{CCN1CCN(C(=O)c2cc(-c3ccc4ncccc4c3)cc(=O)n2C)CC1} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{thebibliography}{99}
+
+\bibitem{hallin2022}
+J. Hallin, V. Bowcut, A. Calinisan, D. M. Briere, L. Hargis, L. D. Engstrom, \emph{et al.}, ``Anti-tumor efficacy of a potent and selective non-covalent $\mathrm{KRAS}^{\mathrm{G12D}}$ inhibitor,'' \emph{Nature Medicine} \textbf{28}, 2171-2182 (2022).
+
+\bibitem{boeckler2008}
+F. M. Boeckler, A. C. Joerger, G. Jaggi, T. J. Rutherford, D. B. Veprintsev, and A. R. Fersht, ``Targeted rescue of a destabilized mutant of p53 by an \emph{in silico} screened drug,'' \emph{Proceedings of the National Academy of Sciences} \textbf{105}, 10360-10365 (2008).
+
+\bibitem{niederst2015}
+M. J. Niederst, H. Hu, H. E. Mulvey, E. L. Lockerman, A. R. Garcia, Z. Piotrowska, \emph{et al.}, ``The allelic context of the C797S mutation acquired upon treatment with third-generation EGFR inhibitors impacts sensitivity to subsequent treatment strategies,'' \emph{Clinical Cancer Research} \textbf{21}, 3924-3933 (2015).
+
+\bibitem{solomon2018}
+B. J. Solomon, B. Besse, T. M. Bauer, E. Felip, R. A. Soo, D. R. Camidge, \emph{et al.}, ``Lorlatinib in patients with ALK-positive non-small-cell lung cancer: results from a global phase 2 study,'' \emph{The Lancet Oncology} \textbf{19}, 1654-1667 (2018).
+
+\bibitem{wylie2017}
+A. A. Wylie, J. Schoepfer, W. Jahnke, S. W. Cowan-Jacob, A. Loo, P. Furet, \emph{et al.}, ``Allosteric inhibition of Bcr-Abl1 by specifically targeting the myristoyl pocket,'' \emph{Nature} \textbf{543}, 733-737 (2017).
+
+\bibitem{wang2022}
+E. Wang, X. Mi, M. C. Thompson, S. Montoya, R. Q. Notti, J. Afaghani, \emph{et al.}, ``Mechanisms of resistance to noncovalent Bruton's tyrosine kinase inhibitors,'' \emph{New England Journal of Medicine} \textbf{386}, 735-743 (2022).
+
+\bibitem{gomez2023}
+E. B. Gomez, K. Ebata, H. S. Randeria, M. S. Rosendahl, E. P. Cueva, S. Q. Morales, \emph{et al.}, ``Preclinical characterization of pirtobrutinib, a highly selective, noncovalent (reversible) BTK inhibitor,'' \emph{Blood} \textbf{142}, 62-72 (2023).
+
+\bibitem{deng2015}
+G. Deng, J. Shen, M. Yin, J. McManus, M. Mathieu, P. Gee, \emph{et al.}, ``Selective inhibition of mutant isocitrate dehydrogenase 1 (IDH1) via disruption of a metal binding network by an allosteric small molecule,'' \emph{Journal of Biological Chemistry} \textbf{290}, 762-774 (2015).
+
+\bibitem{varkaris2024}
+A. Varkaris, E. Pazolli, H. Gunaydin, Q. Wang, L. Pierce, A. Boezio, \emph{et al.}, ``Clinical proof-of-concept of RLY-2608, a mutant-selective allosteric PI3K-alpha inhibitor that decouples antitumor activity from hyperinsulinemia,'' \emph{Cancer Discovery} \textbf{14}, 240-257 (2024).
+
+\bibitem{johannes2021}
+J. W. Johannes, G. Balazs, D. Barratt, M. Bista, M. D. Chuba, S. Cosulich, \emph{et al.}, ``Discovery of AZD5305: a PARP1-DNA trapper with high selectivity for PARP1 over PARP2 and other PARPs,'' \emph{Journal of Medicinal Chemistry} \textbf{64}, 14498-14512 (2021).
+
+\bibitem{lieb2019}
+S. Lieb, S. Blaha-Ostermann, E. Kamper, J. Rippka, C. Schwarz, K. Ehrenhofer-Wolfer, \emph{et al.}, ``Werner syndrome helicase is a selective vulnerability of microsatellite instability-high tumor cells,'' \emph{eLife} \textbf{8}, e43333 (2019).
+
+\bibitem{ferretti2024}
+S. Ferretti, J. Hamon, R. de Kanter, C. Scheufler, R. Andraos-Rey, S. Barbe, \emph{et al.}, ``Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers,'' \emph{Nature} \textbf{629}, 443-449 (2024).
+
+\bibitem{bray2024}
+F. Bray, M. Laversanne, H. Sung, J. Ferlay, R. L. Siegel, I. Soerjomataram, and A. Jemal, ``Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries,'' \emph{CA: A Cancer Journal for Clinicians} \textbf{74}, 229-263 (2024).
+
+\bibitem{wang2017herg}
+W. Wang and R. MacKinnon, ``Cryo-EM structure of the open human ether-a-go-go-related $\mathrm{K}^{+}$ channel hERG,'' \emph{Cell} \textbf{169}, 422-430 (2017).
+
+\bibitem{sevrioukova2017}
+I. F. Sevrioukova and T. L. Poulos, ``Structural basis for regiospecific midazolam oxidation by human cytochrome P450 3A4,'' \emph{Proceedings of the National Academy of Sciences} \textbf{114}, 486-491 (2017).
+
+\bibitem{eastman2024}
+P. Eastman, R. Galvelis, R. P. Pelvel, S. M. A. Islam, Y. Wang, \emph{et al.}, ``OpenMM 8: molecular dynamics simulation with machine learning potentials,'' \emph{Journal of Physical Chemistry B} \textbf{128}, 109-116 (2024).
+
+\bibitem{maier2015}
+J. A. Maier, C. Martinez, K. Kasavajhala, L. Wickstrom, K. E. Hauser, and C. Simmerling, ``ff14SB: improving the accuracy of protein side chain and backbone parameters from ff99SB,'' \emph{Journal of Chemical Theory and Computation} \textbf{11}, 3696-3713 (2015).
+
+\bibitem{wang2004gaff}
+J. Wang, R. M. Wolf, J. W. Caldwell, P. A. Kollman, and D. A. Case, ``General Amber Force Field (GAFF) parameterization and testing,'' \emph{Journal of Computational Chemistry} \textbf{25}, 1157-1174 (2004).
+
+\bibitem{ertl2009}
+P. Ertl and A. Schuffenhauer, ``Estimation of synthetic accessibility score of drug-like molecules based on molecular complexity and fragment contributions,'' \emph{Journal of Cheminformatics} \textbf{1}, 8 (2009).
+
+\bibitem{baell2010}
+J. B. Baell and G. A. Holloway, ``New substructure filters for removal of pan assay interference compounds (PAINS) from screening libraries and for their exclusion in bioassays,'' \emph{Journal of Medicinal Chemistry} \textbf{53}, 2719-2740 (2010).
+
+\bibitem{delaney2004}
+J. S. Delaney, ``ESOL: estimating aqueous solubility directly from molecular structure,'' \emph{Journal of Chemical Information and Computer Sciences} \textbf{44}, 1000-1005 (2004).
+
+\bibitem{jumper2021}
+J. Jumper, R. Evans, A. Pritzel, T. Green, M. Figurnov, O. Ronneberger, \emph{et al.}, ``Highly accurate protein structure prediction with AlphaFold,'' \emph{Nature} \textbf{596}, 583-589 (2021).
+
+\bibitem{halgren1999}
+T. A. Halgren, ``MMFF VI. MMFF94s option for energy minimization studies,'' \emph{Journal of Computational Chemistry} \textbf{20}, 720-729 (1999).
+
+\bibitem{shrake1973}
+A. Shrake and J. A. Rupley, ``Environment and exposure to solvent of protein atoms: lysozyme and insulin,'' \emph{Journal of Molecular Biology} \textbf{79}, 351-371 (1973).
+
+\bibitem{obc2004}
+A. Onufriev, D. Bashford, and D. A. Case, ``Exploring protein native states and large-scale conformational changes with a modified generalized Born model,'' \emph{Proteins: Structure, Function, and Bioinformatics} \textbf{55}, 383-394 (2004).
+
+\bibitem{kim2023pubchem}
+S. Kim, J. Chen, T. Cheng, A. Gindulyte, J. He, S. He, \emph{et al.}, ``PubChem 2023 update,'' \emph{Nucleic Acids Research} \textbf{51}, D1373-D1380 (2023).
+
+\bibitem{zdrazil2024chembl}
+B. Zdrazil, E. Felix, F. Hunter, E. J. Manners, J. Blackshaw, S. Corbett, \emph{et al.}, ``The ChEMBL Database in 2023: a drug discovery platform spanning multiple bioactivity data types and time periods,'' \emph{Nucleic Acids Research} \textbf{52}, D1180-D1192 (2024).
+
+\end{thebibliography}
+\end{document}

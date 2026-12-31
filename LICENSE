@@ -1,0 +1,181 @@
+Anton Shuravin Humanitarian Anticancer Molecules, Non-Commercial Research,
+Defensive Prior-Art, and No-AI-Training License
+Identifier: LicenseRef-AS-HAM-1.0
+Version: 1.0 (2026)
+
+Copyright (c) 2026 Anton Shuravin. All Rights Reserved.
+
+================================================================================
+1. ORIGINAL AUTHORSHIP, UPSTREAM ATTRIBUTIONS, AND NO PERMISSIVE DOWNGRADE
+================================================================================
+
+All original molecular lead graphs (72 primary small-molecule structures across
+panels P01 through P12), 372 modeled explicit-hydrogen 0.001 A receptor-ligand
+complexes, 300 comparison ligand poses, 444 explicit-water molecular dynamics
+trajectories, two-step virtual coupling trees, offline 3D WebGL inspection
+station, methods register, scientific preprint and figures, OpenMM validation
+notebook, standalone verification scripts, and associated documentation
+(collectively, the "Work") are the original intellectual property of
+Anton Shuravin (the "Author").
+
+UPSTREAM PUBLIC DATA ATTRIBUTIONS:
+  - Underlying experimental macromolecular entries from wwPDB and Chemical
+    Component Dictionary records retain their upstream CC0 1.0 dedication
+    (see inputs/crystals/index.json and https://www.wwpdb.org/about/usage-policies).
+  - The predicted TEC kinase domain control is adapted from AlphaFold DB entry
+    AF-P42680-F1 (model 6, starting at residue 355) under CC-BY-4.0, crediting
+    AlphaFold DB, DeepMind, and EMBL-EBI (https://alphafold.ebi.ac.uk/entry/P42680;
+    Jumper et al., Nature 596, 583-589, 2021; Varadi et al., NAR 50, D439-D444,
+    2022). Explicit hydrogens, local refinement, and ligand poses are original
+    additions governed by LicenseRef-AS-HAM-1.0.
+  - Experimental binding affinity series retain their source attributions in
+    inputs/measurements.
+
+NO PERMISSIVE RELICENSING: This public distribution is governed exclusively by
+LicenseRef-AS-HAM-1.0 from its initial commit onward. No party may strip embedded
+cryptographic provenance watermarks or re-distribute the Work under MIT,
+Apache-2.0, BSD, GPL, CC-BY, CC0, or permissive commercial terms.
+
+================================================================================
+2. HUMANITARIAN AND NON-PROFIT ACADEMIC ONCOLOGY RESEARCH GRANT
+================================================================================
+
+Subject to strict compliance with Sections 3 through 9 below, the Author grants
+individuals, public hospitals, non-profit cancer research institutes, and bona
+fide non-profit academic or educational institutions a royalty-free, revocable,
+non-exclusive, non-transferable, non-sublicensable license to view, download,
+verify, chemically synthesize at non-commercial research scale, and evaluate in
+biochemical, cellular, or preclinical academic assays the 72 lead molecules and
+accompanying software SOLELY for:
+
+  (a) Non-commercial humanitarian oncology and medicinal-chemistry research;
+  (b) Independent biophysical, synthetic, and structural peer verification; and
+  (c) Non-commercial scholarly publication and academic reproduction,
+
+provided that all copyright notices, this LICENSE file, NOTICE, tdmrep.json,
+.well-known/tdmrep.json, PROVENANCE_MERKLE_LEDGER.json, and all embedded PDB
+REMARK 999, SDF provenance data fields, and HTML JSON-LD provenance seals are
+retained intact, and Anton Shuravin is expressly credited as the original author.
+
+Evaluation, benchmarking, red-teaming, or testing of any AI/ML model, coding
+agent, generative chemistry network, or commercial software tool against the
+Work does NOT constitute permitted academic study or verification under this
+Section.
+
+================================================================================
+3. DEFENSIVE PRIOR-ART DISCLOSURE AND ANTI-PATENT-MONOPOLY COVENANT
+================================================================================
+
+To protect patients and public cancer research against corporate patent
+monopolization, all 72 neutral and protonated chemical structures, connectivity
+graphs, stereochemical models, 372 receptor-ligand 3D coordinate sets, and
+two-step synthetic routes in this repository are formally published as
+timestamped, cryptographically hashed defensive prior art under 35 U.S.C. 102,
+European Patent Convention Article 54, Patent Cooperation Treaty rules, and
+equivalent international novelty statutes.
+
+YOU MAY NOT file, prosecute, assert, or enforce any third-party patent claim or
+exclusive proprietary monopoly over any of the 72 disclosed molecular graphs,
+their pharmaceutically acceptable salts, or their disclosed receptor complexes
+to block humanitarian or academic research. Any filing of such a third-party
+patent claim immediately and retroactively terminates all rights under this
+License. All underlying patent, database (Directive 96/9/EC), and intellectual
+property rights of Anton Shuravin remain strictly reserved.
+
+================================================================================
+4. ABSOLUTE PROHIBITION ON UNAUTHORIZED COMMERCIAL AND FOR-PROFIT USE
+================================================================================
+
+Without a separate, prior written humanitarian-access or commercial license
+agreement physically or cryptographically signed directly by Anton Shuravin, YOU
+MAY NOT use, copy, modify, execute, manufacture for sale, integrate, or deploy
+any part of the Work for any Commercial Purpose, including:
+
+  (a) Use by or on behalf of any for-profit pharmaceutical corporation,
+      biotechnology company, commercial CRO, software/cloud vendor, financial
+      entity, or commercial research laboratory;
+  (b) Internal corporate drug-discovery R&D, proprietary lead optimization,
+      commercial molecular-modeling SaaS/APIs, or paid consulting; or
+  (c) Incorporation into any commercial chemical library, proprietary screening
+      deck, or dual-licensed software product.
+
+================================================================================
+5. ABSOLUTE PROHIBITION ON AI/ML TRAINING, CHEMICAL FOUNDATION-MODEL INGESTION,
+   DISTILLATION, RAG INDEXING, AND SYNTHETIC LAUNDERING
+================================================================================
+
+Without a separate, prior written agreement signed directly by Anton Shuravin,
+YOU MAY NOT access via automated crawlers, scrape, parse, index, cache, or
+process any molecular file (.sdf, .pdb, .csv, .json), trajectory, paper, or
+source file in this Work for any Artificial Intelligence or Machine Learning
+("AI/ML") purpose, including without limitation:
+
+  (a) Pretraining, continued pretraining, supervised fine-tuning (SFT),
+      reinforcement learning (RLHF / RLVR), adapter/LoRA training, or weight
+      updates of any large language model (LLM), coding agent, generative
+      chemistry model, diffusion/flow docking model, co-folding network, or
+      neural force field / ADMET predictor;
+  (b) Synthetic data generation, SMILES/conformer augmentation, trajectory
+      distillation, or model-assisted structural paraphrasing ("synthetic
+      laundering") derived in whole or in part from the Work;
+  (c) Inclusion in any training dataset, evaluation benchmark, leaderboard,
+      retrieval-augmented generation (RAG) vector store, embedding index, or
+      agentic context repository; and
+  (d) Automated ingestion, training, evaluation, or deployment by any AI vendor,
+      model laboratory, or bio-AI operator (including, by way of non-exhaustive
+      illustration, Anthropic/Claude, OpenAI/GPT, Google/Gemini, Meta/Llama,
+      xAI/Grok, Microsoft/Copilot, Amazon, Mistral, DeepSeek, commercial
+      pharma-AI platforms, and any affiliate, contractor, or data broker acting
+      on their behalf).
+
+This prohibition applies across commercial, non-profit, academic, and
+open-weight AI/ML model-training pipelines.
+
+EXPLICIT TEXT AND DATA MINING (TDM) OPT-OUT:
+Pursuant to Article 4(3) of Directive (EU) 2019/790 (DSM Directive) and all
+applicable international copyright and sui generis database statutes,
+Anton Shuravin expressly reserves all text, chemical-structure, coordinate, and
+data mining rights. Machine-readable TDM reservation manifests are provided in
+tdmrep.json and .well-known/tdmrep.json.
+
+================================================================================
+6. ANTI-TAMPERING PROTECTION OF CRYPTOGRAPHIC PROVENANCE WATERMARKS
+================================================================================
+
+Every molecular coordinate file (.pdb, .sdf), interactive HTML inspection file,
+and ledger in this distribution carries deterministic cryptographic provenance
+watermarks (AS-SEAL-SHA256 / AS_PROVENANCE_SEAL_SHA256 / AS-PROVENANCE-JSONLD)
+under 17 U.S.C. 1202 (Copyright Management Information) and WIPO Copyright
+Treaty Article 12. Removing, altering, or stripping any provenance tag, REMARK
+999 header, SDF property seal, JSON-LD seal, or Merkle manifest is strictly
+prohibited.
+
+================================================================================
+7. AUTOMATIC TERMINATION AND REMEDIES
+================================================================================
+
+Any breach of Sections 2, 3, 4, 5, or 6 immediately and automatically
+terminates all rights granted under this License without notice, entitling
+Anton Shuravin to injunctive relief, disgorgement of profits, destruction of
+unauthorized datasets or trained model weights, and statutory damages.
+
+================================================================================
+8. PRECLINICAL RESEARCH DISCLAIMER AND NO WARRANTY
+================================================================================
+
+ALL 72 MOLECULAR STRUCTURES AND 372 COMPLEXES ARE COMPUTATIONAL IN SILICO
+RESEARCH CANDIDATES. THEY ARE NOT APPROVED MEDICINES OR CLINICAL TREATMENTS,
+AND HAVE NOT UNDERGONE WET-LAB SYNTHESIS, TOXICOLOGY, OR HUMAN CLINICAL TRIALS.
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, SAFETY, EFFICACY,
+OR NON-INFRINGEMENT. IN NO EVENT SHALL Anton Shuravin BE LIABLE FOR ANY CLAIM,
+DAMAGES, OR OTHER LIABILITY ARISING FROM THE WORK OR ITS USE.
+
+================================================================================
+9. SEVERABILITY AND HUMANITARIAN / LICENSING CONTACT
+================================================================================
+
+If any clause is held unenforceable in any jurisdiction, the remaining clauses
+remain in full force and the clause shall be enforced to the maximum permitted
+extent. For humanitarian translational partnerships or separate signed written
+licenses, contact Anton Shuravin directly.

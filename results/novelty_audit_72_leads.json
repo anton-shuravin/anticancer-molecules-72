@@ -1,0 +1,3640 @@
+{
+ "chembl_bioactive_tanimoto_ge_75_matches": 0,
+ "elapsed_sec": 1131.06,
+ "leads": [
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P01_1204",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P01_01",
+   "neutral_smiles": "NC(=O)c1c(-c2cc(F)cc3cccc(F)c23)ccc2c(N3CCN(C4COC4)CC3)nc(N)nc12",
+   "panel": "P01",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [],
+   "pubchem_sim90_count": 0,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "NC(=O)c1c(Br)ccc2c(Cl)nc(N)nc12",
+    "OB(O)c1cc(F)cc2cccc(F)c12",
+    "C1CN(C2COC2)CCN1"
+   ],
+   "target": "KRAS G12D"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P01_0080",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P01_02",
+   "neutral_smiles": "CN1CCN(c2nc(N)nc3c(F)c(-c4cccc5ccc(F)c(O)c45)ncc23)CC1",
+   "panel": "P01",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    156124690,
+    156124703,
+    156124685,
+    156124694,
+    156124710
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [
+    154644312,
+    154984375,
+    167241290,
+    178904601
+   ],
+   "pubchem_sim95_count": 4,
+   "reagents": [
+    "Nc1nc(Cl)c2cnc(Br)c(F)c2n1",
+    "OB(O)c1cccc2ccc(F)c(O)c12",
+    "CN1CCNCC1"
+   ],
+   "target": "KRAS G12D"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P01_0581",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P01_03",
+   "neutral_smiles": "CN1CCN(c2nc(N)nc3c(F)c(-c4cccc5ccc(F)c(C(N)=O)c45)ccc23)CC1",
+   "panel": "P01",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    44818678,
+    44818857,
+    57391819,
+    57400473,
+    68943176
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Nc1nc(Cl)c2ccc(Br)c(F)c2n1",
+    "NC(=O)c1c(F)ccc2cccc(B(O)O)c12",
+    "CN1CCNCC1"
+   ],
+   "target": "KRAS G12D"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P01_1205",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P01_04",
+   "neutral_smiles": "CC(C)N1CCN(c2nc(N)nc3c(C(N)=O)c(-c4cc(F)cc5cccc(F)c45)ccc23)CC1",
+   "panel": "P01",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    25181935,
+    56639606,
+    56639902,
+    56639905,
+    56639981
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "NC(=O)c1c(Br)ccc2c(Cl)nc(N)nc12",
+    "OB(O)c1cc(F)cc2cccc(F)c12",
+    "CC(C)N1CCNCC1"
+   ],
+   "target": "KRAS G12D"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P01_0218",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P01_05",
+   "neutral_smiles": "CN1CCN(c2nc(N)nc3c(CO)c(-c4cc(F)cc5ccc(F)c(F)c45)ncc23)CC1",
+   "panel": "P01",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    144514866,
+    172607307
+   ],
+   "pubchem_sim90_count": 2,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Nc1nc(Cl)c2cnc(Br)c(CO)c2n1",
+    "OB(O)c1cc(F)cc2ccc(F)c(F)c12",
+    "CN1CCNCC1"
+   ],
+   "target": "KRAS G12D"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P01_0367",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P01_06",
+   "neutral_smiles": "CN1CCN(c2nc(N)nc3c(C(N)=O)c(-c4cc(F)cc5scc(F)c45)ncc23)CC1",
+   "panel": "P01",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [],
+   "pubchem_sim90_count": 0,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "NC(=O)c1c(Br)ncc2c(Cl)nc(N)nc12",
+    "OB(O)c1cc(F)cc2scc(F)c12",
+    "CN1CCNCC1"
+   ],
+   "target": "KRAS G12D"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P02_0381",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P02_01",
+   "neutral_smiles": "CN1CCN(C(=O)c2ccc3c(c2)c2ccc(-c4ccncc4)cc2n3CCF)CC1",
+   "panel": "P02",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    10958843,
+    16025869,
+    49784165,
+    56650679,
+    56651358
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [
+    56651694,
+    162755060,
+    19572557
+   ],
+   "pubchem_sim95_count": 3,
+   "reagents": [
+    "O=C(O)c1ccc2c(c1)c1ccc(Br)cc1n2CCF",
+    "OB(O)c1ccncc1",
+    "CN1CCNCC1"
+   ],
+   "target": "TP53 Y220C"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P02_0476",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P02_02",
+   "neutral_smiles": "CCn1c2ccc(CN3CCC(O)CC3)cc2c2ccc(-c3cc(C)co3)cc21",
+   "panel": "P02",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    514263,
+    21105246,
+    46232748,
+    46232750,
+    46232785
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "CCn1c2ccc(C=O)cc2c2ccc(Br)cc21",
+    "Cc1coc(B(O)O)c1",
+    "OC1CCNCC1"
+   ],
+   "target": "TP53 Y220C"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P02_0411",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P02_03",
+   "neutral_smiles": "FC(F)(F)Cn1c2ccc(CN3CCC3)cc2c2ccc(-c3ccncc3)cc21",
+   "panel": "P02",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    97109,
+    10426286,
+    44126327,
+    54582940,
+    54585847
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "O=Cc1ccc2c(c1)c1ccc(Br)cc1n2CC(F)(F)F",
+    "OB(O)c1ccncc1",
+    "C1CNC1"
+   ],
+   "target": "TP53 Y220C"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P02_0632",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P02_04",
+   "neutral_smiles": "Cc1coc(-c2ccc3c4cc(C(=O)N5CC(C)(O)C5)ccc4n(CCF)c3c2)c1",
+   "panel": "P02",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    138376570,
+    138753187,
+    164781387,
+    164781420,
+    174414332
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "O=C(O)c1ccc2c(c1)c1ccc(Br)cc1n2CCF",
+    "Cc1coc(B(O)O)c1",
+    "CC1(O)CNC1"
+   ],
+   "target": "TP53 Y220C"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P02_0010",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P02_05",
+   "neutral_smiles": "CC(F)(F)n1c2ccc(CN3CCC(O)CC3)cc2c2ccc(-c3cc(F)ccn3)cc21",
+   "panel": "P02",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    19753562,
+    25233849,
+    158549542,
+    49779840,
+    59454962
+   ],
+   "pubchem_sim90_count": 9,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "CC(F)(F)n1c2ccc(C=O)cc2c2ccc(Br)cc21",
+    "OB(O)c1cc(F)ccn1",
+    "OC1CCNCC1"
+   ],
+   "target": "TP53 Y220C"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P02_0145",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P02_06",
+   "neutral_smiles": "Cc1csc(-c2ccc3c4cc(C(=O)N5CCOC5)ccc4n(CCF)c3c2)c1",
+   "panel": "P02",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    118109521,
+    118109623,
+    118123313,
+    152561848,
+    163873935
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "O=C(O)c1ccc2c(c1)c1ccc(Br)cc1n2CCF",
+    "Cc1csc(B(O)O)c1",
+    "C1COCN1"
+   ],
+   "target": "TP53 Y220C"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P03_0582",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P03_01",
+   "neutral_smiles": "CN1CCN(c2nc(N)nc3c(C(N)=O)c(-c4cc(F)c(F)c5cc(F)cc(F)c45)ncc23)CC1",
+   "panel": "P03",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    22334039,
+    122174440,
+    122174442,
+    122174447,
+    122174458
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "NC(=O)c1c(Br)ncc2c(Cl)nc(N)nc12",
+    "OB(O)c1cc(F)c(F)c2cc(F)cc(F)c12",
+    "CN1CCNCC1"
+   ],
+   "target": "KRAS G12V / G12R"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P03_0577",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P03_02",
+   "neutral_smiles": "CN1CCN(c2nc(N)nc3c(CO)c(-c4cc(F)c(F)c5cc(F)cc(F)c45)ncc23)CC1",
+   "panel": "P03",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    172607307
+   ],
+   "pubchem_sim90_count": 1,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Nc1nc(Cl)c2cnc(Br)c(CO)c2n1",
+    "OB(O)c1cc(F)c(F)c2cc(F)cc(F)c12",
+    "CN1CCNCC1"
+   ],
+   "target": "KRAS G12V / G12R"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P03_0509",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P03_03",
+   "neutral_smiles": "CN1CCN(C(=O)c2cc(-c3ccc(C(F)(F)F)cc3)c3ccccc3n2)CC1",
+   "panel": "P03",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    15870543,
+    19601663,
+    19601673,
+    44237006,
+    5280263
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [
+    9947131,
+    2560415,
+    45220254,
+    1371394,
+    55586172
+   ],
+   "pubchem_sim95_count": 10,
+   "reagents": [
+    "O=C(O)c1cc(Br)c2ccccc2n1",
+    "OB(O)c1ccc(C(F)(F)F)cc1",
+    "CN1CCNCC1"
+   ],
+   "target": "KRAS G12V / G12R"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P03_0598",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P03_04",
+   "neutral_smiles": "Nc1nc(N2CCOCC2)c2cnc(-c3cc(F)c(F)c4cncc(F)c34)c(O)c2n1",
+   "panel": "P03",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    167120092,
+    176968207
+   ],
+   "pubchem_sim90_count": 2,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Nc1nc(Cl)c2cnc(Br)c(O)c2n1",
+    "OB(O)c1cc(F)c(F)c2cncc(F)c12",
+    "C1COCCN1"
+   ],
+   "target": "KRAS G12V / G12R"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P03_0584",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P03_05",
+   "neutral_smiles": "CN1CCN(c2nc(OCCO)nc3c(F)c(-c4cc(F)c(F)c5cc(F)cc(O)c45)ncc23)CC1",
+   "panel": "P03",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    156124811,
+    156125012,
+    166633885,
+    171767137,
+    154984375
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "OCCOc1nc(Cl)c2cnc(Br)c(F)c2n1",
+    "OB(O)c1cc(F)c(F)c2cc(F)cc(O)c12",
+    "CN1CCNCC1"
+   ],
+   "target": "KRAS G12V / G12R"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P03_0556",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P03_06",
+   "neutral_smiles": "NC(=O)c1cc(F)cc2c(F)c(F)cc(-c3ncc4c(N5CC(O)C5)nc(N)nc4c3F)c12",
+   "panel": "P03",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [],
+   "pubchem_sim90_count": 0,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Nc1nc(Cl)c2cnc(Br)c(F)c2n1",
+    "NC(=O)c1cc(F)cc2c(F)c(F)cc(B(O)O)c12",
+    "OC1CNC1"
+   ],
+   "target": "KRAS G12V / G12R"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P04_0359",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P04_01",
+   "neutral_smiles": "COC1CCN(Cc2cccc3c(-c4ccc(OC(F)F)cc4)ncnc23)CC1",
+   "panel": "P04",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    10088208,
+    4123868,
+    10295220,
+    140261290,
+    144286010
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "O=Cc1cccc2c(Br)ncnc12",
+    "OB(O)c1ccc(OC(F)F)cc1",
+    "COC1CCNCC1"
+   ],
+   "target": "EGFR C797S"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P04_0363",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P04_02",
+   "neutral_smiles": "CN1CCN(C(=O)c2cccc3c(-c4ccc(OC(F)F)cc4)ncnc23)CC1",
+   "panel": "P04",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    137333967,
+    139466415,
+    139466427,
+    46869310,
+    46869642
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "O=C(O)c1cccc2c(Br)ncnc12",
+    "OB(O)c1ccc(OC(F)F)cc1",
+    "CN1CCNCC1"
+   ],
+   "target": "EGFR C797S"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P04_0306",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P04_03",
+   "neutral_smiles": "c1ccc2oc(-c3ncnc4c(OCCN5CCCCC5)cccc34)cc2c1",
+   "panel": "P04",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    132269652,
+    159779170
+   ],
+   "pubchem_sim90_count": 2,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Fc1cccc2c(Br)ncnc12",
+    "OB(O)c1cc2ccccc2o1",
+    "OCCN1CCCCC1"
+   ],
+   "target": "EGFR C797S"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P04_0806",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P04_04",
+   "neutral_smiles": "COc1ccc(-c2cnc3c(N4CC(C)(O)C4)ccc(F)c3n2)cc1F",
+   "panel": "P04",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    135058473,
+    157010829
+   ],
+   "pubchem_sim90_count": 2,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Fc1ccc(Cl)c2ncc(Br)nc12",
+    "COc1ccc(B(O)O)cc1F",
+    "CC1(O)CNC1"
+   ],
+   "target": "EGFR C797S"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P04_0168",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P04_05",
+   "neutral_smiles": "CCN1CCN(c2cccc3c(-c4ccc(F)c(OC)c4)ncnc23)CC1",
+   "panel": "P04",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    117988849,
+    3234300,
+    178298109,
+    178303272,
+    178312385
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Brc1ncnc2c(I)cccc12",
+    "COc1cc(B(O)O)ccc1F",
+    "CCN1CCNCC1"
+   ],
+   "target": "EGFR C797S"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P04_0287",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P04_06",
+   "neutral_smiles": "Cc1ccc(-c2cnc3c(CN4CCC(F)(F)CC4)ccc(F)c3n2)cn1",
+   "panel": "P04",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    81109,
+    122478586,
+    122478594,
+    162643451,
+    15772577
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [
+    56883777,
+    135246447,
+    175973581,
+    176561675,
+    25805462
+   ],
+   "pubchem_sim95_count": 7,
+   "reagents": [
+    "O=Cc1ccc(F)c2nc(Br)cnc12",
+    "Cc1ccc(B(O)O)cn1",
+    "FC1(F)CCNCC1"
+   ],
+   "target": "EGFR C797S"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P05_0535",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P05_01",
+   "neutral_smiles": "Cc1nc2cc(C(=O)N3CCOCC3)cc(-c3ccc(C4COC4)cc3)c2n1C",
+   "panel": "P05",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    16030051,
+    16030041,
+    16030053,
+    4535706,
+    16030045
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Cc1nc2cc(C(=O)O)cc(Br)c2n1C",
+    "OB(O)c1ccc(C2COC2)cc1",
+    "C1COCCN1"
+   ],
+   "target": "IDH1 R132H"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P05_0127",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P05_02",
+   "neutral_smiles": "Cc1oc2c(-c3ccc(C#N)cc3)cccc2c1OCCN1CCCCC1",
+   "panel": "P05",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    70161532,
+    104324758,
+    104324812,
+    104324813,
+    104324846
+   ],
+   "pubchem_sim90_count": 7,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Cc1oc2c(Br)cccc2c1F",
+    "N#Cc1ccc(B(O)O)cc1",
+    "OCCN1CCCCC1"
+   ],
+   "target": "IDH1 R132H"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P05_0134",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P05_03",
+   "neutral_smiles": "COc1ccc(-c2cc(C(=O)N3CCOCC3)cc3nc(C)n(C)c23)cc1",
+   "panel": "P05",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    44561533,
+    25957,
+    24863434,
+    44561005,
+    9825614
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [
+    22181427
+   ],
+   "pubchem_sim95_count": 1,
+   "reagents": [
+    "Cc1nc2cc(C(=O)O)cc(Br)c2n1C",
+    "COc1ccc(B(O)O)cc1",
+    "C1COCCN1"
+   ],
+   "target": "IDH1 R132H"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P05_0470",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P05_04",
+   "neutral_smiles": "COc1cc(F)cc(-c2cc(C(=O)N3CCN(C)CC3)cc3nc(C)n(C)c23)c1",
+   "panel": "P05",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    11398483,
+    156811146,
+    156811248,
+    134807273,
+    169489607
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Cc1nc2cc(C(=O)O)cc(Br)c2n1C",
+    "COc1cc(F)cc(B(O)O)c1",
+    "CN1CCNCC1"
+   ],
+   "target": "IDH1 R132H"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P05_0120",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P05_05",
+   "neutral_smiles": "Cc1nc2cc(OCCN3CCCCC3)cc(-c3ccc(C#N)cc3)c2n1C",
+   "panel": "P05",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    44526184,
+    44526186,
+    145953486,
+    145959158,
+    145959628
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Cc1nc2cc(F)cc(Br)c2n1C",
+    "N#Cc1ccc(B(O)O)cc1",
+    "OCCN1CCCCC1"
+   ],
+   "target": "IDH1 R132H"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P05_0403",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P05_06",
+   "neutral_smiles": "Cc1nc2cc(OCCN3CCCCC3)cc(-c3ccc4ncccc4c3)c2n1C",
+   "panel": "P05",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    76313715,
+    76320936,
+    76320937,
+    76328150,
+    155554084
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Cc1nc2cc(F)cc(Br)c2n1C",
+    "OB(O)c1ccc2ncccc2c1",
+    "OCCN1CCCCC1"
+   ],
+   "target": "IDH1 R132H"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P06_0617",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P06_01",
+   "neutral_smiles": "CN1C(=O)Cc2c(-c3cc(F)cc(CO)c3)cc(N3CCOCC3)cc21",
+   "panel": "P06",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [],
+   "pubchem_sim90_count": 0,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "CN1C(=O)Cc2c(Br)cc(Cl)cc21",
+    "OCc1cc(F)cc(B(O)O)c1",
+    "C1COCCN1"
+   ],
+   "target": "PI3K alpha H1047R"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P06_0682",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P06_02",
+   "neutral_smiles": "O=C1Cc2cc(-c3ccc4c(c3)CCO4)c(N3CCC(O)CC3)cc2N1",
+   "panel": "P06",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    14580203,
+    23439075,
+    143291467
+   ],
+   "pubchem_sim90_count": 3,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "O=C1Cc2cc(Br)c(Cl)cc2N1",
+    "OB(O)c1ccc2c(c1)CCO2",
+    "OC1CCNCC1"
+   ],
+   "target": "PI3K alpha H1047R"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P06_0422",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P06_03",
+   "neutral_smiles": "CN1C(=O)Cc2c(-c3ccc4ncccc4c3)cc(N3CCC(F)(F)CC3)cc21",
+   "panel": "P06",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    154667318,
+    45959887,
+    57099127,
+    58836689,
+    58836790
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [
+    122533083
+   ],
+   "pubchem_sim95_count": 1,
+   "reagents": [
+    "CN1C(=O)Cc2c(Br)cc(I)cc21",
+    "OB(O)c1ccc2ncccc2c1",
+    "FC1(F)CCNCC1"
+   ],
+   "target": "PI3K alpha H1047R"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P06_0586",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P06_04",
+   "neutral_smiles": "O=C1Cc2cc(-c3ccc(C4(O)CC4)cc3)c(N3CCC(O)CC3)cc2N1",
+   "panel": "P06",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    67770290,
+    15199461,
+    21465155,
+    21465217,
+    21465233
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "O=C1Cc2cc(Br)c(Cl)cc2N1",
+    "OB(O)c1ccc(C2(O)CC2)cc1",
+    "OC1CCNCC1"
+   ],
+   "target": "PI3K alpha H1047R"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P06_0034",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P06_05",
+   "neutral_smiles": "O=C1Cc2cc(-c3cc(F)cc(F)c3)c(N3CCC(F)(F)CC3)cc2N1",
+   "panel": "P06",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    11532105,
+    11683077,
+    44272947,
+    137645471,
+    52261665
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "O=C1Cc2cc(Br)c(I)cc2N1",
+    "OB(O)c1cc(F)cc(F)c1",
+    "FC1(F)CCNCC1"
+   ],
+   "target": "PI3K alpha H1047R"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P06_0607",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P06_06",
+   "neutral_smiles": "O=C1Cc2cc(-c3cc(F)cc(CO)c3)c(N3CCN(C4CC4)CC3)cc2N1",
+   "panel": "P06",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [],
+   "pubchem_sim90_count": 0,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "O=C1Cc2cc(Br)c(Cl)cc2N1",
+    "OCc1cc(F)cc(B(O)O)c1",
+    "C1CN(C2CC2)CCN1"
+   ],
+   "target": "PI3K alpha H1047R"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P07_0475",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P07_01",
+   "neutral_smiles": "CN1CCN(C(=O)c2cc(-c3cc(C4CC4)ccc3F)cc3cc[nH]c(=O)c23)CC1",
+   "panel": "P07",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    156317927,
+    156318032,
+    156318059,
+    156318291,
+    156318300
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [
+    117999824
+   ],
+   "pubchem_sim95_count": 1,
+   "reagents": [
+    "O=C(O)c1cc(Br)cc2cc[nH]c(=O)c12",
+    "OB(O)c1cc(C2CC2)ccc1F",
+    "CN1CCNCC1"
+   ],
+   "target": "PARP1 / PARP2"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P07_0499",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P07_02",
+   "neutral_smiles": "O=C(c1cc2c(=O)[nH]ncc2cc1-c1ccc(OC2CC2)cc1)N1CCN(C2CC2)CC1",
+   "panel": "P07",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    46804450
+   ],
+   "pubchem_sim90_count": 1,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "O=C(O)c1cc2c(=O)[nH]ncc2cc1Br",
+    "OB(O)c1ccc(OC2CC2)cc1",
+    "C1CN(C2CC2)CCN1"
+   ],
+   "target": "PARP1 / PARP2"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P07_0589",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P07_03",
+   "neutral_smiles": "CN1CCN(C(=O)c2cc(-c3ccc(OC(F)F)cc3)cc3cc[nH]c(=O)c23)CC1",
+   "panel": "P07",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    119073394,
+    19096252,
+    60075066,
+    69345185,
+    138554168
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "O=C(O)c1cc(Br)cc2cc[nH]c(=O)c12",
+    "OB(O)c1ccc(OC(F)F)cc1",
+    "CN1CCNCC1"
+   ],
+   "target": "PARP1 / PARP2"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P07_0116",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P07_04",
+   "neutral_smiles": "CCN1CCN(C(=O)c2cc(-c3ccc(C#N)cc3)cc3cc[nH]c(=O)c23)CC1",
+   "panel": "P07",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    44573423,
+    44573465,
+    125521149,
+    22175258,
+    67341454
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [
+    117961983,
+    134268750
+   ],
+   "pubchem_sim95_count": 2,
+   "reagents": [
+    "O=C(O)c1cc(Br)cc2cc[nH]c(=O)c12",
+    "N#Cc1ccc(B(O)O)cc1",
+    "CCN1CCNCC1"
+   ],
+   "target": "PARP1 / PARP2"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P07_0320",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P07_05",
+   "neutral_smiles": "CCN1CCN(C(=O)c2cc3c(=O)[nH]ncc3cc2-c2ccc(OC(F)F)cc2)CC1",
+   "panel": "P07",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    70974845,
+    146330592,
+    146330684,
+    146330692,
+    164018492
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "O=C(O)c1cc2c(=O)[nH]ncc2cc1Br",
+    "OB(O)c1ccc(OC(F)F)cc1",
+    "CCN1CCNCC1"
+   ],
+   "target": "PARP1 / PARP2"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P07_0313",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P07_06",
+   "neutral_smiles": "O=c1[nH]ncc2cc(-c3ccc(OC(F)F)cc3)c(CN3CCOCC3)cc12",
+   "panel": "P07",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    14234860,
+    21293339,
+    54194688,
+    70396779,
+    21212147
+   ],
+   "pubchem_sim90_count": 8,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "O=Cc1cc2c(=O)[nH]ncc2cc1Br",
+    "OB(O)c1ccc(OC(F)F)cc1",
+    "C1COCCN1"
+   ],
+   "target": "PARP1 / PARP2"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P08_0479",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P08_01",
+   "neutral_smiles": "COc1cc(F)cc(-c2cc3nc(OCCN4CCCC4)ccc3[nH]2)c1",
+   "panel": "P08",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    172433311,
+    172436615,
+    11272171,
+    11280900,
+    69803653
+   ],
+   "pubchem_sim90_count": 6,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Fc1ccc2[nH]c(Br)cc2n1",
+    "COc1cc(F)cc(B(O)O)c1",
+    "OCCN1CCCC1"
+   ],
+   "target": "BRAF V600E"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P08_1625",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P08_02",
+   "neutral_smiles": "c1cc2c(cc1-c1cc3nc(OCCN4CCOCC4)ccc3[nH]1)CCCO2",
+   "panel": "P08",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [],
+   "pubchem_sim90_count": 0,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Fc1ccc2[nH]c(Br)cc2n1",
+    "OB(O)c1ccc2c(c1)CCCO2",
+    "OCCN1CCOCC1"
+   ],
+   "target": "BRAF V600E"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P08_1616",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P08_03",
+   "neutral_smiles": "N#Cc1cc(-c2cc3nc(OCCN4CCC(F)(F)CC4)ccc3[nH]2)ccc1F",
+   "panel": "P08",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [],
+   "pubchem_sim90_count": 0,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Fc1ccc2[nH]c(Br)cc2n1",
+    "N#Cc1cc(B(O)O)ccc1F",
+    "OCCN1CCC(F)(F)CC1"
+   ],
+   "target": "BRAF V600E"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P08_1602",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P08_04",
+   "neutral_smiles": "CC1(C)CN(CCOc2ccc3[nH]c(-c4ccc5c(c4)OCC5)cc3n2)C1",
+   "panel": "P08",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [],
+   "pubchem_sim90_count": 0,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Fc1ccc2[nH]c(Br)cc2n1",
+    "OB(O)c1ccc2c(c1)OCC2",
+    "CC1(C)CN(CCO)C1"
+   ],
+   "target": "BRAF V600E"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P08_0034",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P08_05",
+   "neutral_smiles": "Fc1cc(F)cc(-c2c[nH]c3ncc(OCCN4CCOCC4)cc23)c1",
+   "panel": "P08",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    59593266,
+    72706458,
+    72706513,
+    52935599,
+    52935602
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [
+    58086677,
+    143713061,
+    145642707
+   ],
+   "pubchem_sim95_count": 3,
+   "reagents": [
+    "Fc1cnc2[nH]cc(Br)c2c1",
+    "OB(O)c1cc(F)cc(F)c1",
+    "OCCN1CCOCC1"
+   ],
+   "target": "BRAF V600E"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P08_1663",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P08_06",
+   "neutral_smiles": "CC1(C)CN(CCOc2ccc3[nH]c(-c4ccc(C(F)F)c(F)c4)cc3n2)C1",
+   "panel": "P08",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    167467704,
+    167467726,
+    167468025
+   ],
+   "pubchem_sim90_count": 3,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Fc1ccc2[nH]c(Br)cc2n1",
+    "OB(O)c1ccc(C(F)F)c(F)c1",
+    "CC1(C)CN(CCO)C1"
+   ],
+   "target": "BRAF V600E"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P09_1661",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P09_01",
+   "neutral_smiles": "Cc1c(-c2ccc3c(c2)OC(C)(C)C3)cc(OCCN2CCCCC2)nc1N",
+   "panel": "P09",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [],
+   "pubchem_sim90_count": 0,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Cc1c(Br)cc(F)nc1N",
+    "CC1(C)Cc2ccc(B(O)O)cc2O1",
+    "OCCN1CCCCC1"
+   ],
+   "target": "ALK G1202R"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P09_1683",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P09_02",
+   "neutral_smiles": "Cc1c(-c2ccc(C3CCC3)nc2)cc(OCCN2CCC(F)(F)CC2)nc1N",
+   "panel": "P09",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    58901929,
+    89211970,
+    89500628,
+    90015187,
+    91093092
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Cc1c(Br)cc(F)nc1N",
+    "OB(O)c1ccc(C2CCC2)nc1",
+    "OCCN1CCC(F)(F)CC1"
+   ],
+   "target": "ALK G1202R"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P09_1429",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P09_03",
+   "neutral_smiles": "Nc1nc(OCCN2CCCCC2)ccc1-c1ccc(C2CCC2)cc1",
+   "panel": "P09",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    101721691,
+    134380094
+   ],
+   "pubchem_sim90_count": 2,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Nc1nc(F)ccc1Br",
+    "OB(O)c1ccc(C2CCC2)cc1",
+    "OCCN1CCCCC1"
+   ],
+   "target": "ALK G1202R"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P09_1410",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P09_04",
+   "neutral_smiles": "CC1(C)CN(CCOc2ccc(-c3ccc(C(F)(F)F)cc3)c(N)n2)C1",
+   "panel": "P09",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [],
+   "pubchem_sim90_count": 0,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Nc1nc(F)ccc1Br",
+    "OB(O)c1ccc(C(F)(F)F)cc1",
+    "CC1(C)CN(CCO)C1"
+   ],
+   "target": "ALK G1202R"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P09_1634",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P09_05",
+   "neutral_smiles": "Cc1c(-c2ccc3c(c2)CCCO3)cc(OCCN2CCC(F)(F)CC2)nc1N",
+   "panel": "P09",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [],
+   "pubchem_sim90_count": 0,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Cc1c(Br)cc(F)nc1N",
+    "OB(O)c1ccc2c(c1)CCCO2",
+    "OCCN1CCC(F)(F)CC1"
+   ],
+   "target": "ALK G1202R"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P09_1086",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P09_06",
+   "neutral_smiles": "Cc1c(-c2ccc3c(c2)CCO3)cc(N2CCC3(CC2)COC3)nc1N",
+   "panel": "P09",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    172905076
+   ],
+   "pubchem_sim90_count": 1,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Cc1c(Br)cc(Cl)nc1N",
+    "OB(O)c1ccc2c(c1)CCO2",
+    "C1CC2(CCN1)COC2"
+   ],
+   "target": "ALK G1202R"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P10_0769",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P10_01",
+   "neutral_smiles": "OCC1CCN(c2cc(OC(F)F)c(F)cc2-c2ccc3c(c2)CCC3)CC1",
+   "panel": "P10",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    153407779,
+    142433329
+   ],
+   "pubchem_sim90_count": 2,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Fc1cc(Br)c(Cl)cc1OC(F)F",
+    "OB(O)c1ccc2c(c1)CCC2",
+    "OCC1CCNCC1"
+   ],
+   "target": "BCR-ABL T315I"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P10_0510",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P10_02",
+   "neutral_smiles": "Cc1ccc(-c2cc(F)c(OC(F)F)cc2C(=O)N2CCN(C)CC2)cn1",
+   "panel": "P10",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    122189057,
+    16190569,
+    122189043,
+    122189052,
+    122600829
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "O=C(O)c1cc(OC(F)F)c(F)cc1Br",
+    "Cc1ccc(B(O)O)cn1",
+    "CN1CCNCC1"
+   ],
+   "target": "BCR-ABL T315I"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P10_0589",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P10_03",
+   "neutral_smiles": "Cc1nc(-c2ccc(C3(O)CC3)cc2)ccc1C(=O)N1CCC(CO)CC1",
+   "panel": "P10",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    117977269,
+    56918366,
+    94387821,
+    59846150,
+    117977346
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Cc1nc(Br)ccc1C(=O)O",
+    "OB(O)c1ccc(C2(O)CC2)cc1",
+    "OCC1CCNCC1"
+   ],
+   "target": "BCR-ABL T315I"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P10_0917",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P10_04",
+   "neutral_smiles": "Cc1nc(-c2ccc3c(c2)OCCC3)ccc1N1CCN(C2CC2)CC1",
+   "panel": "P10",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    154486231,
+    158681801,
+    146286104,
+    168382678
+   ],
+   "pubchem_sim90_count": 4,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Cc1nc(Br)ccc1Cl",
+    "OB(O)c1ccc2c(c1)OCCC2",
+    "C1CN(C2CC2)CCN1"
+   ],
+   "target": "BCR-ABL T315I"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P10_0172",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P10_05",
+   "neutral_smiles": "COc1cc(-c2cc(F)c(OC(F)F)cc2OCCN2CCCCC2)ccc1F",
+   "panel": "P10",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    14521103,
+    10143579,
+    18355505,
+    18355530,
+    18355545
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Fc1cc(OC(F)F)c(F)cc1Br",
+    "COc1cc(B(O)O)ccc1F",
+    "OCCN1CCCCC1"
+   ],
+   "target": "BCR-ABL T315I"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P10_0540",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P10_06",
+   "neutral_smiles": "OC1CCN(c2cc(OC(F)F)c(F)cc2-c2ccc(C3COC3)cc2)CC1",
+   "panel": "P10",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    132054618,
+    135347564,
+    135347572,
+    135347584,
+    141528909
+   ],
+   "pubchem_sim90_count": 6,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Fc1cc(Br)c(Cl)cc1OC(F)F",
+    "OB(O)c1ccc(C2COC2)cc1",
+    "OC1CCNCC1"
+   ],
+   "target": "BCR-ABL T315I"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P11_0037",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P11_01",
+   "neutral_smiles": "COC1CCN(Cc2c(N)ncc3c(-c4cc(F)cc(F)c4)cnn23)CC1",
+   "panel": "P11",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    91886948,
+    166068477,
+    167130636,
+    168884984,
+    168885253
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Nc1ncc2c(Br)cnn2c1C=O",
+    "OB(O)c1cc(F)cc(F)c1",
+    "COC1CCNCC1"
+   ],
+   "target": "BTK C481S / L528W"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P11_0387",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P11_02",
+   "neutral_smiles": "CN1CCN(c2c(N)ncc3c(-c4ccc5ccccc5c4)cnn23)CC1",
+   "panel": "P11",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    11375016,
+    15988343,
+    60167856,
+    118711854,
+    118711856
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [
+    45500402,
+    45500399,
+    53333647,
+    53333648,
+    53333661
+   ],
+   "pubchem_sim95_count": 10,
+   "reagents": [
+    "Nc1ncc2c(Br)cnn2c1I",
+    "OB(O)c1ccc2ccccc2c1",
+    "CN1CCNCC1"
+   ],
+   "target": "BTK C481S / L528W"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P11_0124",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P11_03",
+   "neutral_smiles": "N#Cc1ccc(-c2cc(C(=O)N3CCCCC3)c3[nH]c(N)nc3c2)cc1",
+   "panel": "P11",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    16665391,
+    25190736,
+    16665466,
+    16665467,
+    16665469
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [
+    18428225
+   ],
+   "pubchem_sim95_count": 1,
+   "reagents": [
+    "Nc1nc2cc(Br)cc(C(=O)O)c2[nH]1",
+    "N#Cc1ccc(B(O)O)cc1",
+    "C1CCNCC1"
+   ],
+   "target": "BTK C481S / L528W"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P11_0378",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P11_04",
+   "neutral_smiles": "Nc1ncc2c(-c3ccc4ccccc4c3)cnn2c1N1CCCCC1",
+   "panel": "P11",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    46942779,
+    15988343,
+    60167856,
+    118711854,
+    118711856
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [
+    45500402,
+    45500399,
+    53333648,
+    53333661,
+    118793923
+   ],
+   "pubchem_sim95_count": 6,
+   "reagents": [
+    "Nc1ncc2c(Br)cnn2c1Cl",
+    "OB(O)c1ccc2ccccc2c1",
+    "C1CCNCC1"
+   ],
+   "target": "BTK C481S / L528W"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P11_0304",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P11_05",
+   "neutral_smiles": "CCN1CCN(C(=O)c2c(N)ncc3c(-c4cc5ccccc5o4)cnn23)CC1",
+   "panel": "P11",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    66760160,
+    57687091,
+    66759605,
+    67382275,
+    89607803
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Nc1ncc2c(Br)cnn2c1C(=O)O",
+    "OB(O)c1cc2ccccc2o1",
+    "CCN1CCNCC1"
+   ],
+   "target": "BTK C481S / L528W"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P11_0681",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P11_06",
+   "neutral_smiles": "N#Cc1ccc(-c2cc(C(=O)N3CCC(F)(F)CC3)c3[nH]c(N)nc3c2)cc1F",
+   "panel": "P11",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    46173035,
+    16666250,
+    25190736,
+    16665773,
+    16666013
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Nc1nc2cc(Br)cc(C(=O)O)c2[nH]1",
+    "N#Cc1ccc(B(O)O)cc1F",
+    "FC1(F)CCNCC1"
+   ],
+   "target": "BTK C481S / L528W"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P12_0382",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P12_01",
+   "neutral_smiles": "CCN1CCN(c2cc(-c3ccc4ccccc4c3)cc(=O)n2C)CC1",
+   "panel": "P12",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [],
+   "pubchem_sim90_count": 0,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Cn1c(Cl)cc(Br)cc1=O",
+    "OB(O)c1ccc2ccccc2c1",
+    "CCN1CCNCC1"
+   ],
+   "target": "WRN helicase"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P12_0298",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P12_02",
+   "neutral_smiles": "Cn1c(OCCN2CCOCC2)cc(-c2cc3ccccc3o2)cc1=O",
+   "panel": "P12",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    14942703,
+    33321683,
+    33321770,
+    155927422,
+    10137977
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Cn1c(F)cc(Br)cc1=O",
+    "OB(O)c1cc2ccccc2o1",
+    "OCCN1CCOCC1"
+   ],
+   "target": "WRN helicase"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P12_0692",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P12_03",
+   "neutral_smiles": "COc1cnc2cc(-c3ccc4c(c3)CCO4)cc(N3CCN(C)CC3)c2n1",
+   "panel": "P12",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    132025393,
+    167271615
+   ],
+   "pubchem_sim90_count": 2,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "COc1cnc2cc(Br)cc(Cl)c2n1",
+    "OB(O)c1ccc2c(c1)CCO2",
+    "CN1CCNCC1"
+   ],
+   "target": "WRN helicase"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P12_0342",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P12_04",
+   "neutral_smiles": "COc1cnc2cc(-c3ccc(C4CC4)cc3)cc(N3CCC(OC)CC3)c2n1",
+   "panel": "P12",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [],
+   "pubchem_sim90_count": 0,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "COc1cnc2cc(Br)cc(Cl)c2n1",
+    "OB(O)c1ccc(C2CC2)cc1",
+    "COC1CCNCC1"
+   ],
+   "target": "WRN helicase"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P12_0742",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P12_05",
+   "neutral_smiles": "Cn1c(C(=O)N2CCC(CO)CC2)cc(-c2ccc(C(F)F)cc2)cc1=O",
+   "panel": "P12",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    112364505
+   ],
+   "pubchem_sim90_count": 1,
+   "pubchem_sim95_cids": [],
+   "pubchem_sim95_count": 0,
+   "reagents": [
+    "Cn1c(C(=O)O)cc(Br)cc1=O",
+    "OB(O)c1ccc(C(F)F)cc1",
+    "OCC1CCNCC1"
+   ],
+   "target": "WRN helicase"
+  },
+  {
+   "chembl_sim75_neighbors": [],
+   "graph": "P12_0410",
+   "has_patent_or_surechembl_match": false,
+   "http_statuses": [
+    200,
+    404,
+    404
+   ],
+   "identity_details": [],
+   "label": "P12_06",
+   "neutral_smiles": "CCN1CCN(C(=O)c2cc(-c3ccc4ncccc4c3)cc(=O)n2C)CC1",
+   "panel": "P12",
+   "pubchem_exact_cids": [],
+   "pubchem_same_connectivity_cids": [],
+   "pubchem_same_tautomer_cids": [],
+   "pubchem_sim90_cids": [
+    5926362,
+    49781041,
+    141757231,
+    18144922,
+    145974417
+   ],
+   "pubchem_sim90_count": 10,
+   "pubchem_sim95_cids": [
+    86776528,
+    25662665,
+    55681258,
+    72056792,
+    86890874
+   ],
+   "pubchem_sim95_count": 10,
+   "reagents": [
+    "Cn1c(C(=O)O)cc(Br)cc1=O",
+    "OB(O)c1ccc2ncccc2c1",
+    "CCN1CCNCC1"
+   ],
+   "target": "WRN helicase"
+  }
+ ],
+ "leads_with_100pct_registered_building_blocks": 23,
+ "positive_canaries": {
+  "Gefitinib": {
+   "exact_cids": [
+    123631
+   ],
+   "has_surechembl": true,
+   "patent_count": 114514,
+   "same_connectivity_count": 70,
+   "status_codes": [
+    200,
+    200
+   ]
+  },
+  "Imatinib": {
+   "exact_cids": [
+    5291
+   ],
+   "has_surechembl": true,
+   "patent_count": 101741,
+   "same_connectivity_count": 25,
+   "status_codes": [
+    200,
+    200
+   ]
+  },
+  "Osimertinib": {
+   "exact_cids": [
+    71496458
+   ],
+   "has_surechembl": true,
+   "patent_count": 14491,
+   "same_connectivity_count": 14,
+   "status_codes": [
+    200,
+    200
+   ]
+  }
+ },
+ "pubchem_119M_exact_matches": 0,
+ "pubchem_119M_same_connectivity_matches": 0,
+ "pubchem_119M_same_tautomer_matches": 0,
+ "pubchem_2d_tanimoto_ge_90_matches": 59,
+ "pubchem_2d_tanimoto_ge_95_matches": 13,
+ "reagent_registry": {
+  "Brc1ncnc2c(I)cccc12": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "C1CC2(CCN1)COC2": {
+   "cid": 21955284,
+   "name": "2-Oxa-7-azaspiro[3.5]nonane",
+   "source_count": 140,
+   "sources_sample": [
+    "ChemSpider",
+    "DiscoveryGate",
+    "ISpharm",
+    "Molport",
+    "ChemMol",
+    "Amadis Chemical",
+    "AKos Consulting & Solutions",
+    "Syntechem"
+   ]
+  },
+  "C1CCNCC1": {
+   "cid": 8082,
+   "name": "PIPERIDINE",
+   "source_count": 499,
+   "sources_sample": [
+    "KEGG",
+    "NMRShiftDB",
+    "ChemExper Chemical Directory",
+    "ChemDB",
+    "SMID",
+    "ChEBI",
+    "DiscoveryGate",
+    "NIST Chemistry WebBook"
+   ]
+  },
+  "C1CN(C2CC2)CCN1": {
+   "cid": 4742004,
+   "name": "1-Cyclopropylpiperazine",
+   "source_count": 170,
+   "sources_sample": [
+    "ChemDB",
+    "DiscoveryGate",
+    "R&D Chemicals",
+    "ChemSpider",
+    "Thomson Pharma",
+    "ZINC",
+    "NextBio",
+    "ISpharm"
+   ]
+  },
+  "C1CN(C2COC2)CCN1": {
+   "cid": 57416287,
+   "name": "1-(OXETAN-3-YL)PIPERAZINE",
+   "source_count": 110,
+   "sources_sample": [
+    "Aurum Pharmatech LLC",
+    "Synblock Inc",
+    "Collaborative Drug Discovery, Inc.",
+    "Molport",
+    "Angene Chemical",
+    "AKos Consulting & Solutions",
+    "Oakwood Products",
+    "NextMove Software"
+   ]
+  },
+  "C1CNC1": {
+   "cid": 10422,
+   "name": "AZETIDINE",
+   "source_count": 260,
+   "sources_sample": [
+    "NMRShiftDB",
+    "ChemExper Chemical Directory",
+    "ChemDB",
+    "ChEBI",
+    "DiscoveryGate",
+    "NIST Chemistry WebBook",
+    "Thomson Pharma",
+    "Sigma-Aldrich"
+   ]
+  },
+  "C1COCCN1": {
+   "cid": 8083,
+   "name": "MORPHOLINE",
+   "source_count": 521,
+   "sources_sample": [
+    "DTP/NCI",
+    "NMRShiftDB",
+    "NIAID ChemDB",
+    "ChemExper Chemical Directory",
+    "ChemDB",
+    "DiscoveryGate",
+    "NIST Chemistry WebBook",
+    "Nature Chemical Biology"
+   ]
+  },
+  "C1COCN1": {
+   "cid": 536683,
+   "name": "Oxazolidine",
+   "source_count": 137,
+   "sources_sample": [
+    "DiscoveryGate",
+    "Thomson Pharma",
+    "ChemSpider",
+    "ChemSpider",
+    "ChemSpider",
+    "ChemSpider",
+    "ChEBI",
+    "NextBio"
+   ]
+  },
+  "CC(C)N1CCNCC1": {
+   "cid": 78013,
+   "name": "1-Isopropylpiperazine",
+   "source_count": 238,
+   "sources_sample": [
+    "ChemExper Chemical Directory",
+    "ASINEX",
+    "ChemDB",
+    "DiscoveryGate",
+    "Thomson Pharma",
+    "Sigma-Aldrich",
+    "Emory University Molecular Libraries Screening Center",
+    "R&D Chemicals"
+   ]
+  },
+  "CC(F)(F)n1c2ccc(C=O)cc2c2ccc(Br)cc21": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "CC1(C)CN(CCO)C1": {
+   "cid": 77230182,
+   "name": "3,3-dimethyl-1-Azetidineethanol",
+   "source_count": 7,
+   "sources_sample": [
+    "Aurora Fine Chemicals LLC",
+    "ZINC",
+    "Chemieliva Pharmaceutical Co., Ltd",
+    "Debye Scientific Co., Ltd",
+    "PATENTSCOPE (WIPO)",
+    "Ambinter",
+    "Hairui Chemical"
+   ]
+  },
+  "CC1(C)Cc2ccc(B(O)O)cc2O1": {
+   "cid": 21865128,
+   "name": "659731-29-0",
+   "source_count": 26,
+   "sources_sample": [
+    "ChemSpider",
+    "DiscoveryGate",
+    "Synblock Inc",
+    "Debye Scientific Co., Ltd",
+    "SureChEMBL",
+    "IBM",
+    "ZINC",
+    "Finetech Industry Limited"
+   ]
+  },
+  "CC1(O)CNC1": {
+   "cid": 11542782,
+   "name": "3-methylazetidin-3-ol",
+   "source_count": 95,
+   "sources_sample": [
+    "ChemSpider",
+    "DiscoveryGate",
+    "NextBio",
+    "AKos Consulting & Solutions",
+    "Tractus",
+    "IBM",
+    "IBM",
+    "SCRIPDB"
+   ]
+  },
+  "CCN1CCNCC1": {
+   "cid": 79196,
+   "name": "1-Ethylpiperazine",
+   "source_count": 222,
+   "sources_sample": [
+    "DTP/NCI",
+    "NMRShiftDB",
+    "ChemExper Chemical Directory",
+    "ChemDB",
+    "DiscoveryGate",
+    "NIST Chemistry WebBook",
+    "Thomson Pharma",
+    "Sigma-Aldrich"
+   ]
+  },
+  "CCn1c2ccc(C=O)cc2c2ccc(Br)cc21": {
+   "cid": 53309321,
+   "name": "7-Bromo-9-ethyl-9H-carbazole-3-carbaldehyde",
+   "source_count": 13,
+   "sources_sample": [
+    "Thomson Pharma",
+    "PATENTSCOPE (WIPO)",
+    "Accela ChemBio Inc.",
+    "SureChEMBL",
+    "BLD Pharm",
+    "AstaTech, Inc.",
+    "eNovation Chemicals",
+    "Molport"
+   ]
+  },
+  "CN1C(=O)Cc2c(Br)cc(Cl)cc21": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "CN1C(=O)Cc2c(Br)cc(I)cc21": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "CN1CCNCC1": {
+   "cid": 53167,
+   "name": "1-Methylpiperazine",
+   "source_count": 338,
+   "sources_sample": [
+    "DTP/NCI",
+    "DTP/NCI",
+    "NMRShiftDB",
+    "ChemExper Chemical Directory",
+    "ChemDB",
+    "DiscoveryGate",
+    "NIST Chemistry WebBook",
+    "Thomson Pharma"
+   ]
+  },
+  "COC1CCNCC1": {
+   "cid": 77666,
+   "name": "4-Methoxypiperidine",
+   "source_count": 185,
+   "sources_sample": [
+    "DiscoveryGate",
+    "R&D Chemicals",
+    "ChemSpider",
+    "ChemSpider",
+    "ChemSpider",
+    "NextBio",
+    "Alinda Chemical Trade Company Ltd",
+    "Vitas-M Laboratory"
+   ]
+  },
+  "COc1cc(B(O)O)ccc1F": {
+   "cid": 44558185,
+   "name": "854778-31-7",
+   "source_count": 161,
+   "sources_sample": [
+    "ISpharm",
+    "Molport",
+    "DiscoveryGate",
+    "ChemMol",
+    "Amadis Chemical",
+    "AKos Consulting & Solutions",
+    "Oakwood Products",
+    "Ark Pharm, Inc."
+   ]
+  },
+  "COc1cc(F)cc(B(O)O)c1": {
+   "cid": 2763243,
+   "name": "(3-fluoro-5-methoxyphenyl)boronic acid",
+   "source_count": 164,
+   "sources_sample": [
+    "ChemExper Chemical Directory",
+    "DiscoveryGate",
+    "R&D Chemicals",
+    "ChemSpider",
+    "Hangzhou Trylead Chemical Technology",
+    "HDH Pharma",
+    "NextBio",
+    "ISpharm"
+   ]
+  },
+  "COc1ccc(B(O)O)cc1": {
+   "cid": 201262,
+   "name": "4-Methoxyphenylboronic acid",
+   "source_count": 287,
+   "sources_sample": [
+    "ChemExper Chemical Directory",
+    "ChemDB",
+    "DiscoveryGate",
+    "Thomson Pharma",
+    "Sigma-Aldrich",
+    "National Center for Advancing Translational Sciences (NCATS)",
+    "R&D Chemicals",
+    "ChemSpider"
+   ]
+  },
+  "COc1ccc(B(O)O)cc1F": {
+   "cid": 2782194,
+   "name": "149507-26-6",
+   "source_count": 202,
+   "sources_sample": [
+    "ChemExper Chemical Directory",
+    "ChemDB",
+    "DiscoveryGate",
+    "Thomson Pharma",
+    "Sigma-Aldrich",
+    "R&D Chemicals",
+    "ChemSpider",
+    "Hangzhou Trylead Chemical Technology"
+   ]
+  },
+  "COc1cnc2cc(Br)cc(Cl)c2n1": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "Cc1c(Br)cc(Cl)nc1N": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "Cc1c(Br)cc(F)nc1N": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "Cc1ccc(B(O)O)cn1": {
+   "cid": 2763081,
+   "name": "2-METHYLPYRIDINE-5-BORONIC ACID",
+   "source_count": 181,
+   "sources_sample": [
+    "ChemExper Chemical Directory",
+    "DiscoveryGate",
+    "ChemSpider",
+    "Hangzhou Trylead Chemical Technology",
+    "NextBio",
+    "ISpharm",
+    "MIC Scientific",
+    "Molport"
+   ]
+  },
+  "Cc1coc(B(O)O)c1": {
+   "cid": 4364302,
+   "name": "(4-methylfuran-2-yl)boronic acid",
+   "source_count": 35,
+   "sources_sample": [
+    "ChemDB",
+    "DiscoveryGate",
+    "ChemSpider",
+    "NextBio",
+    "ABI Chem",
+    "AKos Consulting & Solutions",
+    "Synblock Inc",
+    "SureChEMBL"
+   ]
+  },
+  "Cc1csc(B(O)O)c1": {
+   "cid": 2734373,
+   "name": "4-Methylthiophene-2-boronic acid",
+   "source_count": 163,
+   "sources_sample": [
+    "ChemExper Chemical Directory",
+    "ChemDB",
+    "DiscoveryGate",
+    "Thomson Pharma",
+    "National Center for Advancing Translational Sciences (NCATS)",
+    "R&D Chemicals",
+    "ChemSpider",
+    "Hangzhou Trylead Chemical Technology"
+   ]
+  },
+  "Cc1nc(Br)ccc1C(=O)O": {
+   "cid": 71691567,
+   "name": "1060805-97-1",
+   "source_count": 89,
+   "sources_sample": [
+    "Molport",
+    "Chembase.cn",
+    "Synblock Inc",
+    "Ark Pharm, Inc.",
+    "Aurum Pharmatech LLC",
+    "AKos Consulting & Solutions",
+    "A&J Pharmtech CO., LTD.",
+    "NextMove Software"
+   ]
+  },
+  "Cc1nc(Br)ccc1Cl": {
+   "cid": 45480435,
+   "name": "6-bromo-3-chloro-2-methylpyridine",
+   "source_count": 123,
+   "sources_sample": [
+    "Ennopharm",
+    "Molport",
+    "Tractus",
+    "ISpharm",
+    "DiscoveryGate",
+    "ZINC",
+    "Oakwood Products",
+    "ChemMol"
+   ]
+  },
+  "Cc1nc2cc(C(=O)O)cc(Br)c2n1C": {
+   "cid": 74890449,
+   "name": "7-Bromo-1,2-dimethylbenzodiazole-5-carboxylic acid",
+   "source_count": 39,
+   "sources_sample": [
+    "Aurum Pharmatech LLC",
+    "Molport",
+    "AK Scientific, Inc. (AKSCI)",
+    "ZINC",
+    "Chemieliva Pharmaceutical Co., Ltd",
+    "Combi-Blocks",
+    "AA BLOCKS",
+    "BLD Pharm"
+   ]
+  },
+  "Cc1nc2cc(F)cc(Br)c2n1C": {
+   "cid": 99973174,
+   "name": "1820684-32-9",
+   "source_count": 33,
+   "sources_sample": [
+    "ZINC",
+    "Molport",
+    "Aurora Fine Chemicals LLC",
+    "Combi-Blocks",
+    "BLD Pharm",
+    "Alichem",
+    "Chem-Space.com Database",
+    "Smolecule"
+   ]
+  },
+  "Cc1oc2c(Br)cccc2c1F": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "Cn1c(C(=O)O)cc(Br)cc1=O": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "Cn1c(Cl)cc(Br)cc1=O": {
+   "cid": 90409944,
+   "name": "4-bromo-6-chloro-1-methylpyridin-2(1H)-one",
+   "source_count": 32,
+   "sources_sample": [
+    "SureChEMBL",
+    "IBM",
+    "ZINC",
+    "NextMove Software",
+    "BLD Pharm",
+    "Debye Scientific Co., Ltd",
+    "PATENTSCOPE (WIPO)",
+    "Accela ChemBio Inc."
+   ]
+  },
+  "Cn1c(F)cc(Br)cc1=O": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "FC1(F)CCNCC1": {
+   "cid": 2758352,
+   "name": "4,4-difluoropiperidine",
+   "source_count": 160,
+   "sources_sample": [
+    "ChemDB",
+    "DiscoveryGate",
+    "ChemSpider",
+    "ChemSpider",
+    "Shanghai Sinofluoro Chemicals Co., Ltd",
+    "NextBio",
+    "Tyger Scientific",
+    "Molport"
+   ]
+  },
+  "Fc1cc(Br)c(Cl)cc1OC(F)F": {
+   "cid": 179393036,
+   "name": "",
+   "source_count": 1,
+   "sources_sample": [
+    "Molport"
+   ]
+  },
+  "Fc1cc(OC(F)F)c(F)cc1Br": {
+   "cid": 90410754,
+   "name": "1-bromo-4-(difluoromethoxy)-2,5-difluorobenzene",
+   "source_count": 37,
+   "sources_sample": [
+    "SureChEMBL",
+    "IBM",
+    "PATENTSCOPE (WIPO)",
+    "ChemShuttle",
+    "AOBChem USA",
+    "abcr GmbH",
+    "Google Patents",
+    "ECI Group, LCSB, University of Luxembourg"
+   ]
+  },
+  "Fc1ccc(Cl)c2ncc(Br)nc12": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "Fc1ccc2[nH]c(Br)cc2n1": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "Fc1cccc2c(Br)ncnc12": {
+   "cid": 105484268,
+   "name": "4-Bromo-8-fluoroquinazoline",
+   "source_count": 7,
+   "sources_sample": [
+    "Aurora Fine Chemicals LLC",
+    "Ambinter",
+    "BLD Pharm",
+    "Starshine Chemical",
+    "SureChEMBL",
+    "PATENTSCOPE (WIPO)",
+    "CHIRALEN"
+   ]
+  },
+  "Fc1cnc2[nH]cc(Br)c2c1": {
+   "cid": 53412568,
+   "name": "3-bromo-5-fluoro-1H-pyrrolo[2,3-b]pyridine",
+   "source_count": 98,
+   "sources_sample": [
+    "Aurum Pharmatech LLC",
+    "AK Scientific, Inc. (AKSCI)",
+    "CEGChem",
+    "AstaTech, Inc.",
+    "Synblock Inc",
+    "Wutech",
+    "Molport",
+    "AKos Consulting & Solutions"
+   ]
+  },
+  "N#Cc1cc(B(O)O)ccc1F": {
+   "cid": 2757964,
+   "name": "214210-21-6",
+   "source_count": 181,
+   "sources_sample": [
+    "ChemExper Chemical Directory",
+    "ChemDB",
+    "DiscoveryGate",
+    "R&D Chemicals",
+    "ChemSpider",
+    "Hangzhou Trylead Chemical Technology",
+    "HDH Pharma",
+    "NextBio"
+   ]
+  },
+  "N#Cc1ccc(B(O)O)cc1": {
+   "cid": 2734326,
+   "name": "4-Cyanophenylboronic acid",
+   "source_count": 243,
+   "sources_sample": [
+    "ChemExper Chemical Directory",
+    "ChemDB",
+    "DiscoveryGate",
+    "Thomson Pharma",
+    "Sigma-Aldrich",
+    "R&D Chemicals",
+    "ChemSpider",
+    "Hangzhou Trylead Chemical Technology"
+   ]
+  },
+  "N#Cc1ccc(B(O)O)cc1F": {
+   "cid": 2783130,
+   "name": "(4-cyano-3-fluorophenyl)boronic acid",
+   "source_count": 182,
+   "sources_sample": [
+    "ChemExper Chemical Directory",
+    "DiscoveryGate",
+    "Thomson Pharma",
+    "ChemSpider",
+    "Hangzhou Trylead Chemical Technology",
+    "NextBio",
+    "Molport",
+    "ISpharm"
+   ]
+  },
+  "NC(=O)c1c(Br)ccc2c(Cl)nc(N)nc12": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "NC(=O)c1c(Br)ncc2c(Cl)nc(N)nc12": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "NC(=O)c1c(F)ccc2cccc(B(O)O)c12": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "NC(=O)c1cc(F)cc2c(F)c(F)cc(B(O)O)c12": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "Nc1nc(Cl)c2ccc(Br)c(F)c2n1": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "Nc1nc(Cl)c2cnc(Br)c(CO)c2n1": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "Nc1nc(Cl)c2cnc(Br)c(F)c2n1": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "Nc1nc(Cl)c2cnc(Br)c(O)c2n1": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "Nc1nc(F)ccc1Br": {
+   "cid": 53485465,
+   "name": "3-bromo-6-fluoropyridin-2-amine",
+   "source_count": 95,
+   "sources_sample": [
+    "ChemMol",
+    "SYNCHEM OHG",
+    "CEGChem",
+    "Debye Scientific Co., Ltd",
+    "AKos Consulting & Solutions",
+    "Ark Pharm, Inc.",
+    "Molport",
+    "Founder Pharma"
+   ]
+  },
+  "Nc1nc2cc(Br)cc(C(=O)O)c2[nH]1": {
+   "cid": 130500677,
+   "name": "",
+   "source_count": 1,
+   "sources_sample": [
+    "Ambinter"
+   ]
+  },
+  "Nc1ncc2c(Br)cnn2c1C(=O)O": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "Nc1ncc2c(Br)cnn2c1C=O": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "Nc1ncc2c(Br)cnn2c1Cl": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "Nc1ncc2c(Br)cnn2c1I": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "O=C(O)c1cc(Br)c2ccccc2n1": {
+   "cid": 15530812,
+   "name": "4-bromoquinoline-2-carboxylic acid",
+   "source_count": 108,
+   "sources_sample": [
+    "ChemSpider",
+    "DiscoveryGate",
+    "ZINC",
+    "Molport",
+    "Tractus",
+    "ChemMol",
+    "ChemMol",
+    "IBM"
+   ]
+  },
+  "O=C(O)c1cc(Br)cc2cc[nH]c(=O)c12": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "O=C(O)c1cc(OC(F)F)c(F)cc1Br": {
+   "cid": 131578873,
+   "name": "SCHEMBL25434503",
+   "source_count": 2,
+   "sources_sample": [
+    "PATENTSCOPE (WIPO)",
+    "SureChEMBL"
+   ]
+  },
+  "O=C(O)c1cc2c(=O)[nH]ncc2cc1Br": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "O=C(O)c1ccc2c(c1)c1ccc(Br)cc1n2CCF": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "O=C(O)c1cccc2c(Br)ncnc12": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "O=C1Cc2cc(Br)c(Cl)cc2N1": {
+   "cid": 43457502,
+   "name": "5-BROMO-6-CHLORO-2,3-DIHYDRO-1H-INDOL-2-ONE",
+   "source_count": 83,
+   "sources_sample": [
+    "DiscoveryGate",
+    "AKos Consulting & Solutions",
+    "Apexmol",
+    "Molport",
+    "Chembase.cn",
+    "Mcule",
+    "Aurum Pharmatech LLC",
+    "SureChEMBL"
+   ]
+  },
+  "O=C1Cc2cc(Br)c(I)cc2N1": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "O=Cc1cc2c(=O)[nH]ncc2cc1Br": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "O=Cc1ccc(F)c2nc(Br)cnc12": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "O=Cc1ccc2c(c1)c1ccc(Br)cc1n2CC(F)(F)F": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "O=Cc1cccc2c(Br)ncnc12": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "OB(O)c1cc(C2CC2)ccc1F": {
+   "cid": 66521482,
+   "name": "5-Cyclopropyl-2-fluorophenylboronic acid",
+   "source_count": 58,
+   "sources_sample": [
+    "AKos Consulting & Solutions",
+    "Aurum Pharmatech LLC",
+    "Molport",
+    "NextMove Software",
+    "SureChEMBL",
+    "AK Scientific, Inc. (AKSCI)",
+    "ZINC",
+    "Aurora Fine Chemicals LLC"
+   ]
+  },
+  "OB(O)c1cc(F)c(F)c2cc(F)cc(F)c12": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "OB(O)c1cc(F)c(F)c2cc(F)cc(O)c12": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "OB(O)c1cc(F)c(F)c2cncc(F)c12": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "OB(O)c1cc(F)cc(F)c1": {
+   "cid": 2734338,
+   "name": "156545-07-2",
+   "source_count": 224,
+   "sources_sample": [
+    "ChemExper Chemical Directory",
+    "ChemDB",
+    "DiscoveryGate",
+    "Thomson Pharma",
+    "Sigma-Aldrich",
+    "R&D Chemicals",
+    "ChemSpider",
+    "HDH Pharma"
+   ]
+  },
+  "OB(O)c1cc(F)cc2ccc(F)c(F)c12": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "OB(O)c1cc(F)cc2cccc(F)c12": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "OB(O)c1cc(F)cc2scc(F)c12": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "OB(O)c1cc(F)ccn1": {
+   "cid": 17750492,
+   "name": "(4-Fluoropyridin-2-yl)boronic acid",
+   "source_count": 75,
+   "sources_sample": [
+    "R&D Chemicals",
+    "ChemSpider",
+    "DiscoveryGate",
+    "NovoSeek",
+    "AKos Consulting & Solutions",
+    "Synblock Inc",
+    "Angene Chemical",
+    "NextMove Software"
+   ]
+  },
+  "OB(O)c1cc2ccccc2o1": {
+   "cid": 2776266,
+   "name": "Benzo[b]furan-2-boronic acid",
+   "source_count": 208,
+   "sources_sample": [
+    "ChemExper Chemical Directory",
+    "ChemDB",
+    "NMRShiftDB",
+    "DiscoveryGate",
+    "Thomson Pharma",
+    "Sigma-Aldrich",
+    "National Center for Advancing Translational Sciences (NCATS)",
+    "R&D Chemicals"
+   ]
+  },
+  "OB(O)c1ccc(C(F)(F)F)cc1": {
+   "cid": 2734389,
+   "name": "128796-39-4",
+   "source_count": 247,
+   "sources_sample": [
+    "ChemExper Chemical Directory",
+    "ChemDB",
+    "DiscoveryGate",
+    "Thomson Pharma",
+    "Sigma-Aldrich",
+    "Nature Chemical Biology",
+    "R&D Chemicals",
+    "ChemSpider"
+   ]
+  },
+  "OB(O)c1ccc(C(F)F)c(F)c1": {
+   "cid": 89008483,
+   "name": "1254118-36-9",
+   "source_count": 37,
+   "sources_sample": [
+    "SureChEMBL",
+    "IBM",
+    "Chemieliva Pharmaceutical Co., Ltd",
+    "Ambinter",
+    "Alichem",
+    "PATENTSCOPE (WIPO)",
+    "ChemShuttle",
+    "BLD Pharm"
+   ]
+  },
+  "OB(O)c1ccc(C(F)F)cc1": {
+   "cid": 20777176,
+   "name": "(4-(Difluoromethyl)phenyl)boronic acid",
+   "source_count": 114,
+   "sources_sample": [
+    "ChemSpider",
+    "DiscoveryGate",
+    "Molport",
+    "ChemMol",
+    "AKos Consulting & Solutions",
+    "Aurum Pharmatech LLC",
+    "SCRIPDB",
+    "TimTec"
+   ]
+  },
+  "OB(O)c1ccc(C2(O)CC2)cc1": {
+   "cid": 57416393,
+   "name": "956006-93-2",
+   "source_count": 53,
+   "sources_sample": [
+    "Aurum Pharmatech LLC",
+    "SCRIPDB",
+    "NextMove Software",
+    "SureChEMBL",
+    "IBM",
+    "Chemhere",
+    "EPA DSSTox",
+    "ZINC"
+   ]
+  },
+  "OB(O)c1ccc(C2CC2)cc1": {
+   "cid": 2849428,
+   "name": "4-Cyclopropylbenzeneboronic acid",
+   "source_count": 121,
+   "sources_sample": [
+    "ChemBridge",
+    "ChemDB",
+    "DiscoveryGate",
+    "R&D Chemicals",
+    "ChemSpider",
+    "NextBio",
+    "Molport",
+    "ABI Chem"
+   ]
+  },
+  "OB(O)c1ccc(C2CCC2)cc1": {
+   "cid": 11571877,
+   "name": "(4-cyclobutylphenyl)boronic Acid",
+   "source_count": 71,
+   "sources_sample": [
+    "Thomson Pharma",
+    "DiscoveryGate",
+    "ChemSpider",
+    "NextBio",
+    "AKos Consulting & Solutions",
+    "ChemTik",
+    "Molport",
+    "Aurum Pharmatech LLC"
+   ]
+  },
+  "OB(O)c1ccc(C2CCC2)nc1": {
+   "cid": 133636295,
+   "name": "(6-cyclobutylpyridin-3-yl)boronic acid",
+   "source_count": 21,
+   "sources_sample": [
+    "Ambinter",
+    "Enamine",
+    "Ambeed",
+    "BLD Pharm",
+    "AstaTech, Inc.",
+    "eMolecules",
+    "Mcule",
+    "abcr GmbH"
+   ]
+  },
+  "OB(O)c1ccc(C2COC2)cc1": {
+   "cid": 118999865,
+   "name": "(4-(Oxetan-3-yl)phenyl)boronic acid",
+   "source_count": 54,
+   "sources_sample": [
+    "Chemhere",
+    "Chemieliva Pharmaceutical Co., Ltd",
+    "BLD Pharm",
+    "Ambeed",
+    "Alichem",
+    "Molport",
+    "abcr GmbH",
+    "Chem-Space.com Database"
+   ]
+  },
+  "OB(O)c1ccc(OC(F)F)cc1": {
+   "cid": 23082146,
+   "name": "4-(difluoromethoxy)benzeneboronic acid",
+   "source_count": 140,
+   "sources_sample": [
+    "ChemSpider",
+    "DiscoveryGate",
+    "Molport",
+    "ISpharm",
+    "ChemMol",
+    "ChemMol",
+    "IBM",
+    "Amadis Chemical"
+   ]
+  },
+  "OB(O)c1ccc(OC2CC2)cc1": {
+   "cid": 53216708,
+   "name": "(4-Cyclopropoxyphenyl)boronic acid",
+   "source_count": 98,
+   "sources_sample": [
+    "Molport",
+    "ISpharm",
+    "AKos Consulting & Solutions",
+    "Tractus",
+    "Aurum Pharmatech LLC",
+    "Oakwood Products",
+    "Anward",
+    "Achemica"
+   ]
+  },
+  "OB(O)c1ccc2c(c1)CCC2": {
+   "cid": 22240187,
+   "name": "196861-31-1",
+   "source_count": 79,
+   "sources_sample": [
+    "ChemSpider",
+    "DiscoveryGate",
+    "ABI Chem",
+    "Molport",
+    "IBM",
+    "Enamine",
+    "AKos Consulting & Solutions",
+    "ChemTik"
+   ]
+  },
+  "OB(O)c1ccc2c(c1)CCCO2": {
+   "cid": 50990450,
+   "name": "(3,4-Dihydro-2H-1-benzopyran-6-yl)boronic acid",
+   "source_count": 83,
+   "sources_sample": [
+    "ABI Chem",
+    "Enamine",
+    "Molport",
+    "AKos Consulting & Solutions",
+    "Chembase.cn",
+    "NextMove Software",
+    "SureChEMBL",
+    "4C Pharma Scientific Inc"
+   ]
+  },
+  "OB(O)c1ccc2c(c1)CCO2": {
+   "cid": 2773380,
+   "name": "2,3-dihydrobenzofuran-5-ylboronic Acid",
+   "source_count": 165,
+   "sources_sample": [
+    "ChemExper Chemical Directory",
+    "ChemDB",
+    "DiscoveryGate",
+    "R&D Chemicals",
+    "ChemSpider",
+    "Hangzhou Trylead Chemical Technology",
+    "HDH Pharma",
+    "NextBio"
+   ]
+  },
+  "OB(O)c1ccc2c(c1)OCC2": {
+   "cid": 57464943,
+   "name": "(2,3-dihydro-1-benzofuran-6-yl)boronic acid",
+   "source_count": 94,
+   "sources_sample": [
+    "SCRIPDB",
+    "Ark Pharm, Inc.",
+    "Molport",
+    "Angene Chemical",
+    "AKos Consulting & Solutions",
+    "NextMove Software",
+    "SureChEMBL",
+    "4C Pharma Scientific Inc"
+   ]
+  },
+  "OB(O)c1ccc2c(c1)OCCC2": {
+   "cid": 117058568,
+   "name": "Chroman-7-ylboronic acid",
+   "source_count": 22,
+   "sources_sample": [
+    "Aurora Fine Chemicals LLC",
+    "Molport",
+    "ZINC",
+    "MolCore",
+    "BLD Pharm",
+    "Matrix Scientific",
+    "001Chemical",
+    "AstaTech, Inc."
+   ]
+  },
+  "OB(O)c1ccc2ccccc2c1": {
+   "cid": 2734375,
+   "name": "2-Naphthylboronic acid",
+   "source_count": 244,
+   "sources_sample": [
+    "ChemExper Chemical Directory",
+    "ChemDB",
+    "DiscoveryGate",
+    "Thomson Pharma",
+    "Sigma-Aldrich",
+    "R&D Chemicals",
+    "ChemSpider",
+    "Hangzhou Trylead Chemical Technology"
+   ]
+  },
+  "OB(O)c1ccc2ncccc2c1": {
+   "cid": 4192671,
+   "name": "Quinolin-6-ylboronic Acid (contains varying amounts of Anhydride)",
+   "source_count": 170,
+   "sources_sample": [
+    "ChemDB",
+    "DiscoveryGate",
+    "ChemSpider",
+    "NextBio",
+    "Molport",
+    "Ennopharm",
+    "AKos Consulting & Solutions",
+    "ABI Chem"
+   ]
+  },
+  "OB(O)c1cccc2ccc(F)c(O)c12": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "OB(O)c1ccncc1": {
+   "cid": 2734379,
+   "name": "(pyridin-4-yl)boronic acid",
+   "source_count": 242,
+   "sources_sample": [
+    "ChemExper Chemical Directory",
+    "ChemDB",
+    "DiscoveryGate",
+    "Thomson Pharma",
+    "Sigma-Aldrich",
+    "R&D Chemicals",
+    "ChemSpider",
+    "Hangzhou Trylead Chemical Technology"
+   ]
+  },
+  "OC1CCNCC1": {
+   "cid": 79341,
+   "name": "4-Hydroxypiperidine",
+   "source_count": 252,
+   "sources_sample": [
+    "DTP/NCI",
+    "ChemExper Chemical Directory",
+    "ChemDB",
+    "DiscoveryGate",
+    "NIST Chemistry WebBook",
+    "Thomson Pharma",
+    "Sigma-Aldrich",
+    "ChemSpider"
+   ]
+  },
+  "OC1CNC1": {
+   "cid": 1514290,
+   "name": "3-hydroxyazetidine",
+   "source_count": 171,
+   "sources_sample": [
+    "ChemDB",
+    "DiscoveryGate",
+    "Thomson Pharma",
+    "ChemSpider",
+    "NovoSeek",
+    "NextBio",
+    "ISpharm",
+    "Molport"
+   ]
+  },
+  "OCC1CCNCC1": {
+   "cid": 420771,
+   "name": "4-Piperidinemethanol",
+   "source_count": 208,
+   "sources_sample": [
+    "ChemExper Chemical Directory",
+    "ChemDB",
+    "DiscoveryGate",
+    "Thomson Pharma",
+    "Sigma-Aldrich",
+    "ChemSpider",
+    "ChemSpider",
+    "ChemSpider"
+   ]
+  },
+  "OCCN1CCC(F)(F)CC1": {
+   "cid": 17964029,
+   "name": "276862-11-4",
+   "source_count": 56,
+   "sources_sample": [
+    "ChemSpider",
+    "IBM",
+    "SCRIPDB",
+    "NextMove Software",
+    "SureChEMBL",
+    "Aurora Fine Chemicals LLC",
+    "Life Chemicals",
+    "AKos Consulting & Solutions"
+   ]
+  },
+  "OCCN1CCCC1": {
+   "cid": 76288,
+   "name": "2955-88-6",
+   "source_count": 208,
+   "sources_sample": [
+    "DTP/NCI",
+    "NMRShiftDB",
+    "ChemExper Chemical Directory",
+    "ChemDB",
+    "DiscoveryGate",
+    "NIST Chemistry WebBook",
+    "Thomson Pharma",
+    "Sigma-Aldrich"
+   ]
+  },
+  "OCCN1CCCCC1": {
+   "cid": 18232,
+   "name": "3040-44-6",
+   "source_count": 198,
+   "sources_sample": [
+    "DTP/NCI",
+    "ChemExper Chemical Directory",
+    "ChemDB",
+    "DiscoveryGate",
+    "NIST Chemistry WebBook",
+    "Thomson Pharma",
+    "Sigma-Aldrich",
+    "ChemSpider"
+   ]
+  },
+  "OCCN1CCOCC1": {
+   "cid": 61163,
+   "name": "2-Morpholinoethanol",
+   "source_count": 228,
+   "sources_sample": [
+    "DTP/NCI",
+    "NIAID ChemDB",
+    "ChemExper Chemical Directory",
+    "ChemDB",
+    "DiscoveryGate",
+    "NIST Chemistry WebBook",
+    "Thomson Pharma",
+    "NMRShiftDB"
+   ]
+  },
+  "OCCOc1nc(Cl)c2cnc(Br)c(F)c2n1": {
+   "cid": 0,
+   "name": "",
+   "source_count": 0,
+   "sources_sample": []
+  },
+  "OCc1cc(F)cc(B(O)O)c1": {
+   "cid": 57497253,
+   "name": "1146614-40-5",
+   "source_count": 94,
+   "sources_sample": [
+    "Chembase.cn",
+    "Aurum Pharmatech LLC",
+    "Molport",
+    "Angene Chemical",
+    "Accela ChemBio Inc.",
+    "Tractus",
+    "AEchem Scientific Corp., USA",
+    "AK Scientific, Inc. (AKSCI)"
+   ]
+  }
+ },
+ "registered_starting_building_blocks_in_pubchem": 70,
+ "surechembl_or_patent_matches_on_any_lead": 0,
+ "total_leads_audited": 72,
+ "unique_starting_building_blocks": 111
+}

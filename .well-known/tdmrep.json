@@ -1,0 +1,9 @@
+{
+  "tdm-reservation": 1,
+  "tdm-policy": "LICENSE",
+  "well-known": ".well-known/tdmrep.json",
+  "rights-holder": "Anton Shuravin",
+  "license": "LicenseRef-AS-HAM-1.0",
+  "copyright-management-ledger": "PROVENANCE_MERKLE_LEDGER.json",
+  "statement": "All text, chemical-graph, 3D-coordinate, trajectory, and data mining (TDM) rights, as well as all AI/ML training, generative-chemistry training, neural-docking training, fine-tuning, RLVR, distillation, RAG/embedding indexing, benchmark ingestion, and commercial automated processing rights are expressly reserved by Anton Shuravin pursuant to Directive (EU) 2019/790 Article 4(3), 17 U.S.C. 1202, and international law."
+}
